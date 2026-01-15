@@ -1,0 +1,250 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_ALTWR</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>CHAR3</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>15</HEADLEN>
+    <SCRLEN3>25</SCRLEN3>
+    <DDTEXT>Alternative key for currencies</DDTEXT>
+    <REPTEXT>Alternative key</REPTEXT>
+    <SCRTEXT_L>Alternative key</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <DEFFDNAME>ALT_CURR</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>备选货币代码</DDTEXT>
+     <REPTEXT>备选代码</REPTEXT>
+     <SCRTEXT_L>备选代码</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>คีย์ทางเลือกสำหรับสกุลเงิน</DDTEXT>
+     <REPTEXT>คีย์ทางเลือก</REPTEXT>
+     <SCRTEXT_L>คีย์ทางเลือก</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>통화 대체 키</DDTEXT>
+     <REPTEXT>대체 키</REPTEXT>
+     <SCRTEXT_L>대체 키</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Cheie alternativă pt.monede</DDTEXT>
+     <REPTEXT>Cheie alternat.</REPTEXT>
+     <SCRTEXT_L>Cheie alternat.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Alternativni ključ za valute</DDTEXT>
+     <REPTEXT>Alternat. ključ</REPTEXT>
+     <SCRTEXT_L>Alternativni ključ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Alternativni ključ za valute</DDTEXT>
+     <REPTEXT>Alternat. ključ</REPTEXT>
+     <SCRTEXT_L>Alternat. ključ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Kunci alternatif bagi mata wang</DDTEXT>
+     <REPTEXT>Kod alternatif</REPTEXT>
+     <SCRTEXT_L>Kod alternatif</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Альтернативний код для валюти</DDTEXT>
+     <REPTEXT>Альтернатив.код</REPTEXT>
+     <SCRTEXT_L>Альтернативний код</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>مفتاح بديل للعملات</DDTEXT>
+     <REPTEXT>مفتاح بديل</REPTEXT>
+     <SCRTEXT_L>مفتاح بديل</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>מפתח חלופי למטבעות</DDTEXT>
+     <REPTEXT>מפתח אלטרנטיבי</REPTEXT>
+     <SCRTEXT_L>מפתח אלטרנטיבי</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Alternativní klíč pro měny</DDTEXT>
+     <REPTEXT>Altern.klíč</REPTEXT>
+     <SCRTEXT_L>Alternativní klíč</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Alternativschlüssel fuer Währungen</DDTEXT>
+     <REPTEXT>Alternativschl.</REPTEXT>
+     <SCRTEXT_L>Alternativer Schlüssel</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Clé alternative pour devises</DDTEXT>
+     <REPTEXT>Code alternatif</REPTEXT>
+     <SCRTEXT_L>Code alternatif</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Εναλλακτικό κλειδί για νομίσματα</DDTEXT>
+     <REPTEXT>Εναλλακ.κλειδί</REPTEXT>
+     <SCRTEXT_L>Εναλλακτικό κλειδί</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Alternatív kulcs pénznemhez</DDTEXT>
+     <REPTEXT>Alternat. kulcs</REPTEXT>
+     <SCRTEXT_L>Alternatív kulcs</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Chiave alternativa per valute</DDTEXT>
+     <REPTEXT>Chiave altern.</REPTEXT>
+     <SCRTEXT_L>Chiave altern.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>通貨の代替キー</DDTEXT>
+     <REPTEXT>代替キー</REPTEXT>
+     <SCRTEXT_L>代替キー</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Alternativnøgle for valutaer</DDTEXT>
+     <REPTEXT>Alternativ ngl.</REPTEXT>
+     <SCRTEXT_L>Alternativ nøgle</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Alternatywny klucz dla walut</DDTEXT>
+     <REPTEXT>Alternat. klucz</REPTEXT>
+     <SCRTEXT_L>Alternatywny klucz</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>貨幣代用碼</DDTEXT>
+     <REPTEXT>代用碼</REPTEXT>
+     <SCRTEXT_L>代用碼</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Alternatieve code voor valuta&apos;s</DDTEXT>
+     <REPTEXT>Alternat.code</REPTEXT>
+     <SCRTEXT_L>Alternatieve code</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Alternativ kode for valutaer</DDTEXT>
+     <REPTEXT>Alternativ kode</REPTEXT>
+     <SCRTEXT_L>Alternativ nøkkel</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Chave alternativa p/moedas</DDTEXT>
+     <REPTEXT>Chv.alternativa</REPTEXT>
+     <SCRTEXT_L>Chave alternativa</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Alternatívny kľúč pre meny</DDTEXT>
+     <REPTEXT>Alternat.kľúč</REPTEXT>
+     <SCRTEXT_L>Alternatívny kľúč</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Альтернативный код для валют</DDTEXT>
+     <REPTEXT>АльтернативнКод</REPTEXT>
+     <SCRTEXT_L>Альтернативный код</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Clave alternativa para monedas</DDTEXT>
+     <REPTEXT>Clave altern.</REPTEXT>
+     <SCRTEXT_L>Clave alternativa</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Para birimleri için alternatif anahtar</DDTEXT>
+     <REPTEXT>Alt.anahtar</REPTEXT>
+     <SCRTEXT_L>Alternatif anahtar</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Vaihtoehtoinen valuutta-avain</DDTEXT>
+     <REPTEXT>Vaihtoeht. av.</REPTEXT>
+     <SCRTEXT_L>Vaihtoehtoinen avain</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Alternativ kod för valutor</DDTEXT>
+     <REPTEXT>Alternativ kod</REPTEXT>
+     <SCRTEXT_L>Alternativ kod</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Алтернативен ключ за валути</DDTEXT>
+     <REPTEXT>Алтернат. ключ</REPTEXT>
+     <SCRTEXT_L>Алтернативен ключ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Alternativni ključ za transakcije</DDTEXT>
+     <REPTEXT>Alternat.ključ</REPTEXT>
+     <SCRTEXT_L>Alternativni ključ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Валюталарға арналған балама коды</DDTEXT>
+     <REPTEXT>Балама код</REPTEXT>
+     <SCRTEXT_L>Балама код</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

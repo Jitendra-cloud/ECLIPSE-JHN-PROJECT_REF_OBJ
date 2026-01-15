@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_SEODESCR</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_AS4TEXT</DOMNAME>
+    <HEADLEN>60</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Short Description</DDTEXT>
+    <REPTEXT>Short Description</REPTEXT>
+    <SCRTEXT_S>Descriptn</SCRTEXT_S>
+    <SCRTEXT_M>Description</SCRTEXT_M>
+    <SCRTEXT_L>Short Description</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>简短描述</DDTEXT>
+     <REPTEXT>简短描述</REPTEXT>
+     <SCRTEXT_S>描述</SCRTEXT_S>
+     <SCRTEXT_M>描述</SCRTEXT_M>
+     <SCRTEXT_L>简短描述</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>간단한 설명</DDTEXT>
+     <REPTEXT>간단한 설명</REPTEXT>
+     <SCRTEXT_S>설명</SCRTEXT_S>
+     <SCRTEXT_M>내역</SCRTEXT_M>
+     <SCRTEXT_L>간단한 설명</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Krátký popis</DDTEXT>
+     <REPTEXT>Krátký popis</REPTEXT>
+     <SCRTEXT_S>Popis</SCRTEXT_S>
+     <SCRTEXT_M>Popis</SCRTEXT_M>
+     <SCRTEXT_L>Krátký popis</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Kurzbeschreibung</DDTEXT>
+     <REPTEXT>Kurzbeschreibung</REPTEXT>
+     <SCRTEXT_S>Beschr.</SCRTEXT_S>
+     <SCRTEXT_M>Beschreibung</SCRTEXT_M>
+     <SCRTEXT_L>Kurzbeschreibung</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Description synthétique</DDTEXT>
+     <REPTEXT>Description synthétique</REPTEXT>
+     <SCRTEXT_S>Descrip.</SCRTEXT_S>
+     <SCRTEXT_M>Description</SCRTEXT_M>
+     <SCRTEXT_L>Description synth.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Rövid megnevezés</DDTEXT>
+     <REPTEXT>Rövid megnevezés</REPTEXT>
+     <SCRTEXT_S>Megnevezés</SCRTEXT_S>
+     <SCRTEXT_M>Meghatározás</SCRTEXT_M>
+     <SCRTEXT_L>Rövid megnevezés</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Descrizione breve</DDTEXT>
+     <REPTEXT>Descrizione breve</REPTEXT>
+     <SCRTEXT_S>Descr.</SCRTEXT_S>
+     <SCRTEXT_M>Descrizione</SCRTEXT_M>
+     <SCRTEXT_L>Descrizione breve</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>内容説明</DDTEXT>
+     <REPTEXT>内容説明</REPTEXT>
+     <SCRTEXT_S>テキスト</SCRTEXT_S>
+     <SCRTEXT_M>内容説明</SCRTEXT_M>
+     <SCRTEXT_L>内容説明</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Krótki opis</DDTEXT>
+     <REPTEXT>Krótki opis</REPTEXT>
+     <SCRTEXT_S>Opis</SCRTEXT_S>
+     <SCRTEXT_M>Opis</SCRTEXT_M>
+     <SCRTEXT_L>Krótki opis</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Korte omschrijving</DDTEXT>
+     <REPTEXT>Korte omschrijving</REPTEXT>
+     <SCRTEXT_S>Omschr.</SCRTEXT_S>
+     <SCRTEXT_M>Omschrijving</SCRTEXT_M>
+     <SCRTEXT_L>Korte omschrijving</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Descrição breve</DDTEXT>
+     <REPTEXT>Descrição breve</REPTEXT>
+     <SCRTEXT_S>Descrição</SCRTEXT_S>
+     <SCRTEXT_M>Descrição</SCRTEXT_M>
+     <SCRTEXT_L>Descrição breve</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Krátky popis</DDTEXT>
+     <REPTEXT>Krátky popis</REPTEXT>
+     <SCRTEXT_S>Popis</SCRTEXT_S>
+     <SCRTEXT_M>Popis</SCRTEXT_M>
+     <SCRTEXT_L>Krátky popis</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Краткое описание</DDTEXT>
+     <REPTEXT>Краткое описание</REPTEXT>
+     <SCRTEXT_S>Описание</SCRTEXT_S>
+     <SCRTEXT_M>Описание</SCRTEXT_M>
+     <SCRTEXT_L>Краткое описание</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Descripción breve</DDTEXT>
+     <REPTEXT>Descripción breve</REPTEXT>
+     <SCRTEXT_S>Descr.</SCRTEXT_S>
+     <SCRTEXT_M>Descripción</SCRTEXT_M>
+     <SCRTEXT_L>Descripción breve</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

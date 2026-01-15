@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_XUSTART</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_SYCHAR30</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>10</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>10</SCRLEN2>
+    <SCRLEN3>10</SCRLEN3>
+    <DDTEXT>Start Menu</DDTEXT>
+    <REPTEXT>Start menu</REPTEXT>
+    <SCRTEXT_S>Start menu</SCRTEXT_S>
+    <SCRTEXT_M>Start menu</SCRTEXT_M>
+    <SCRTEXT_L>Start menu</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>开始菜单</DDTEXT>
+     <REPTEXT>开始菜单</REPTEXT>
+     <SCRTEXT_S>开始菜单</SCRTEXT_S>
+     <SCRTEXT_M>开始菜单</SCRTEXT_M>
+     <SCRTEXT_L>开始菜单</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>เมนูเริ่มต้น</DDTEXT>
+     <REPTEXT>เมนูเริ่ม</REPTEXT>
+     <SCRTEXT_S>เมนูเริ่ม</SCRTEXT_S>
+     <SCRTEXT_M>เมนูเริ่ม</SCRTEXT_M>
+     <SCRTEXT_L>เมนูเริ่ม</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>시작 메뉴</DDTEXT>
+     <REPTEXT>시작 메뉴</REPTEXT>
+     <SCRTEXT_S>시작 메뉴</SCRTEXT_S>
+     <SCRTEXT_M>시작 메뉴</SCRTEXT_M>
+     <SCRTEXT_L>시작 메뉴</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Meniu de lansare</DDTEXT>
+     <REPTEXT>Meniu lans</REPTEXT>
+     <SCRTEXT_S>Meniu lans</SCRTEXT_S>
+     <SCRTEXT_M>Meniu lans</SCRTEXT_M>
+     <SCRTEXT_L>Meniu lans</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Začetni meni</DDTEXT>
+     <REPTEXT>Zač. meni</REPTEXT>
+     <SCRTEXT_S>Zač. meni</SCRTEXT_S>
+     <SCRTEXT_M>Zač. meni</SCRTEXT_M>
+     <SCRTEXT_L>Zač. meni</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Početni izbornik</DDTEXT>
+     <REPTEXT>Poč.izbor.</REPTEXT>
+     <SCRTEXT_S>Poč.izbor.</SCRTEXT_S>
+     <SCRTEXT_M>Poč.izbor.</SCRTEXT_M>
+     <SCRTEXT_L>Poč.izbor.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Menu Mula</DDTEXT>
+     <REPTEXT>Menu mula</REPTEXT>
+     <SCRTEXT_S>Menu mula</SCRTEXT_S>
+     <SCRTEXT_M>Menu mula</SCRTEXT_M>
+     <SCRTEXT_L>Menu mula</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Початкове меню</DDTEXT>
+     <REPTEXT>Поч.меню</REPTEXT>
+     <SCRTEXT_S>Поч.меню</SCRTEXT_S>
+     <SCRTEXT_M>Поч.меню</SCRTEXT_M>
+     <SCRTEXT_L>Поч.меню</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>قائمة بدء</DDTEXT>
+     <REPTEXT>قائمة بدء</REPTEXT>
+     <SCRTEXT_S>قائمة بدء</SCRTEXT_S>
+     <SCRTEXT_M>قائمة بدء</SCRTEXT_M>
+     <SCRTEXT_L>قائمة بدء</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>תפריט התחלה</DDTEXT>
+     <REPTEXT>תפריט התח.</REPTEXT>
+     <SCRTEXT_S>תפריט התח.</SCRTEXT_S>
+     <SCRTEXT_M>תפריט התח.</SCRTEXT_M>
+     <SCRTEXT_L>תפריט התח.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Počáteční menu</DDTEXT>
+     <REPTEXT>Počát.menu</REPTEXT>
+     <SCRTEXT_S>Počát.menu</SCRTEXT_S>
+     <SCRTEXT_M>Počát.menu</SCRTEXT_M>
+     <SCRTEXT_L>Počát.menu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Startmenue</DDTEXT>
+     <REPTEXT>Startmenü</REPTEXT>
+     <SCRTEXT_S>Startmenü</SCRTEXT_S>
+     <SCRTEXT_M>Startmenü</SCRTEXT_M>
+     <SCRTEXT_L>Startmenü</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Menu initial</DDTEXT>
+     <REPTEXT>Menu init.</REPTEXT>
+     <SCRTEXT_S>Menu init.</SCRTEXT_S>
+     <SCRTEXT_M>Menu init.</SCRTEXT_M>
+     <SCRTEXT_L>Menu init.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Μενού Εναρξης</DDTEXT>
+     <REPTEXT>ΜενΕναρξης</REPTEXT>
+     <SCRTEXT_S>ΜενΕναρξης</SCRTEXT_S>
+     <SCRTEXT_M>ΜενΕναρξης</SCRTEXT_M>
+     <SCRTEXT_L>ΜενΕναρξης</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Kezdő menü</DDTEXT>
+     <REPTEXT>Kezdő menü</REPTEXT>
+     <SCRTEXT_S>Kezdő menü</SCRTEXT_S>
+     <SCRTEXT_M>Kezdő menü</SCRTEXT_M>
+     <SCRTEXT_L>Kezdő menü</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Menu iniziale</DDTEXT>
+     <REPTEXT>Menu iniz</REPTEXT>
+     <SCRTEXT_S>Menu iniz</SCRTEXT_S>
+     <SCRTEXT_M>Menu iniz</SCRTEXT_M>
+     <SCRTEXT_L>Menu iniz</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>開始メニュー</DDTEXT>
+     <REPTEXT>開始 Menu</REPTEXT>
+     <SCRTEXT_S>開始 Menu</SCRTEXT_S>
+     <SCRTEXT_M>開始 Menu</SCRTEXT_M>
+     <SCRTEXT_L>開始 Menu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Startmenu</DDTEXT>
+     <REPTEXT>Startmenu</REPTEXT>
+     <SCRTEXT_S>Startmenu</SCRTEXT_S>
+     <SCRTEXT_M>Startmenu</SCRTEXT_M>
+     <SCRTEXT_L>Startmenu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Menu początkowe</DDTEXT>
+     <REPTEXT>Menu pocz.</REPTEXT>
+     <SCRTEXT_S>Menu pocz.</SCRTEXT_S>
+     <SCRTEXT_M>Menu pocz.</SCRTEXT_M>
+     <SCRTEXT_L>Menu pocz.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>啟始功能表</DDTEXT>
+     <REPTEXT>啟始功能表</REPTEXT>
+     <SCRTEXT_S>啟始功能表</SCRTEXT_S>
+     <SCRTEXT_M>啟始功能表</SCRTEXT_M>
+     <SCRTEXT_L>啟始功能表</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Startmenu</DDTEXT>
+     <REPTEXT>Startmenu</REPTEXT>
+     <SCRTEXT_S>Startmenu</SCRTEXT_S>
+     <SCRTEXT_M>Startmenu</SCRTEXT_M>
+     <SCRTEXT_L>Startmenu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Startmeny</DDTEXT>
+     <REPTEXT>Startmeny</REPTEXT>
+     <SCRTEXT_S>Startmeny</SCRTEXT_S>
+     <SCRTEXT_M>Startmeny</SCRTEXT_M>
+     <SCRTEXT_L>Startmeny</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Menu inicial</DDTEXT>
+     <REPTEXT>Menu inic.</REPTEXT>
+     <SCRTEXT_S>Menu inic.</SCRTEXT_S>
+     <SCRTEXT_M>Menu inic.</SCRTEXT_M>
+     <SCRTEXT_L>Menu inic.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Počiatočné menu</DDTEXT>
+     <REPTEXT>PočiatMenu</REPTEXT>
+     <SCRTEXT_S>PočiatMenu</SCRTEXT_S>
+     <SCRTEXT_M>PočiatMenu</SCRTEXT_M>
+     <SCRTEXT_L>PočiatMenu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Начальное меню</DDTEXT>
+     <REPTEXT>НачалМеню</REPTEXT>
+     <SCRTEXT_S>НачалМеню</SCRTEXT_S>
+     <SCRTEXT_M>НачалМеню</SCRTEXT_M>
+     <SCRTEXT_L>НачалМеню</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Menú inicial</DDTEXT>
+     <REPTEXT>Menú in.</REPTEXT>
+     <SCRTEXT_S>Menú in.</SCRTEXT_S>
+     <SCRTEXT_M>Menú in.</SCRTEXT_M>
+     <SCRTEXT_L>Menú in.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Başlatma menüsü</DDTEXT>
+     <REPTEXT>Bşlt.mn.</REPTEXT>
+     <SCRTEXT_S>Bşlt.mn.</SCRTEXT_S>
+     <SCRTEXT_M>Bşlt.mn.</SCRTEXT_M>
+     <SCRTEXT_L>Bşlt.mn.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Aloitusvalikko</DDTEXT>
+     <REPTEXT>Aloit.val.</REPTEXT>
+     <SCRTEXT_S>Aloit.val.</SCRTEXT_S>
+     <SCRTEXT_M>Aloit.val.</SCRTEXT_M>
+     <SCRTEXT_L>Aloit.val.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Startmeny</DDTEXT>
+     <REPTEXT>Startmeny</REPTEXT>
+     <SCRTEXT_S>Startmeny</SCRTEXT_S>
+     <SCRTEXT_M>Startmeny</SCRTEXT_M>
+     <SCRTEXT_L>Startmeny</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Начално меню</DDTEXT>
+     <REPTEXT>Начал.меню</REPTEXT>
+     <SCRTEXT_S>Начал.меню</SCRTEXT_S>
+     <SCRTEXT_M>Начал.меню</SCRTEXT_M>
+     <SCRTEXT_L>Начал.меню</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Početni meni</DDTEXT>
+     <REPTEXT>Počet.meni</REPTEXT>
+     <SCRTEXT_S>Počet.meni</SCRTEXT_S>
+     <SCRTEXT_M>Počet.meni</SCRTEXT_M>
+     <SCRTEXT_L>Počet.meni</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Бастапқы мәзір</DDTEXT>
+     <REPTEXT>Баст.мәзір</REPTEXT>
+     <SCRTEXT_S>Баст.мәзір</SCRTEXT_S>
+     <SCRTEXT_M>Баст.мәзір</SCRTEXT_M>
+     <SCRTEXT_L>Баст.мәзір</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

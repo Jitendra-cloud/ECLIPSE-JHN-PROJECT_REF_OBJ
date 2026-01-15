@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_DATUM_CURC</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>DATUM</DOMNAME>
+    <HEADLEN>10</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Date until which the currency is valid</DDTEXT>
+    <REPTEXT>Valid To</REPTEXT>
+    <SCRTEXT_S>Valid</SCRTEXT_S>
+    <SCRTEXT_M>Valid until</SCRTEXT_M>
+    <SCRTEXT_L>Valid until</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <DEFFDNAME>VALID_TO</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>货币有效的终止日期</DDTEXT>
+     <REPTEXT>有效期至</REPTEXT>
+     <SCRTEXT_S>有效期</SCRTEXT_S>
+     <SCRTEXT_M>有效至</SCRTEXT_M>
+     <SCRTEXT_L>有效至</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>สกุลเงินมีผลจนถึงวันที่</DDTEXT>
+     <REPTEXT>มีผลถึง</REPTEXT>
+     <SCRTEXT_S>มีผล</SCRTEXT_S>
+     <SCRTEXT_M>มีผลจนถึง</SCRTEXT_M>
+     <SCRTEXT_L>มีผลจนถึง</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>통화 효력 종료일</DDTEXT>
+     <REPTEXT>효력종료일</REPTEXT>
+     <SCRTEXT_S>유효일</SCRTEXT_S>
+     <SCRTEXT_M>효력 종료일</SCRTEXT_M>
+     <SCRTEXT_L>효력 종료일</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Dată până la care este valabilă moneda</DDTEXT>
+     <REPTEXT>Vlb.până</REPTEXT>
+     <SCRTEXT_S>Valab</SCRTEXT_S>
+     <SCRTEXT_M>Valab.până</SCRTEXT_M>
+     <SCRTEXT_L>Valab.până</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Datum, do katerega je valuta veljavna</DDTEXT>
+     <REPTEXT>Veljav.do</REPTEXT>
+     <SCRTEXT_S>Veljavno</SCRTEXT_S>
+     <SCRTEXT_M>Veljavno do</SCRTEXT_M>
+     <SCRTEXT_L>Veljavno do</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Datum do kojeg je valuta važeća</DDTEXT>
+     <REPTEXT>Vrijedi do</REPTEXT>
+     <SCRTEXT_S>Važeće</SCRTEXT_S>
+     <SCRTEXT_M>Vrijedi do</SCRTEXT_M>
+     <SCRTEXT_L>Vrijedi do</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Tarikh sehingga mata wang adalah sah</DDTEXT>
+     <REPTEXT>Sah hingga</REPTEXT>
+     <SCRTEXT_S>Sah</SCRTEXT_S>
+     <SCRTEXT_M>Sah sehingga</SCRTEXT_M>
+     <SCRTEXT_L>Sah sehingga</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Дата, до якої валюта є чинною</DDTEXT>
+     <REPTEXT>Дійсно до</REPTEXT>
+     <SCRTEXT_S>Чинний</SCRTEXT_S>
+     <SCRTEXT_M>Чинний до</SCRTEXT_M>
+     <SCRTEXT_L>Чинний до</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>تاريخ حتى تصبح العملة صالحة</DDTEXT>
+     <REPTEXT>صالح حتى</REPTEXT>
+     <SCRTEXT_S>صالح</SCRTEXT_S>
+     <SCRTEXT_M>صالح حتى</SCRTEXT_M>
+     <SCRTEXT_L>صالح حتى</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>תאריך שעד אליו המטבע תקף</DDTEXT>
+     <REPTEXT>תקף עד</REPTEXT>
+     <SCRTEXT_S>תקף</SCRTEXT_S>
+     <SCRTEXT_M>תקף עד</SCRTEXT_M>
+     <SCRTEXT_L>תקף עד</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Datum, do něhož je měna platná</DDTEXT>
+     <REPTEXT>Platí do</REPTEXT>
+     <SCRTEXT_S>Platí</SCRTEXT_S>
+     <SCRTEXT_M>Platí do</SCRTEXT_M>
+     <SCRTEXT_L>Platí do</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Datum, bis zu dem die Währung gültig ist</DDTEXT>
+     <REPTEXT>Gültig bis</REPTEXT>
+     <SCRTEXT_S>Gültig</SCRTEXT_S>
+     <SCRTEXT_M>Gültig bis</SCRTEXT_M>
+     <SCRTEXT_L>Gültig bis</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Date jusqu&apos;à laquelle la devise est valable</DDTEXT>
+     <REPTEXT>Fin valid.</REPTEXT>
+     <SCRTEXT_S>Valable</SCRTEXT_S>
+     <SCRTEXT_M>Fin de validité</SCRTEXT_M>
+     <SCRTEXT_L>Fin de validité</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Ημ/νία μέχρι την οποία ισχύει το νόμισμα</DDTEXT>
+     <REPTEXT>Ισχύς Εως</REPTEXT>
+     <SCRTEXT_S>Εγκυρο</SCRTEXT_S>
+     <SCRTEXT_M>Ισχύς έως</SCRTEXT_M>
+     <SCRTEXT_L>Ισχύς έως</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Dátum, ameddig a pénznem érvényes</DDTEXT>
+     <REPTEXT>Érv. vége</REPTEXT>
+     <SCRTEXT_S>Érvényes</SCRTEXT_S>
+     <SCRTEXT_M>Érv. vége</SCRTEXT_M>
+     <SCRTEXT_L>Érvényesség vége</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Data limite di validità della divisa</DDTEXT>
+     <REPTEXT>Fine val.</REPTEXT>
+     <SCRTEXT_S>Valido</SCRTEXT_S>
+     <SCRTEXT_M>Fine validità</SCRTEXT_M>
+     <SCRTEXT_L>Fine validità</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>通貨コードの有効期間終了日</DDTEXT>
+     <REPTEXT>有効終了</REPTEXT>
+     <SCRTEXT_S>有効</SCRTEXT_S>
+     <SCRTEXT_M>有効期日</SCRTEXT_M>
+     <SCRTEXT_L>有効期日</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Dato, indtil hvilken valutaen er gyldig</DDTEXT>
+     <REPTEXT>Gyldig til</REPTEXT>
+     <SCRTEXT_S>Gyldig</SCRTEXT_S>
+     <SCRTEXT_M>Gyldig til</SCRTEXT_M>
+     <SCRTEXT_L>Gyldig til</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Data, do której obowiązuje waluta</DDTEXT>
+     <REPTEXT>Ważne do</REPTEXT>
+     <SCRTEXT_S>Ważne</SCRTEXT_S>
+     <SCRTEXT_M>Ważne do</SCRTEXT_M>
+     <SCRTEXT_L>Ważne do</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>貨幣有效期限　</DDTEXT>
+     <REPTEXT>有效期限</REPTEXT>
+     <SCRTEXT_S>有效</SCRTEXT_S>
+     <SCRTEXT_M>有效期限</SCRTEXT_M>
+     <SCRTEXT_L>有效期限</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Datum tot welke de valuta geldig is</DDTEXT>
+     <REPTEXT>Geldig tot</REPTEXT>
+     <SCRTEXT_S>Geldig</SCRTEXT_S>
+     <SCRTEXT_M>Geldig tot</SCRTEXT_M>
+     <SCRTEXT_L>Geldig tot</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Datoen som valutaen gjelder frem til</DDTEXT>
+     <REPTEXT>Gyldig til</REPTEXT>
+     <SCRTEXT_S>Gyldig</SCRTEXT_S>
+     <SCRTEXT_M>Gyldig til</SCRTEXT_M>
+     <SCRTEXT_L>Gyldig til</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Data até a qual a moeda é válida</DDTEXT>
+     <REPTEXT>Válido até</REPTEXT>
+     <SCRTEXT_S>Válido</SCRTEXT_S>
+     <SCRTEXT_M>Válido até</SCRTEXT_M>
+     <SCRTEXT_L>Válido até</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Dátum, do ktorého je mena platná</DDTEXT>
+     <REPTEXT>Platné do</REPTEXT>
+     <SCRTEXT_S>Platné</SCRTEXT_S>
+     <SCRTEXT_M>Platné do</SCRTEXT_M>
+     <SCRTEXT_L>Platné do</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Дата, по кот. действительна валюта</DDTEXT>
+     <REPTEXT>Действ. по</REPTEXT>
+     <SCRTEXT_S>Действ.</SCRTEXT_S>
+     <SCRTEXT_M>Действ. по</SCRTEXT_M>
+     <SCRTEXT_L>Действительно по</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Fecha límite de validez de la moneda indicada</DDTEXT>
+     <REPTEXT>Validez a</REPTEXT>
+     <SCRTEXT_S>Válido</SCRTEXT_S>
+     <SCRTEXT_M>Validez a</SCRTEXT_M>
+     <SCRTEXT_L>Validez a</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Para biriminin geçerli olduğu son tarih</DDTEXT>
+     <REPTEXT>Gçrl.sonu</REPTEXT>
+     <SCRTEXT_S>Geçerlilik</SCRTEXT_S>
+     <SCRTEXT_M>Geçerlilik sonu</SCRTEXT_M>
+     <SCRTEXT_L>Geçerlilik sonu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Päivämäärä, johon asti valuutta on voimassa</DDTEXT>
+     <REPTEXT>Voim.loppu</REPTEXT>
+     <SCRTEXT_S>Voimassa</SCRTEXT_S>
+     <SCRTEXT_M>Voim.olon loppu</SCRTEXT_M>
+     <SCRTEXT_L>Voimassaolon loppu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Datum fram till vilket valutan gäller</DDTEXT>
+     <REPTEXT>Gäller t.</REPTEXT>
+     <SCRTEXT_S>Giltig</SCRTEXT_S>
+     <SCRTEXT_M>Gäller till</SCRTEXT_M>
+     <SCRTEXT_L>Gäller till</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Дата, до която валутата е валидна</DDTEXT>
+     <REPTEXT>Вал. до</REPTEXT>
+     <SCRTEXT_S>Валид.</SCRTEXT_S>
+     <SCRTEXT_M>Валиден до</SCRTEXT_M>
+     <SCRTEXT_L>Валиден до</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Datum do kojeg važi valuta</DDTEXT>
+     <REPTEXT>Važi do</REPTEXT>
+     <SCRTEXT_S>Važeće</SCRTEXT_S>
+     <SCRTEXT_M>Važi do</SCRTEXT_M>
+     <SCRTEXT_L>Važi do</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Валюта келесі күнге дейінгі жарамды</DDTEXT>
+     <REPTEXT>Жар.аяқ.</REPTEXT>
+     <SCRTEXT_S>Жарамды</SCRTEXT_S>
+     <SCRTEXT_M>Күнг.д.жарамды:</SCRTEXT_M>
+     <SCRTEXT_L>Күнге дейін жарамды:</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

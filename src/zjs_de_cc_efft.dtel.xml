@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CC_EFFT</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_CC_CHAR10</DOMNAME>
+    <HEADLEN>14</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Effectivity Type</DDTEXT>
+    <REPTEXT>Effect. type</REPTEXT>
+    <SCRTEXT_S>Eff. Type</SCRTEXT_S>
+    <SCRTEXT_M>Effect. Type</SCRTEXT_M>
+    <SCRTEXT_L>Effectivity Type</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>有效性类型</DDTEXT>
+     <REPTEXT>有效类型</REPTEXT>
+     <SCRTEXT_S>有效性类型</SCRTEXT_S>
+     <SCRTEXT_M>有效类型</SCRTEXT_M>
+     <SCRTEXT_L>有效性类型</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>ประเภทประสิทธิผล</DDTEXT>
+     <REPTEXT>ปภ.ประสิทธิผล</REPTEXT>
+     <SCRTEXT_S>Eff. Type</SCRTEXT_S>
+     <SCRTEXT_M>ปภ.ประสิทธิผล</SCRTEXT_M>
+     <SCRTEXT_L>ประเภทประสิทธิผล</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>유효성 유형</DDTEXT>
+     <REPTEXT>유효성 유형</REPTEXT>
+     <SCRTEXT_S>유효성유형</SCRTEXT_S>
+     <SCRTEXT_M>유효성 유형</SCRTEXT_M>
+     <SCRTEXT_L>유효성 유형</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Tip valabilitate</DDTEXT>
+     <REPTEXT>Tip valabilit.</REPTEXT>
+     <SCRTEXT_S>Tip valab.</SCRTEXT_S>
+     <SCRTEXT_M>Tip valabilit.</SCRTEXT_M>
+     <SCRTEXT_L>Tip valabilitate</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Vrsta veljavnosti</DDTEXT>
+     <REPTEXT>Vrsta veljav.</REPTEXT>
+     <SCRTEXT_S>VrstaVelj</SCRTEXT_S>
+     <SCRTEXT_M>Vrsta veljav.</SCRTEXT_M>
+     <SCRTEXT_L>Vrsta veljavnosti</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Tip valjanosti</DDTEXT>
+     <REPTEXT>Tip učink.</REPTEXT>
+     <SCRTEXT_S>Tip valj.</SCRTEXT_S>
+     <SCRTEXT_M>Tip valjanosti</SCRTEXT_M>
+     <SCRTEXT_L>Tip valjanosti</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Jenis Keberkesanan</DDTEXT>
+     <REPTEXT>Jns kbrkesanan</REPTEXT>
+     <SCRTEXT_S>Jns Kbrksn</SCRTEXT_S>
+     <SCRTEXT_M>Jenis Kbrksnan</SCRTEXT_M>
+     <SCRTEXT_L>Jenis Keberkesanan</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Тип чинності</DDTEXT>
+     <REPTEXT>Тип чинності</REPTEXT>
+     <SCRTEXT_S>Тип чин.</SCRTEXT_S>
+     <SCRTEXT_M>Тип чинності</SCRTEXT_M>
+     <SCRTEXT_L>Тип чинності</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>نوع الفعالية</DDTEXT>
+     <REPTEXT>نوع الفعالية</REPTEXT>
+     <SCRTEXT_S>نوع فعالية</SCRTEXT_S>
+     <SCRTEXT_M>نوع الفعالية</SCRTEXT_M>
+     <SCRTEXT_L>نوع الفعالية</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>סוג אפקטיביות</DDTEXT>
+     <REPTEXT>סוג אפקטיביות</REPTEXT>
+     <SCRTEXT_S>סוג הערכה</SCRTEXT_S>
+     <SCRTEXT_M>סוג יעילות</SCRTEXT_M>
+     <SCRTEXT_L>סוג אפקטיביות</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Druh platnosti</DDTEXT>
+     <REPTEXT>Druh platnosti</REPTEXT>
+     <SCRTEXT_S>Dr.plat.</SCRTEXT_S>
+     <SCRTEXT_M>Druh platnosti</SCRTEXT_M>
+     <SCRTEXT_L>Druh platnosti</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Gültigkeitsart</DDTEXT>
+     <REPTEXT>Gültigkeitsart</REPTEXT>
+     <SCRTEXT_S>Gült.Art</SCRTEXT_S>
+     <SCRTEXT_M>Gültigkeitsart</SCRTEXT_M>
+     <SCRTEXT_L>Gültigkeitsart</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Type de validité</DDTEXT>
+     <REPTEXT>Type de valid.</REPTEXT>
+     <SCRTEXT_S>Tpe valid.</SCRTEXT_S>
+     <SCRTEXT_M>Type de valid.</SCRTEXT_M>
+     <SCRTEXT_L>Type de validité</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Τύπος Ισχύος</DDTEXT>
+     <REPTEXT>Τύπος ισχύος</REPTEXT>
+     <SCRTEXT_S>Τύπ.Ισχύος</SCRTEXT_S>
+     <SCRTEXT_M>Τύπος Ισχύος</SCRTEXT_M>
+     <SCRTEXT_L>Τύπος Ισχύος</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Érvényességfajta</DDTEXT>
+     <REPTEXT>Érvényes.fajta</REPTEXT>
+     <SCRTEXT_S>Érv.fajta</SCRTEXT_S>
+     <SCRTEXT_M>Érvényes.fajta</SCRTEXT_M>
+     <SCRTEXT_L>Érvényességfajta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Tipo validità</DDTEXT>
+     <REPTEXT>Tipo validità</REPTEXT>
+     <SCRTEXT_S>Tp. val.</SCRTEXT_S>
+     <SCRTEXT_M>Tipo validità</SCRTEXT_M>
+     <SCRTEXT_L>Tipo validità</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>有効性タイプ</DDTEXT>
+     <REPTEXT>有効性タイプ</REPTEXT>
+     <SCRTEXT_S>有効性Type</SCRTEXT_S>
+     <SCRTEXT_M>有効性タイプ</SCRTEXT_M>
+     <SCRTEXT_L>有効性タイプ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Gyldighedsart</DDTEXT>
+     <REPTEXT>Gyldighedsart</REPTEXT>
+     <SCRTEXT_S>Gyld.art</SCRTEXT_S>
+     <SCRTEXT_M>Gyldighedsart</SCRTEXT_M>
+     <SCRTEXT_L>Gyldighedsart</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Rodzaj ważności</DDTEXT>
+     <REPTEXT>Rodz. ważności</REPTEXT>
+     <SCRTEXT_S>RodzWażnoś</SCRTEXT_S>
+     <SCRTEXT_M>Rodzaj ważności</SCRTEXT_M>
+     <SCRTEXT_L>Rodzaj ważności</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>有效性類型</DDTEXT>
+     <REPTEXT>有效性類型</REPTEXT>
+     <SCRTEXT_S>有效性類型</SCRTEXT_S>
+     <SCRTEXT_M>有效性類型</SCRTEXT_M>
+     <SCRTEXT_L>有效性類型</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Geldigheidssoort</DDTEXT>
+     <REPTEXT>Geldigheidssrt</REPTEXT>
+     <SCRTEXT_S>Geld.srt</SCRTEXT_S>
+     <SCRTEXT_M>Geldigheidssrt</SCRTEXT_M>
+     <SCRTEXT_L>Geldigheidssoort</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Gyldighetstype</DDTEXT>
+     <REPTEXT>Gyldighetstype</REPTEXT>
+     <SCRTEXT_S>Gyld.type</SCRTEXT_S>
+     <SCRTEXT_M>Gyldighetstype</SCRTEXT_M>
+     <SCRTEXT_L>Gyldighetstype</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Tipo de validade</DDTEXT>
+     <REPTEXT>Tipo validade</REPTEXT>
+     <SCRTEXT_S>Tp.val.</SCRTEXT_S>
+     <SCRTEXT_M>Tipo validade</SCRTEXT_M>
+     <SCRTEXT_L>Tipo de validade</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Druh platnosti</DDTEXT>
+     <REPTEXT>Druh platnosti</REPTEXT>
+     <SCRTEXT_S>Druh platn</SCRTEXT_S>
+     <SCRTEXT_M>Druh platnosti</SCRTEXT_M>
+     <SCRTEXT_L>Druh platnosti</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Вид области действия</DDTEXT>
+     <REPTEXT>Вид ОблДейств</REPTEXT>
+     <SCRTEXT_S>ВОблДейст</SCRTEXT_S>
+     <SCRTEXT_M>Вид ОблДействия</SCRTEXT_M>
+     <SCRTEXT_L>Вид области действия</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Tipo de validez</DDTEXT>
+     <REPTEXT>Tipo validez</REPTEXT>
+     <SCRTEXT_S>Tp.validez</SCRTEXT_S>
+     <SCRTEXT_M>Tipo de validez</SCRTEXT_M>
+     <SCRTEXT_L>Tipo de validez</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Geçerlik türü</DDTEXT>
+     <REPTEXT>Geçerlik türü</REPTEXT>
+     <SCRTEXT_S>Gçrl.türü</SCRTEXT_S>
+     <SCRTEXT_M>Geçerlik türü</SCRTEXT_M>
+     <SCRTEXT_L>Geçerlik türü</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Voimassaololaji</DDTEXT>
+     <REPTEXT>Voim.ololaji</REPTEXT>
+     <SCRTEXT_S>Voim.laji</SCRTEXT_S>
+     <SCRTEXT_M>Voimassaololaji</SCRTEXT_M>
+     <SCRTEXT_L>Voimassaololaji</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Giltighetstyp</DDTEXT>
+     <REPTEXT>Giltighetstyp</REPTEXT>
+     <SCRTEXT_S>Gilt.typ</SCRTEXT_S>
+     <SCRTEXT_M>Giltighetstyp</SCRTEXT_M>
+     <SCRTEXT_L>Giltighetstyp</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Вид ефективност</DDTEXT>
+     <REPTEXT>ВидЕфективност</REPTEXT>
+     <SCRTEXT_S>Вид ефект.</SCRTEXT_S>
+     <SCRTEXT_M>ВидЕфективност</SCRTEXT_M>
+     <SCRTEXT_L>Вид ефективност</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Tip efektivnosti</DDTEXT>
+     <REPTEXT>Tip efektiv.</REPTEXT>
+     <SCRTEXT_S>TipEfektiv</SCRTEXT_S>
+     <SCRTEXT_M>Tip efektiv.</SCRTEXT_M>
+     <SCRTEXT_L>Tip efektivnosti</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Тиімділік түрі</DDTEXT>
+     <REPTEXT>Тиімд. түрі</REPTEXT>
+     <SCRTEXT_S>ТиімТүрі</SCRTEXT_S>
+     <SCRTEXT_M>Тмд. түрі</SCRTEXT_M>
+     <SCRTEXT_L>Тиімділік түрі</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

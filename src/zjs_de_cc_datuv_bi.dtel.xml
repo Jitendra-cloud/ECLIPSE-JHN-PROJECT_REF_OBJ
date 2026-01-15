@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CC_DATUV_BI</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_CC_CHAR10</DOMNAME>
+    <HEADLEN>10</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>12</SCRLEN2>
+    <SCRLEN3>15</SCRLEN3>
+    <DDTEXT>Valid from date (BTCI)</DDTEXT>
+    <REPTEXT>Valid from</REPTEXT>
+    <SCRTEXT_S>Valid</SCRTEXT_S>
+    <SCRTEXT_M>Valid from</SCRTEXT_M>
+    <SCRTEXT_L>Valid from</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>开始自日期 (BTCI)</DDTEXT>
+     <REPTEXT>有效期从</REPTEXT>
+     <SCRTEXT_S>有效</SCRTEXT_S>
+     <SCRTEXT_M>有效期从</SCRTEXT_M>
+     <SCRTEXT_L>有效期从</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>วันที่เริ่มมีผลใช้ (BTCI)</DDTEXT>
+     <REPTEXT>มีผลจาก</REPTEXT>
+     <SCRTEXT_S>มีผล</SCRTEXT_S>
+     <SCRTEXT_M>มีผลตั้งแต่</SCRTEXT_M>
+     <SCRTEXT_L>มีผลตั้งแต่</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>효력 시작일(BTCI)</DDTEXT>
+     <REPTEXT>효력시작일</REPTEXT>
+     <SCRTEXT_S>효력일</SCRTEXT_S>
+     <SCRTEXT_M>효력 시작일</SCRTEXT_M>
+     <SCRTEXT_L>효력 시작일</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Dată început valabilitate (BTCI)</DDTEXT>
+     <REPTEXT>Valab.DeLa</REPTEXT>
+     <SCRTEXT_S>Valabil</SCRTEXT_S>
+     <SCRTEXT_M>Valab.DeLa</SCRTEXT_M>
+     <SCRTEXT_L>Valabil de la</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Veljavno od datuma (BTCI)</DDTEXT>
+     <REPTEXT>Veljav.od</REPTEXT>
+     <SCRTEXT_S>Veljavno</SCRTEXT_S>
+     <SCRTEXT_M>Veljavno od</SCRTEXT_M>
+     <SCRTEXT_L>Veljavno od</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Vrijedi od datuma (BTCI)</DDTEXT>
+     <REPTEXT>Vrijedi od</REPTEXT>
+     <SCRTEXT_S>Važeće</SCRTEXT_S>
+     <SCRTEXT_M>Vrijedi od</SCRTEXT_M>
+     <SCRTEXT_L>Vrijedi od</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Sah dari tarikh (BTCI)</DDTEXT>
+     <REPTEXT>Sah dari</REPTEXT>
+     <SCRTEXT_S>Sah</SCRTEXT_S>
+     <SCRTEXT_M>Sah dari</SCRTEXT_M>
+     <SCRTEXT_L>Sah dari</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Дата початку дії (BTCI)</DDTEXT>
+     <REPTEXT>Дійсно з</REPTEXT>
+     <SCRTEXT_S>Чинний</SCRTEXT_S>
+     <SCRTEXT_M>Дійсно з</SCRTEXT_M>
+     <SCRTEXT_L>Дійсно з</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>صالح من التاريخ (BTCI)</DDTEXT>
+     <REPTEXT>صالح من</REPTEXT>
+     <SCRTEXT_S>صالح</SCRTEXT_S>
+     <SCRTEXT_M>صالح من</SCRTEXT_M>
+     <SCRTEXT_L>صالح من</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>תקף מתאריך -BTCI-</DDTEXT>
+     <REPTEXT>בתוקף מ-</REPTEXT>
+     <SCRTEXT_S>תקף</SCRTEXT_S>
+     <SCRTEXT_M>בתוקף מ-</SCRTEXT_M>
+     <SCRTEXT_L>בתוקף מ-</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Od data platnosti (BTCI)</DDTEXT>
+     <REPTEXT>Platí od</REPTEXT>
+     <SCRTEXT_S>Platí</SCRTEXT_S>
+     <SCRTEXT_M>Platí od</SCRTEXT_M>
+     <SCRTEXT_L>Platí od</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Datum gültig ab (BTCI)</DDTEXT>
+     <REPTEXT>Gültig ab</REPTEXT>
+     <SCRTEXT_S>Gültig</SCRTEXT_S>
+     <SCRTEXT_M>Gültig ab</SCRTEXT_M>
+     <SCRTEXT_L>Gültig ab</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Date de début de validité (BTCI)</DDTEXT>
+     <REPTEXT>Déb.valid.</REPTEXT>
+     <SCRTEXT_S>Déb.valid.</SCRTEXT_S>
+     <SCRTEXT_M>Début valid.</SCRTEXT_M>
+     <SCRTEXT_L>Début validité</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Ισχύει από ημερομηνία (ΒΤCΙ)</DDTEXT>
+     <REPTEXT>Ισχύς από</REPTEXT>
+     <SCRTEXT_S>Εγκυρο</SCRTEXT_S>
+     <SCRTEXT_M>Ισχύς από</SCRTEXT_M>
+     <SCRTEXT_L>Ισχύς από</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Érvényesség kezdete dátum (BTCI)</DDTEXT>
+     <REPTEXT>Érv. kezd.</REPTEXT>
+     <SCRTEXT_S>Érvényes</SCRTEXT_S>
+     <SCRTEXT_M>Érv. kezd.</SCRTEXT_M>
+     <SCRTEXT_L>Érvény. kezdete</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Data inizio validità (BTCI)</DDTEXT>
+     <REPTEXT>In. val.</REPTEXT>
+     <SCRTEXT_S>Valido</SCRTEXT_S>
+     <SCRTEXT_M>In. val.</SCRTEXT_M>
+     <SCRTEXT_L>Inizio validità</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>有効開始日 (BTCI)</DDTEXT>
+     <REPTEXT>有効開始日</REPTEXT>
+     <SCRTEXT_S>有効</SCRTEXT_S>
+     <SCRTEXT_M>有効開始日</SCRTEXT_M>
+     <SCRTEXT_L>有効開始日</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Dato gyldig fra (BTCI)</DDTEXT>
+     <REPTEXT>Gyldig fra</REPTEXT>
+     <SCRTEXT_S>Gyldig</SCRTEXT_S>
+     <SCRTEXT_M>Gyldig fra</SCRTEXT_M>
+     <SCRTEXT_L>Gyldig fra</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Ważne od - data (wprowadz. wsadowe)</DDTEXT>
+     <REPTEXT>Ważne od</REPTEXT>
+     <SCRTEXT_S>Ważne</SCRTEXT_S>
+     <SCRTEXT_M>Ważne od</SCRTEXT_M>
+     <SCRTEXT_L>Ważne od</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>生效日期 (BTCI)</DDTEXT>
+     <REPTEXT>生效日期</REPTEXT>
+     <SCRTEXT_S>有效</SCRTEXT_S>
+     <SCRTEXT_M>生效日期</SCRTEXT_M>
+     <SCRTEXT_L>生效日期</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Datum geldig vanaf (BTCI)</DDTEXT>
+     <REPTEXT>Geldig van</REPTEXT>
+     <SCRTEXT_S>Geldig</SCRTEXT_S>
+     <SCRTEXT_M>Geldig van</SCRTEXT_M>
+     <SCRTEXT_L>Geldig van</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Gyldig-fra-dato (BTCI)</DDTEXT>
+     <REPTEXT>Gyldig fra</REPTEXT>
+     <SCRTEXT_S>Gyldig</SCRTEXT_S>
+     <SCRTEXT_M>Gyldig fra</SCRTEXT_M>
+     <SCRTEXT_L>Gyldig fra</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Data do início da validade (BTCI)</DDTEXT>
+     <REPTEXT>Vál.desde</REPTEXT>
+     <SCRTEXT_S>Válido</SCRTEXT_S>
+     <SCRTEXT_M>Válido desde</SCRTEXT_M>
+     <SCRTEXT_L>Válido desde</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Od dátumu platnosti (BTCI)</DDTEXT>
+     <REPTEXT>Platné od</REPTEXT>
+     <SCRTEXT_S>Platné</SCRTEXT_S>
+     <SCRTEXT_M>Platné od</SCRTEXT_M>
+     <SCRTEXT_L>Platné od</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Дата действительна с (BTCI)</DDTEXT>
+     <REPTEXT>Действ. с</REPTEXT>
+     <SCRTEXT_S>Действит.</SCRTEXT_S>
+     <SCRTEXT_M>Действит. с</SCRTEXT_M>
+     <SCRTEXT_L>Действительно с</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Fecha válida desde (BTCI)</DDTEXT>
+     <REPTEXT>Válido de</REPTEXT>
+     <SCRTEXT_S>Válido</SCRTEXT_S>
+     <SCRTEXT_M>Válido de</SCRTEXT_M>
+     <SCRTEXT_L>Válido de</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Geçerlilik başlangıcı (BTCI)</DDTEXT>
+     <REPTEXT>Gçrl.bşl.</REPTEXT>
+     <SCRTEXT_S>Geçerli</SCRTEXT_S>
+     <SCRTEXT_M>Gçrl.bşl.</SCRTEXT_M>
+     <SCRTEXT_L>Geçerlilik bşl.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Voimassaolon alkupäivämäärä (BTCI)</DDTEXT>
+     <REPTEXT>Voim. alku</REPTEXT>
+     <SCRTEXT_S>Voimassa</SCRTEXT_S>
+     <SCRTEXT_M>Voim. alku</SCRTEXT_M>
+     <SCRTEXT_L>Voim.olon alku</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Datum gäller från (BTCI)</DDTEXT>
+     <REPTEXT>Gäller fr.</REPTEXT>
+     <SCRTEXT_S>Giltig</SCRTEXT_S>
+     <SCRTEXT_M>Gäller från</SCRTEXT_M>
+     <SCRTEXT_L>Gäller från</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Валиден от дата (BTCI)</DDTEXT>
+     <REPTEXT>Валиден от</REPTEXT>
+     <SCRTEXT_S>Валид.</SCRTEXT_S>
+     <SCRTEXT_M>Валиден от</SCRTEXT_M>
+     <SCRTEXT_L>Валиден от</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Važi od datuma (BTCI)</DDTEXT>
+     <REPTEXT>Važi od</REPTEXT>
+     <SCRTEXT_S>Važeće</SCRTEXT_S>
+     <SCRTEXT_M>Važi od</SCRTEXT_M>
+     <SCRTEXT_L>Važi od</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Жарамдылықтың басталу күні (BTCI)</DDTEXT>
+     <REPTEXT>ЖарМерБас</REPTEXT>
+     <SCRTEXT_S>Жар.мрз.</SCRTEXT_S>
+     <SCRTEXT_M>ЖарМерБас</SCRTEXT_M>
+     <SCRTEXT_L>ЖарМерБас</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

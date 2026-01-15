@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_NRTAB</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_AS4TAB</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>18</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>13</SCRLEN2>
+    <SCRLEN3>30</SCRLEN3>
+    <DDTEXT>Group table name</DDTEXT>
+    <REPTEXT>Group table</REPTEXT>
+    <SCRTEXT_S>Group tab.</SCRTEXT_S>
+    <SCRTEXT_M>Group table</SCRTEXT_M>
+    <SCRTEXT_L>Group table</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>组表名</DDTEXT>
+     <REPTEXT>组表</REPTEXT>
+     <SCRTEXT_S>组表</SCRTEXT_S>
+     <SCRTEXT_M>组表</SCRTEXT_M>
+     <SCRTEXT_L>组表</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>ชื่อตารางกลุ่ม</DDTEXT>
+     <REPTEXT>ตารางกลุ่ม</REPTEXT>
+     <SCRTEXT_S>ตารางกลุ่ม</SCRTEXT_S>
+     <SCRTEXT_M>ตารางกลุ่ม</SCRTEXT_M>
+     <SCRTEXT_L>ตารางกลุ่ม</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>그룹테이블이름</DDTEXT>
+     <REPTEXT>그룹테이블</REPTEXT>
+     <SCRTEXT_S>그룹테이블</SCRTEXT_S>
+     <SCRTEXT_M>그룹테이블</SCRTEXT_M>
+     <SCRTEXT_L>그룹테이블</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Nume tabel de grup</DDTEXT>
+     <REPTEXT>Tabel de grup</REPTEXT>
+     <SCRTEXT_S>Tab.grup</SCRTEXT_S>
+     <SCRTEXT_M>Tabel de grup</SCRTEXT_M>
+     <SCRTEXT_L>Tabel de grup</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Ime tabele skupin</DDTEXT>
+     <REPTEXT>Tabela skupin</REPTEXT>
+     <SCRTEXT_S>Tab.skup.</SCRTEXT_S>
+     <SCRTEXT_M>Tabela skupin</SCRTEXT_M>
+     <SCRTEXT_L>Tabela skupin</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Naziv tabele grupe</DDTEXT>
+     <REPTEXT>Tabela grupe</REPTEXT>
+     <SCRTEXT_S>Tab.grupe</SCRTEXT_S>
+     <SCRTEXT_M>Tabela grupe</SCRTEXT_M>
+     <SCRTEXT_L>Tabela grupe</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Nama jadual kumpulan</DDTEXT>
+     <REPTEXT>Jadual kumpulan</REPTEXT>
+     <SCRTEXT_S>Jad. kump.</SCRTEXT_S>
+     <SCRTEXT_M>Jad kumpulan</SCRTEXT_M>
+     <SCRTEXT_L>Jadual kumpulan</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Ім&apos;я таблиці груп</DDTEXT>
+     <REPTEXT>Таблиця груп</REPTEXT>
+     <SCRTEXT_S>Табл.груп</SCRTEXT_S>
+     <SCRTEXT_M>Таблиця груп</SCRTEXT_M>
+     <SCRTEXT_L>Таблиця груп</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>اسم جدول المجموعة</DDTEXT>
+     <REPTEXT>جدول المجموعة</REPTEXT>
+     <SCRTEXT_S>المجموعة</SCRTEXT_S>
+     <SCRTEXT_M>جدول المجموعة</SCRTEXT_M>
+     <SCRTEXT_L>جدول المجموعة</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>שם טבלת קבוצה</DDTEXT>
+     <REPTEXT>טבלת קבוצה</REPTEXT>
+     <SCRTEXT_S>טבלת קבוצה</SCRTEXT_S>
+     <SCRTEXT_M>טבלת קבוצה</SCRTEXT_M>
+     <SCRTEXT_L>טבלת קבוצה</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Název skupinové tabulky</DDTEXT>
+     <REPTEXT>Skupinová tabulka</REPTEXT>
+     <SCRTEXT_S>SkupTab</SCRTEXT_S>
+     <SCRTEXT_M>Skupin.tab.</SCRTEXT_M>
+     <SCRTEXT_L>Skupinová tabulka</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Name der Gruppentabelle</DDTEXT>
+     <REPTEXT>Gruppentabelle</REPTEXT>
+     <SCRTEXT_S>Gruppentab</SCRTEXT_S>
+     <SCRTEXT_M>Gruppentab.</SCRTEXT_M>
+     <SCRTEXT_L>Gruppentabelle</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Nom de la table de groupes</DDTEXT>
+     <REPTEXT>Table groupes</REPTEXT>
+     <SCRTEXT_S>Tab. grpes</SCRTEXT_S>
+     <SCRTEXT_M>Tab.groupes</SCRTEXT_M>
+     <SCRTEXT_L>Table groupes</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Ονομα πίνακα ομάδων</DDTEXT>
+     <REPTEXT>Πίνακας ομάδων</REPTEXT>
+     <SCRTEXT_S>Πίν.Ομάδων</SCRTEXT_S>
+     <SCRTEXT_M>Πίν.ομάδων</SCRTEXT_M>
+     <SCRTEXT_L>Πίνακας ομάδων</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Csoporttábla neve</DDTEXT>
+     <REPTEXT>Csoporttábla</REPTEXT>
+     <SCRTEXT_S>Csoporttáb</SCRTEXT_S>
+     <SCRTEXT_M>Csoporttábla</SCRTEXT_M>
+     <SCRTEXT_L>Csoporttábla</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Nome della tabella gruppi</DDTEXT>
+     <REPTEXT>Tabella gruppi</REPTEXT>
+     <SCRTEXT_S>Tab.gruppi</SCRTEXT_S>
+     <SCRTEXT_M>Tab. gruppi</SCRTEXT_M>
+     <SCRTEXT_L>Tab. gruppi</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>グループテーブル名</DDTEXT>
+     <REPTEXT>グループテーブル</REPTEXT>
+     <SCRTEXT_S>Group Tab.</SCRTEXT_S>
+     <SCRTEXT_M>Group Table</SCRTEXT_M>
+     <SCRTEXT_L>グループテーブル</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Navn på gruppetabel</DDTEXT>
+     <REPTEXT>Gruppetabel</REPTEXT>
+     <SCRTEXT_S>Gruppetab.</SCRTEXT_S>
+     <SCRTEXT_M>Gruppetabel</SCRTEXT_M>
+     <SCRTEXT_L>Gruppetabel</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Nazwa tabeli grupy</DDTEXT>
+     <REPTEXT>Tabela grupy</REPTEXT>
+     <SCRTEXT_S>Tab. grupy</SCRTEXT_S>
+     <SCRTEXT_M>Tab. grupy</SCRTEXT_M>
+     <SCRTEXT_L>Tabela grupy</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>群組表名稱</DDTEXT>
+     <REPTEXT>群組表</REPTEXT>
+     <SCRTEXT_S>群組表</SCRTEXT_S>
+     <SCRTEXT_M>群組表</SCRTEXT_M>
+     <SCRTEXT_L>群組表</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Naam van groepstabel</DDTEXT>
+     <REPTEXT>Groepstabel</REPTEXT>
+     <SCRTEXT_S>Groepstab.</SCRTEXT_S>
+     <SCRTEXT_M>Groepstabel</SCRTEXT_M>
+     <SCRTEXT_L>Groepstabel</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Navn på gruppetabellen</DDTEXT>
+     <REPTEXT>Gruppetabell</REPTEXT>
+     <SCRTEXT_S>Gruppetab.</SCRTEXT_S>
+     <SCRTEXT_M>Gruppetabell</SCRTEXT_M>
+     <SCRTEXT_L>Gruppetabell</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Nome da tabela de grupos</DDTEXT>
+     <REPTEXT>Tabela de grupos</REPTEXT>
+     <SCRTEXT_S>Tab.grupos</SCRTEXT_S>
+     <SCRTEXT_M>Tabela grupos</SCRTEXT_M>
+     <SCRTEXT_L>Tabela de grupos</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Názov tabuľky skupiny</DDTEXT>
+     <REPTEXT>Tabuľka skupiny</REPTEXT>
+     <SCRTEXT_S>Tab.skup.</SCRTEXT_S>
+     <SCRTEXT_M>Tab.skupiny</SCRTEXT_M>
+     <SCRTEXT_L>Tabuľka skupiny</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Имя таблицы групп номеров</DDTEXT>
+     <REPTEXT>Таблица групп</REPTEXT>
+     <SCRTEXT_S>ТаблГрупп</SCRTEXT_S>
+     <SCRTEXT_M>Таблица групп</SCRTEXT_M>
+     <SCRTEXT_L>Таблица групп номеров</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Nombre de la tabla de grupos</DDTEXT>
+     <REPTEXT>Tabla grupos</REPTEXT>
+     <SCRTEXT_S>Tb. grupos</SCRTEXT_S>
+     <SCRTEXT_M>Tabla grupos</SCRTEXT_M>
+     <SCRTEXT_L>Tabla grupos</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Grup tablosunun adı</DDTEXT>
+     <REPTEXT>Grup tablosu</REPTEXT>
+     <SCRTEXT_S>Grup tb.</SCRTEXT_S>
+     <SCRTEXT_M>Grup tablosu</SCRTEXT_M>
+     <SCRTEXT_L>Grup tablosu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Ryhmätaulun nimi</DDTEXT>
+     <REPTEXT>Ryhmätaulu</REPTEXT>
+     <SCRTEXT_S>Ryhmätaulu</SCRTEXT_S>
+     <SCRTEXT_M>Ryhmätaulu</SCRTEXT_M>
+     <SCRTEXT_L>Ryhmätaulu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Namn på grupptabell</DDTEXT>
+     <REPTEXT>Grupptabell</REPTEXT>
+     <SCRTEXT_S>Grupptab.</SCRTEXT_S>
+     <SCRTEXT_M>Grupptabell</SCRTEXT_M>
+     <SCRTEXT_L>Grupptabell</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Име на таблицата на групи</DDTEXT>
+     <REPTEXT>Таблица на групи</REPTEXT>
+     <SCRTEXT_S>Табл.групи</SCRTEXT_S>
+     <SCRTEXT_M>Табл.на групи</SCRTEXT_M>
+     <SCRTEXT_L>Таблица на групи</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Ime tabele grupe</DDTEXT>
+     <REPTEXT>Tabela grupe</REPTEXT>
+     <SCRTEXT_S>TabGrupe</SCRTEXT_S>
+     <SCRTEXT_M>Tabela grupe</SCRTEXT_M>
+     <SCRTEXT_L>Tabela grupe</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Топ кестесінің аты</DDTEXT>
+     <REPTEXT>Топ кестесінің аты</REPTEXT>
+     <SCRTEXT_S>ТопКесАты</SCRTEXT_S>
+     <SCRTEXT_M>ТопКестесАты</SCRTEXT_M>
+     <SCRTEXT_L>Топ кестесінің аты</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

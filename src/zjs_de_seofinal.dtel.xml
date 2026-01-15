@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_SEOFINAL</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>CHAR1_X</DOMNAME>
+    <HEADLEN>05</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Flag for final class/method</DDTEXT>
+    <REPTEXT>Final</REPTEXT>
+    <SCRTEXT_S>Final</SCRTEXT_S>
+    <SCRTEXT_M>Final</SCRTEXT_M>
+    <SCRTEXT_L>Final</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>标志：最终类/方法</DDTEXT>
+     <REPTEXT>最终</REPTEXT>
+     <SCRTEXT_S>最终</SCRTEXT_S>
+     <SCRTEXT_M>最终</SCRTEXT_M>
+     <SCRTEXT_L>最终</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>최종 클래스/방법 플래그</DDTEXT>
+     <REPTEXT>최종</REPTEXT>
+     <SCRTEXT_S>최종</SCRTEXT_S>
+     <SCRTEXT_M>최종</SCRTEXT_M>
+     <SCRTEXT_L>최종</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Znak finální třídy/metody</DDTEXT>
+     <REPTEXT>Fin.</REPTEXT>
+     <SCRTEXT_S>Finální</SCRTEXT_S>
+     <SCRTEXT_M>Finální</SCRTEXT_M>
+     <SCRTEXT_L>Finální</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Kennzeichen Finale Klasse/Methode</DDTEXT>
+     <REPTEXT>Final</REPTEXT>
+     <SCRTEXT_S>Final</SCRTEXT_S>
+     <SCRTEXT_M>Final</SCRTEXT_M>
+     <SCRTEXT_L>Final</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Code de classe/méthode finale</DDTEXT>
+     <REPTEXT>Final</REPTEXT>
+     <SCRTEXT_S>Final</SCRTEXT_S>
+     <SCRTEXT_M>Final</SCRTEXT_M>
+     <SCRTEXT_L>Final</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Kód: finális osztály/módszer</DDTEXT>
+     <REPTEXT>Finál</REPTEXT>
+     <SCRTEXT_S>Finál</SCRTEXT_S>
+     <SCRTEXT_M>Finál</SCRTEXT_M>
+     <SCRTEXT_L>Finál</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Flag classe/metodo finali</DDTEXT>
+     <REPTEXT>Fin.</REPTEXT>
+     <SCRTEXT_S>Finale</SCRTEXT_S>
+     <SCRTEXT_M>Finale</SCRTEXT_M>
+     <SCRTEXT_L>Finale</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>フラグ: クラス/メソッドが final か</DDTEXT>
+     <REPTEXT>Final</REPTEXT>
+     <SCRTEXT_S>Final</SCRTEXT_S>
+     <SCRTEXT_M>Final</SCRTEXT_M>
+     <SCRTEXT_L>Final</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Wskaźnik klasy/metody końcowej</DDTEXT>
+     <REPTEXT>Końc.</REPTEXT>
+     <SCRTEXT_S>Końcowy</SCRTEXT_S>
+     <SCRTEXT_M>Końcowy</SCRTEXT_M>
+     <SCRTEXT_L>Końcowy</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Teken eindklasse/-methode</DDTEXT>
+     <REPTEXT>Eind.</REPTEXT>
+     <SCRTEXT_S>Eind.</SCRTEXT_S>
+     <SCRTEXT_M>Eind.</SCRTEXT_M>
+     <SCRTEXT_L>Eind.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Código final classe/método</DDTEXT>
+     <REPTEXT>Final</REPTEXT>
+     <SCRTEXT_S>Final</SCRTEXT_S>
+     <SCRTEXT_M>Final</SCRTEXT_M>
+     <SCRTEXT_L>Final</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Znak finálnej triedy/metódy</DDTEXT>
+     <REPTEXT>Koneč</REPTEXT>
+     <SCRTEXT_S>Konečný</SCRTEXT_S>
+     <SCRTEXT_M>Konečný</SCRTEXT_M>
+     <SCRTEXT_L>Konečný</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Индикатор конечного класса/метода</DDTEXT>
+     <REPTEXT>Кон.</REPTEXT>
+     <SCRTEXT_S>Конечный</SCRTEXT_S>
+     <SCRTEXT_M>Конечный</SCRTEXT_M>
+     <SCRTEXT_L>Конечный</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Indicador clase/método final</DDTEXT>
+     <REPTEXT>Final</REPTEXT>
+     <SCRTEXT_S>Final</SCRTEXT_S>
+     <SCRTEXT_M>Final</SCRTEXT_M>
+     <SCRTEXT_L>Final</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

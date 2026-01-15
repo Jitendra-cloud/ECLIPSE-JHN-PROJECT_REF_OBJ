@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_SEOPARTIALLYIMP</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>CHAR1_X</DOMNAME>
+    <HEADLEN>55</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>20</SCRLEN2>
+    <SCRLEN3>40</SCRLEN3>
+    <DDTEXT>Indicator for Partially Implemented Interfaces</DDTEXT>
+    <REPTEXT>Partially Implemented Interface</REPTEXT>
+    <SCRTEXT_S>Partial</SCRTEXT_S>
+    <SCRTEXT_M>Partial</SCRTEXT_M>
+    <SCRTEXT_L>Partially Implemented</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>部分实施接口的指示器</DDTEXT>
+     <REPTEXT>部分实施接口</REPTEXT>
+     <SCRTEXT_S>部分</SCRTEXT_S>
+     <SCRTEXT_M>部分</SCRTEXT_M>
+     <SCRTEXT_L>部分实施</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>지시자 - 일부 구현된 인터페이스</DDTEXT>
+     <REPTEXT>일부 구현된 인터페이스</REPTEXT>
+     <SCRTEXT_S>부분</SCRTEXT_S>
+     <SCRTEXT_M>부분</SCRTEXT_M>
+     <SCRTEXT_L>일부 구현됨</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Znak pro částečně implementovaná rozhraní</DDTEXT>
+     <REPTEXT>Částečně implementované rozhraní</REPTEXT>
+     <SCRTEXT_S>Částeč.</SCRTEXT_S>
+     <SCRTEXT_M>Částeč.</SCRTEXT_M>
+     <SCRTEXT_L>Částečně implementované</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Kennzeichen für Teilweise Implementierte Interfaces</DDTEXT>
+     <REPTEXT>Teilweise Implementiertes Interface</REPTEXT>
+     <SCRTEXT_S>Teilweise</SCRTEXT_S>
+     <SCRTEXT_M>Teilweise</SCRTEXT_M>
+     <SCRTEXT_L>Teilweise Implementiert</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Code pour interfaces implémentées partiellement</DDTEXT>
+     <REPTEXT>Interface implémentée partiellement</REPTEXT>
+     <SCRTEXT_S>Partiell.</SCRTEXT_S>
+     <SCRTEXT_M>Partiellement</SCRTEXT_M>
+     <SCRTEXT_L>Implémenté partiellement</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Kód: részben implementált interfészek</DDTEXT>
+     <REPTEXT>Részben implementált interfészek</REPTEXT>
+     <SCRTEXT_S>Részben</SCRTEXT_S>
+     <SCRTEXT_M>Részben</SCRTEXT_M>
+     <SCRTEXT_L>Részben implementálva</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Indicatore per interfacce parzialmente implementate</DDTEXT>
+     <REPTEXT>Interfaccia parzialmente implementata</REPTEXT>
+     <SCRTEXT_S>Parz.</SCRTEXT_S>
+     <SCRTEXT_M>Parzialmente</SCRTEXT_M>
+     <SCRTEXT_L>Parzialmente impl.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>部分的に実装されたインタフェースの区分</DDTEXT>
+     <REPTEXT>部分的に実装されたインタフェース</REPTEXT>
+     <SCRTEXT_S>部分</SCRTEXT_S>
+     <SCRTEXT_M>部分</SCRTEXT_M>
+     <SCRTEXT_L>部分的に実装</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Wskaźnik dla częściowo zaimplementowanych interfejsów</DDTEXT>
+     <REPTEXT>Częściowo zaimplementowany interfejs</REPTEXT>
+     <SCRTEXT_S>Częściowo</SCRTEXT_S>
+     <SCRTEXT_M>Częściowo</SCRTEXT_M>
+     <SCRTEXT_L>Częściowo zaimplementowany</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Teken voor gedeeltelijk geïmplementeerde interfaces</DDTEXT>
+     <REPTEXT>Gedeeltelijk geïmplement. interface</REPTEXT>
+     <SCRTEXT_S>Deels</SCRTEXT_S>
+     <SCRTEXT_M>Gedeelt.</SCRTEXT_M>
+     <SCRTEXT_L>Gedeelt. geïmplement.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Código para interfaces parcialmente implementadas</DDTEXT>
+     <REPTEXT>Interface parcialmente implementada</REPTEXT>
+     <SCRTEXT_S>Parcialm.</SCRTEXT_S>
+     <SCRTEXT_M>Parcialmente</SCRTEXT_M>
+     <SCRTEXT_L>Parcialmente implementada</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Znak pre čiastočne implementované rozhrania</DDTEXT>
+     <REPTEXT>Čiastočne implementované rozhranie</REPTEXT>
+     <SCRTEXT_S>Čiastočne</SCRTEXT_S>
+     <SCRTEXT_M>Čiastočne</SCRTEXT_M>
+     <SCRTEXT_L>Čiastočne implementované</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Индикатор для частично реализованных интерфейсов</DDTEXT>
+     <REPTEXT>Частично реализованный интерфейс</REPTEXT>
+     <SCRTEXT_S>Частично</SCRTEXT_S>
+     <SCRTEXT_M>Частично</SCRTEXT_M>
+     <SCRTEXT_L>Частично реализованный</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Ratio para interfase implementadas parcialmente</DDTEXT>
+     <REPTEXT>Interfase implementadas parcialmente</REPTEXT>
+     <SCRTEXT_S>Parcialm.</SCRTEXT_S>
+     <SCRTEXT_M>Parcialmente</SCRTEXT_M>
+     <SCRTEXT_L>Implementado parcialmente</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_XPRIMARY</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_XFELD</DOMNAME>
+    <HEADLEN>30</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>30</SCRLEN3>
+    <DDTEXT>Primary SAP Currency Code for ISO Code</DDTEXT>
+    <REPTEXT>Priamry SAP Code for ISO Code</REPTEXT>
+    <SCRTEXT_S>Primary</SCRTEXT_S>
+    <SCRTEXT_M>Primary</SCRTEXT_M>
+    <SCRTEXT_L>Priamry SAP Code for ISO Code</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>ISO 代码的主 SAP 货币代码</DDTEXT>
+     <REPTEXT>ISO 代码的主 SAP 代码</REPTEXT>
+     <SCRTEXT_S>主要</SCRTEXT_S>
+     <SCRTEXT_M>主要</SCRTEXT_M>
+     <SCRTEXT_L>ISO 代码的主 SAP 代码</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>รหัสหลักสกุลเงิน SAP สำหรับรหัส ISO</DDTEXT>
+     <REPTEXT>รหัสหลัก SAP สำหรับรหัส ISO</REPTEXT>
+     <SCRTEXT_S>รหัสหลัก</SCRTEXT_S>
+     <SCRTEXT_M>รหัสหลัก</SCRTEXT_M>
+     <SCRTEXT_L>รหัสหลัก SAP สำหรับรหัส ISO</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>ISO 코드에 대한 기본 SAP 통화 코드</DDTEXT>
+     <REPTEXT>ISO 코드에 대한 기본 SAP 코드</REPTEXT>
+     <SCRTEXT_S>기본</SCRTEXT_S>
+     <SCRTEXT_M>기본</SCRTEXT_M>
+     <SCRTEXT_L>ISO 코드에 대한 기본 SAP 코드</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Cod monedă SAP primar pt.cod ISO</DDTEXT>
+     <REPTEXT>Cod SAP primar pt.cod ISO</REPTEXT>
+     <SCRTEXT_S>Primar</SCRTEXT_S>
+     <SCRTEXT_M>Primar</SCRTEXT_M>
+     <SCRTEXT_L>Cod SAP primar pt.cod ISO</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Primarna SAP-šifra valute za ISO-kodo</DDTEXT>
+     <REPTEXT>Primarna SAP-šifra za ISO-kodo</REPTEXT>
+     <SCRTEXT_S>Primarno</SCRTEXT_S>
+     <SCRTEXT_M>Primarno</SCRTEXT_M>
+     <SCRTEXT_L>Primarna SAP-šifra za ISO-kodo</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Primarna SAP šifra valute za ISO šifru</DDTEXT>
+     <REPTEXT>Primarna SAP šifra za ISO kod</REPTEXT>
+     <SCRTEXT_S>Primarno</SCRTEXT_S>
+     <SCRTEXT_M>Primarno</SCRTEXT_M>
+     <SCRTEXT_L>Primarna SAP šifra za ISO kod</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>SAP Currency Code Utama for ISO Code</DDTEXT>
+     <REPTEXT>Kod SAP Utama untuk Kod ISO</REPTEXT>
+     <SCRTEXT_S>Utama</SCRTEXT_S>
+     <SCRTEXT_M>Utama</SCRTEXT_M>
+     <SCRTEXT_L>Kod SAP Utama untuk Kod ISO</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Первинний SAP код валюти для коду ISO</DDTEXT>
+     <REPTEXT>Первинний код SAP для коду ISO</REPTEXT>
+     <SCRTEXT_S>Первинний</SCRTEXT_S>
+     <SCRTEXT_M>Первинний</SCRTEXT_M>
+     <SCRTEXT_L>Первинний код SAP для коду ISO</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>رمز عملة SAP الأساسية لرمز ISO</DDTEXT>
+     <REPTEXT>رمز SAP الأساسي لرمز الأيزو</REPTEXT>
+     <SCRTEXT_S>أساسي</SCRTEXT_S>
+     <SCRTEXT_M>أساسي</SCRTEXT_M>
+     <SCRTEXT_L>رمز SAP الأساسي لرمز الأيزو</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>קוד מטבע SAP ראשי עבור קוד ISO</DDTEXT>
+     <REPTEXT>קוד SAP ראשי עבור קוד ISO</REPTEXT>
+     <SCRTEXT_S>עיקרי</SCRTEXT_S>
+     <SCRTEXT_M>עיקרי</SCRTEXT_M>
+     <SCRTEXT_L>קוד SAP ראשי עבור קוד ISO</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Primární kód měny SAP ke kódu ISO</DDTEXT>
+     <REPTEXT>Prim.kód měny SAP ke kódu ISO</REPTEXT>
+     <SCRTEXT_S>Primár.</SCRTEXT_S>
+     <SCRTEXT_M>Primár.</SCRTEXT_M>
+     <SCRTEXT_L>Prim.kód měny SAP ke kódu ISO</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>primärer SAP-Währungscode zum ISO-Code</DDTEXT>
+     <REPTEXT>primärer SAP-Code zum ISO-Code</REPTEXT>
+     <SCRTEXT_S>primär</SCRTEXT_S>
+     <SCRTEXT_M>primär</SCRTEXT_M>
+     <SCRTEXT_L>primärer SAP-Code zum ISO-Code</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Code de devise SAP primaire pour code ISO</DDTEXT>
+     <REPTEXT>Code SAP primaire pr code ISO</REPTEXT>
+     <SCRTEXT_S>Primaire</SCRTEXT_S>
+     <SCRTEXT_M>Primaire</SCRTEXT_M>
+     <SCRTEXT_L>Code SAP primaire pr code ISO</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Αρχικός Κωδικός Νομίσματος SAP για Κωδικό ISO</DDTEXT>
+     <REPTEXT>Αρχικός κωδ.SAP για κωδικ.ISO</REPTEXT>
+     <SCRTEXT_S>Αρχικό</SCRTEXT_S>
+     <SCRTEXT_M>Αρχικό</SCRTEXT_M>
+     <SCRTEXT_L>Αρχικός κωδ.SAP για κωδικ.ISO</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Elsődleges SAP-pénznemkód az ISO-kódhoz</DDTEXT>
+     <REPTEXT>Elsődl.SAP-pénznemkód ISO-hoz</REPTEXT>
+     <SCRTEXT_S>elsődleges</SCRTEXT_S>
+     <SCRTEXT_M>elsődleges</SCRTEXT_M>
+     <SCRTEXT_L>Elsődl.SAP-pénznemkód ISO-hoz</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Codice divisa SAP primario del codice ISO</DDTEXT>
+     <REPTEXT>Codice SAP prim. del cod. ISO</REPTEXT>
+     <SCRTEXT_S>Primario</SCRTEXT_S>
+     <SCRTEXT_M>Primario</SCRTEXT_M>
+     <SCRTEXT_L>Codice SAP prim. del cod. ISO</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>ISO コードに対する第一 SAP 通貨コード</DDTEXT>
+     <REPTEXT>ISO コードの第一 SAP コード</REPTEXT>
+     <SCRTEXT_S>第一</SCRTEXT_S>
+     <SCRTEXT_M>第一</SCRTEXT_M>
+     <SCRTEXT_L>ISO コードの第一 SAP コード</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Primær SAP-valutakode til ISO-kode</DDTEXT>
+     <REPTEXT>Primær SAP-kode til ISO-kode</REPTEXT>
+     <SCRTEXT_S>Primær</SCRTEXT_S>
+     <SCRTEXT_M>Primær</SCRTEXT_M>
+     <SCRTEXT_L>Primær SAP-kode til ISO-kode</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Pierwotny kod waluty SAP do kodu ISO</DDTEXT>
+     <REPTEXT>Pierwotny kod SAP do kodu ISO</REPTEXT>
+     <SCRTEXT_S>Pierwotny</SCRTEXT_S>
+     <SCRTEXT_M>Pierwotny</SCRTEXT_M>
+     <SCRTEXT_L>Pierwotny kod SAP do kodu ISO</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>ISO 代碼的主要 SAP 幣別代碼</DDTEXT>
+     <REPTEXT>ISO 代碼的主要 SAP 代碼</REPTEXT>
+     <SCRTEXT_S>主要</SCRTEXT_S>
+     <SCRTEXT_M>主要</SCRTEXT_M>
+     <SCRTEXT_L>ISO 代碼的主要 SAP 代碼</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Primaire SAP-valutacode van ISO-code</DDTEXT>
+     <REPTEXT>Primaire SAP-code van ISO-code</REPTEXT>
+     <SCRTEXT_S>Primair</SCRTEXT_S>
+     <SCRTEXT_M>Primair</SCRTEXT_M>
+     <SCRTEXT_L>Primaire SAP-code van ISO-code</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Primær SAP-valutakode for ISO-kode</DDTEXT>
+     <REPTEXT>Primær SAP-kode for ISO-kode</REPTEXT>
+     <SCRTEXT_S>Primær</SCRTEXT_S>
+     <SCRTEXT_M>Primær</SCRTEXT_M>
+     <SCRTEXT_L>Primær SAP-kode for ISO-kode</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Código primário de moeda SAP para código ISO</DDTEXT>
+     <REPTEXT>Código primário SAP p/cód.ISO</REPTEXT>
+     <SCRTEXT_S>primário</SCRTEXT_S>
+     <SCRTEXT_M>primário</SCRTEXT_M>
+     <SCRTEXT_L>Código primário SAP p/cód.ISO</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Primárny kód meny SAP pre kód ISO</DDTEXT>
+     <REPTEXT>Primárny kód SAP pre kód ISO</REPTEXT>
+     <SCRTEXT_S>Primár.</SCRTEXT_S>
+     <SCRTEXT_M>Primár.</SCRTEXT_M>
+     <SCRTEXT_L>Primárny kód SAP pre kód ISO</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>первичный код валюты SAP для кода ISO</DDTEXT>
+     <REPTEXT>первич. SAP-код для кода ISO</REPTEXT>
+     <SCRTEXT_S>первичн.</SCRTEXT_S>
+     <SCRTEXT_M>первичн.</SCRTEXT_M>
+     <SCRTEXT_L>первич. SAP-код для кода ISO</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Código moneda SAP primario p.código ISO</DDTEXT>
+     <REPTEXT>Cód.SAP primario p.cód.ISO</REPTEXT>
+     <SCRTEXT_S>Primario</SCRTEXT_S>
+     <SCRTEXT_M>Primario</SCRTEXT_M>
+     <SCRTEXT_L>Cód.SAP primario p.cód.ISO</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>ISO kodu için birincil SAP para birimi kodu</DDTEXT>
+     <REPTEXT>ISO kodu için brncl.SAP kodu</REPTEXT>
+     <SCRTEXT_S>Birincil</SCRTEXT_S>
+     <SCRTEXT_M>Birincil</SCRTEXT_M>
+     <SCRTEXT_L>ISO kodu için brncl.SAP kodu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>ISO-koodin ensisijainen SAP-valuuttakoodi</DDTEXT>
+     <REPTEXT>ISO-koodin ensisij. SAP-koodi</REPTEXT>
+     <SCRTEXT_S>Ensisij.</SCRTEXT_S>
+     <SCRTEXT_M>Ensisij.</SCRTEXT_M>
+     <SCRTEXT_L>ISO-koodin ensisij. SAP-koodi</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Primär SAP-valutakod för ISO-kod</DDTEXT>
+     <REPTEXT>Primär SAP-kod för ISO-kod</REPTEXT>
+     <SCRTEXT_S>Primär</SCRTEXT_S>
+     <SCRTEXT_M>Primär</SCRTEXT_M>
+     <SCRTEXT_L>Primär SAP-kod för ISO-kod</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Първостепенен курсов код на SAP за код на ISP</DDTEXT>
+     <REPTEXT>Първичен SAP код за ISO код</REPTEXT>
+     <SCRTEXT_S>Първичен</SCRTEXT_S>
+     <SCRTEXT_M>Първичен</SCRTEXT_M>
+     <SCRTEXT_L>Първичен SAP код за ISO код</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Primarna SAP šifra valute za ISO kod</DDTEXT>
+     <REPTEXT>Primarna SAP šifra za ISO kod</REPTEXT>
+     <SCRTEXT_S>Primarno</SCRTEXT_S>
+     <SCRTEXT_M>Primarno</SCRTEXT_M>
+     <SCRTEXT_L>Primarna SAP šifra za ISO kod</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>ISO кодына арналған алғашқы SAP валютасы коды</DDTEXT>
+     <REPTEXT>ISO коды үшін бастапқы SAP</REPTEXT>
+     <SCRTEXT_S>Алғашқы</SCRTEXT_S>
+     <SCRTEXT_M>Алғашқы</SCRTEXT_M>
+     <SCRTEXT_L>ISO коды үшін бастапқы SAP</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

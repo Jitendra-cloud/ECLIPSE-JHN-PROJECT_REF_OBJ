@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CCNOCASCAD</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_X</DOMNAME>
+    <HEADLEN>09</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>18</SCRLEN2>
+    <SCRLEN3>35</SCRLEN3>
+    <DDTEXT>Client control: No client cascade for upgrade import</DDTEXT>
+    <REPTEXT>NoCascade</REPTEXT>
+    <SCRTEXT_S>No cascade</SCRTEXT_S>
+    <SCRTEXT_M>No SAP upgrade</SCRTEXT_M>
+    <SCRTEXT_L>Protection against SAP upgrade</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>客户控制：没有升级输入的客户串联</DDTEXT>
+     <REPTEXT>NoCascade</REPTEXT>
+     <SCRTEXT_S>没有级联</SCRTEXT_S>
+     <SCRTEXT_M>没有 SAP 升级</SCRTEXT_M>
+     <SCRTEXT_L>禁止 SAP 升级</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>클라이언트제어: SAP 업그레이드중 보호</DDTEXT>
+     <REPTEXT>보호</REPTEXT>
+     <SCRTEXT_S>보호</SCRTEXT_S>
+     <SCRTEXT_M>SAP upgrade중 보호</SCRTEXT_M>
+     <SCRTEXT_L>SAP 업그레이드중 보호</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Řízení klientů: pro upgrade importu žádná kaskáda klientů</DDTEXT>
+     <REPTEXT>nocascade</REPTEXT>
+     <SCRTEXT_S>nocascade</SCRTEXT_S>
+     <SCRTEXT_M>žádný Upgrade SAP</SCRTEXT_M>
+     <SCRTEXT_L>Ochrana proti upgrade SAP</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>MandantSteuerung: Keine Mandantenkaskad. für Upgrade-Import</DDTEXT>
+     <REPTEXT>nocascade</REPTEXT>
+     <SCRTEXT_S>nocascade</SCRTEXT_S>
+     <SCRTEXT_M>kein SAP Upgrade</SCRTEXT_M>
+     <SCRTEXT_L>Schutz gegen SAP-Upgrade</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Pilotage mandant : auc. cascade mdt avec import mise à niv.</DDTEXT>
+     <REPTEXT>Auc.casc.</REPTEXT>
+     <SCRTEXT_S>Auc.casc.</SCRTEXT_S>
+     <SCRTEXT_M>Auc.M.à.niv. SAP</SCRTEXT_M>
+     <SCRTEXT_L>Protec./ mise à niv. SAP</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Mandantvezérlés: nincs mandant-cascade import-upgrade-nél</DDTEXT>
+     <REPTEXT>nocascade</REPTEXT>
+     <SCRTEXT_S>nocascade</SCRTEXT_S>
+     <SCRTEXT_M>Nincs SAP-upgrade</SCRTEXT_M>
+     <SCRTEXT_L>Védelem SAP-upgrade ellen</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Controllo mand.: ness. cascata mandante per import.aggiorn.</DDTEXT>
+     <REPTEXT>nocascade</REPTEXT>
+     <SCRTEXT_S>nocascade</SCRTEXT_S>
+     <SCRTEXT_M>Nessun SAP Upgrade</SCRTEXT_M>
+     <SCRTEXT_L>Protezione contro SAP-Upgrade</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>client 制御: アップグレード import 用 client カスケードなし</DDTEXT>
+     <REPTEXT>NoCascade</REPTEXT>
+     <SCRTEXT_S>No cascade</SCRTEXT_S>
+     <SCRTEXT_M>SAP upgrade なし</SCRTEXT_M>
+     <SCRTEXT_L>SAP upgrade に対する保護</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Sterowanie mand.: Brak kaskady mand. dla importu upgrade&apos;u</DDTEXT>
+     <REPTEXT>nocascade</REPTEXT>
+     <SCRTEXT_S>nocascade</SCRTEXT_S>
+     <SCRTEXT_M>Brak nowej wer.SAP</SCRTEXT_M>
+     <SCRTEXT_L>Ochrona przed nową wersją SAP</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Mandantbesturing: geen mandantcascade voor upgrade-import</DDTEXT>
+     <REPTEXT>nocascade</REPTEXT>
+     <SCRTEXT_S>nocascade</SCRTEXT_S>
+     <SCRTEXT_M>Geen SAP-upgrade</SCRTEXT_M>
+     <SCRTEXT_L>Beveiliging tegen SAP-upgrade</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Controle mandante: s/cascata mandante p/importação upgrade</DDTEXT>
+     <REPTEXT>Nocascade</REPTEXT>
+     <SCRTEXT_S>No cascade</SCRTEXT_S>
+     <SCRTEXT_M>Nenhum upgrade SAP</SCRTEXT_M>
+     <SCRTEXT_L>Proteção contra upgrade SAP</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Riad.klientov: Pre import p.upgrade žiadne kaskád.klientov</DDTEXT>
+     <REPTEXT>nocascade</REPTEXT>
+     <SCRTEXT_S>nocascade</SCRTEXT_S>
+     <SCRTEXT_M>žiadnyUpgrade SAP</SCRTEXT_M>
+     <SCRTEXT_L>Ochrana proti SAP-Upgrade</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Упр. мандантами: без каскад. манданта при импорте апгрейда</DDTEXT>
+     <REPTEXT>НетКаскад</REPTEXT>
+     <SCRTEXT_S>НетКаскад</SCRTEXT_S>
+     <SCRTEXT_M>нет SAP-апгрейда</SCRTEXT_M>
+     <SCRTEXT_L>Защита от SAP-апгрейда</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Control mandante: sin cascada mand.para importación upgrade</DDTEXT>
+     <REPTEXT>noCascada</REPTEXT>
+     <SCRTEXT_S>no cascada</SCRTEXT_S>
+     <SCRTEXT_M>no upgrade SAP</SCRTEXT_M>
+     <SCRTEXT_L>protección contra upgrade SAP</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

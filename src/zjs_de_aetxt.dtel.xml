@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_AETXT</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>TEXT40</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>40</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Change number description</DDTEXT>
+    <REPTEXT>Change number description</REPTEXT>
+    <SCRTEXT_S>Desc.</SCRTEXT_S>
+    <SCRTEXT_M>Description</SCRTEXT_M>
+    <SCRTEXT_L>Description</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>更改号描述</DDTEXT>
+     <REPTEXT>更改号描述</REPTEXT>
+     <SCRTEXT_S>描述</SCRTEXT_S>
+     <SCRTEXT_M>描述</SCRTEXT_M>
+     <SCRTEXT_L>描述</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>คำอธิบายเลขที่การเปลี่ยนแปลง</DDTEXT>
+     <REPTEXT>คำอธิบายเลขที่การเปลี่ยนแปลง</REPTEXT>
+     <SCRTEXT_S>คำอธิบาย</SCRTEXT_S>
+     <SCRTEXT_M>คำอธิบาย</SCRTEXT_M>
+     <SCRTEXT_L>คำอธิบาย</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>변경 번호 내역</DDTEXT>
+     <REPTEXT>변경 번호 내역</REPTEXT>
+     <SCRTEXT_S>내역</SCRTEXT_S>
+     <SCRTEXT_M>내역</SCRTEXT_M>
+     <SCRTEXT_L>내역</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Descriere număr modificare</DDTEXT>
+     <REPTEXT>Descriere număr modificare</REPTEXT>
+     <SCRTEXT_S>Descriere</SCRTEXT_S>
+     <SCRTEXT_M>Descriere</SCRTEXT_M>
+     <SCRTEXT_L>Descriere</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Kratki tekst - številka spremembe</DDTEXT>
+     <REPTEXT>Oznaka številke spremembe</REPTEXT>
+     <SCRTEXT_S>Oznaka</SCRTEXT_S>
+     <SCRTEXT_M>Oznaka</SCRTEXT_M>
+     <SCRTEXT_L>Oznaka</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Opis broja promjene</DDTEXT>
+     <REPTEXT>Opis broja promjene</REPTEXT>
+     <SCRTEXT_S>Opis</SCRTEXT_S>
+     <SCRTEXT_M>Opis</SCRTEXT_M>
+     <SCRTEXT_L>Opis</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Perihalan nombor perubahan</DDTEXT>
+     <REPTEXT>Perihalan nombor perubahan</REPTEXT>
+     <SCRTEXT_S>Perihalan</SCRTEXT_S>
+     <SCRTEXT_M>Perihalan</SCRTEXT_M>
+     <SCRTEXT_L>Perihalan</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Опис номера зміни</DDTEXT>
+     <REPTEXT>Опис номера зміни</REPTEXT>
+     <SCRTEXT_S>Опис</SCRTEXT_S>
+     <SCRTEXT_M>Опис</SCRTEXT_M>
+     <SCRTEXT_L>Опис</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>وصف رقم التغيير</DDTEXT>
+     <REPTEXT>وصف رقم التغيير</REPTEXT>
+     <SCRTEXT_S>الوصف</SCRTEXT_S>
+     <SCRTEXT_M>الوصف</SCRTEXT_M>
+     <SCRTEXT_L>الوصف</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>תאור מספר שינוי</DDTEXT>
+     <REPTEXT>תאור מספר שינוי</REPTEXT>
+     <SCRTEXT_S>תיאור</SCRTEXT_S>
+     <SCRTEXT_M>תיאור</SCRTEXT_M>
+     <SCRTEXT_L>תיאור</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Krátký text čísla změny</DDTEXT>
+     <REPTEXT>Označení čísla změny</REPTEXT>
+     <SCRTEXT_S>Označení</SCRTEXT_S>
+     <SCRTEXT_M>Označení</SCRTEXT_M>
+     <SCRTEXT_L>Označení</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Kurztext Änderungsnummer</DDTEXT>
+     <REPTEXT>Bezeichnung Änderungsnummer</REPTEXT>
+     <SCRTEXT_S>Bezeich</SCRTEXT_S>
+     <SCRTEXT_M>Bezeichnung</SCRTEXT_M>
+     <SCRTEXT_L>Bezeichnung</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Désignation N° modif.</DDTEXT>
+     <REPTEXT>Désignation N° modification</REPTEXT>
+     <SCRTEXT_S>Désignat.</SCRTEXT_S>
+     <SCRTEXT_M>Désignation</SCRTEXT_M>
+     <SCRTEXT_L>Désignation</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Αλλαγή περιγραφής αριθμού</DDTEXT>
+     <REPTEXT>Αλλαγή περιγραφής αριθμού</REPTEXT>
+     <SCRTEXT_S>Περιγρ.</SCRTEXT_S>
+     <SCRTEXT_M>Περιγραφή</SCRTEXT_M>
+     <SCRTEXT_L>Περιγραφή</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Módosítási szám rövid szövege</DDTEXT>
+     <REPTEXT>Módosítási szám megnevezése</REPTEXT>
+     <SCRTEXT_S>Megnevezés</SCRTEXT_S>
+     <SCRTEXT_M>Megnevezés</SCRTEXT_M>
+     <SCRTEXT_L>Megnevezés</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Testo breve numero modifica</DDTEXT>
+     <REPTEXT>Definizione numero di modifica</REPTEXT>
+     <SCRTEXT_S>Definiz.</SCRTEXT_S>
+     <SCRTEXT_M>Definizione</SCRTEXT_M>
+     <SCRTEXT_L>Definizione</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>変更番号テキスト</DDTEXT>
+     <REPTEXT>変更番号テキスト</REPTEXT>
+     <SCRTEXT_S>テキスト</SCRTEXT_S>
+     <SCRTEXT_M>テキスト</SCRTEXT_M>
+     <SCRTEXT_L>テキスト</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Korttekst ændringsnummer</DDTEXT>
+     <REPTEXT>Betegnelse ændringsnummer</REPTEXT>
+     <SCRTEXT_S>Betegnelse</SCRTEXT_S>
+     <SCRTEXT_M>Betegnelse</SCRTEXT_M>
+     <SCRTEXT_L>Betegnelse</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Krótki tekst numeru zmiany</DDTEXT>
+     <REPTEXT>Oznaczenie numeru zmiany</REPTEXT>
+     <SCRTEXT_S>Oznacz.</SCRTEXT_S>
+     <SCRTEXT_M>Oznaczenie</SCRTEXT_M>
+     <SCRTEXT_L>Oznaczenie</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>更改號碼說明</DDTEXT>
+     <REPTEXT>更改號碼說明</REPTEXT>
+     <SCRTEXT_S>說明</SCRTEXT_S>
+     <SCRTEXT_M>說明</SCRTEXT_M>
+     <SCRTEXT_L>說明</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Korte tekst wijzigingsnummer</DDTEXT>
+     <REPTEXT>Omschrijving wijzigingsnummer</REPTEXT>
+     <SCRTEXT_S>Omschr.</SCRTEXT_S>
+     <SCRTEXT_M>Omschrijving</SCRTEXT_M>
+     <SCRTEXT_L>Omschrijving</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Korttekst - endringsnummer</DDTEXT>
+     <REPTEXT>Betegnelse - endringsnummer</REPTEXT>
+     <SCRTEXT_S>Betegnelse</SCRTEXT_S>
+     <SCRTEXT_M>Betegnelse</SCRTEXT_M>
+     <SCRTEXT_L>Betegnelse</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Texto breve nº modificação</DDTEXT>
+     <REPTEXT>Denominação nº modificação</REPTEXT>
+     <SCRTEXT_S>Denom.</SCRTEXT_S>
+     <SCRTEXT_M>Denominação</SCRTEXT_M>
+     <SCRTEXT_L>Denominação</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Krátky text čísla zmeny</DDTEXT>
+     <REPTEXT>Krátky text čísla zmeny</REPTEXT>
+     <SCRTEXT_S>Označenie</SCRTEXT_S>
+     <SCRTEXT_M>Označenie</SCRTEXT_M>
+     <SCRTEXT_L>Označenie</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Краткий текст/№ изменений</DDTEXT>
+     <REPTEXT>Обозначение номера изменений</REPTEXT>
+     <SCRTEXT_S>Название</SCRTEXT_S>
+     <SCRTEXT_M>Название</SCRTEXT_M>
+     <SCRTEXT_L>Название</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Texto breve número modificación</DDTEXT>
+     <REPTEXT>Denom.núm.modificación</REPTEXT>
+     <SCRTEXT_S>Denomin.</SCRTEXT_S>
+     <SCRTEXT_M>Denominación</SCRTEXT_M>
+     <SCRTEXT_L>Denominación</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Değişiklik numarası kısa metni</DDTEXT>
+     <REPTEXT>Değişiklik no.tanımı</REPTEXT>
+     <SCRTEXT_S>Tanım</SCRTEXT_S>
+     <SCRTEXT_M>Tanım</SCRTEXT_M>
+     <SCRTEXT_L>Tanım</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Muutosnumeron lyhyt selitys</DDTEXT>
+     <REPTEXT>Muutosnumeron nimitys</REPTEXT>
+     <SCRTEXT_S>Nimitys</SCRTEXT_S>
+     <SCRTEXT_M>Nimitys</SCRTEXT_M>
+     <SCRTEXT_L>Nimitys</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Beteckning på ändringsnummer</DDTEXT>
+     <REPTEXT>Beteckning på ändringsnummer</REPTEXT>
+     <SCRTEXT_S>Beteckn.</SCRTEXT_S>
+     <SCRTEXT_M>Beteckning</SCRTEXT_M>
+     <SCRTEXT_L>Beteckning</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Описание номер на промяна</DDTEXT>
+     <REPTEXT>Описание номер на промяна</REPTEXT>
+     <SCRTEXT_S>Описание</SCRTEXT_S>
+     <SCRTEXT_M>Описание</SCRTEXT_M>
+     <SCRTEXT_L>Описание</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Opis broja promene</DDTEXT>
+     <REPTEXT>Opis broja promene</REPTEXT>
+     <SCRTEXT_S>Opis</SCRTEXT_S>
+     <SCRTEXT_M>Opis</SCRTEXT_M>
+     <SCRTEXT_L>Opis</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Өзгеріс нөмірінің сипаттамасы</DDTEXT>
+     <REPTEXT>Өзгеріс нөмірінің сипаттамасы</REPTEXT>
+     <SCRTEXT_S>Сипаттама</SCRTEXT_S>
+     <SCRTEXT_M>Сипаттама</SCRTEXT_M>
+     <SCRTEXT_L>Сипаттама</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

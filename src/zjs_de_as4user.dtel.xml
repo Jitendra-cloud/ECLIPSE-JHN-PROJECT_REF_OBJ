@@ -1,0 +1,283 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_AS4USER</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_AS4USER</DOMNAME>
+    <HEADLEN>12</HEADLEN>
+    <SCRLEN2>18</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Last Changed By</DDTEXT>
+    <REPTEXT>Author</REPTEXT>
+    <SCRTEXT_M>Last Changed By</SCRTEXT_M>
+    <SCRTEXT_L>Last Changed By</SCRTEXT_L>
+    <AUTHCLASS>01</AUTHCLASS>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>上次更改者</DDTEXT>
+     <REPTEXT>作者</REPTEXT>
+     <SCRTEXT_M>上次更改者</SCRTEXT_M>
+     <SCRTEXT_L>上次更改者</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>เปลี่ยนแปลงครั้งล่าสุดโดย</DDTEXT>
+     <REPTEXT>ผู้สร้าง</REPTEXT>
+     <SCRTEXT_M>เปลี่ยนล่าสุดโดย</SCRTEXT_M>
+     <SCRTEXT_L>เปลี่ยนล่าสุดโดย</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>최종 변경자</DDTEXT>
+     <REPTEXT>작성자</REPTEXT>
+     <SCRTEXT_M>최종 변경자</SCRTEXT_M>
+     <SCRTEXT_L>최종 변경자</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Ultima modificare de</DDTEXT>
+     <REPTEXT>Autor</REPTEXT>
+     <SCRTEXT_M>Ult.modif.de</SCRTEXT_M>
+     <SCRTEXT_L>Ultima modificare de</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Avtor zadnje spremembe</DDTEXT>
+     <REPTEXT>Avtor</REPTEXT>
+     <SCRTEXT_M>Zadnji spremenil</SCRTEXT_M>
+     <SCRTEXT_L>Zadnji spremenil</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Zadnji promijenio</DDTEXT>
+     <REPTEXT>Autor</REPTEXT>
+     <SCRTEXT_M>Zadnji promijenio</SCRTEXT_M>
+     <SCRTEXT_L>Zadnji promijenio</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Terakhir Diubah oleh</DDTEXT>
+     <REPTEXT>Pengarang</REPTEXT>
+     <SCRTEXT_M>Terakhir Diubh olh</SCRTEXT_M>
+     <SCRTEXT_L>Terakhir Diubah oleh</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Автор останньої зміни</DDTEXT>
+     <REPTEXT>Автор</REPTEXT>
+     <SCRTEXT_M>Автор остан.зміни</SCRTEXT_M>
+     <SCRTEXT_L>Автор остан.зміни</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>آخر تغيير بواسطة</DDTEXT>
+     <REPTEXT>مؤلف</REPTEXT>
+     <SCRTEXT_M>آخر تغيير بواسطة</SCRTEXT_M>
+     <SCRTEXT_L>آخر تغيير بواسطة</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>שונה לאחרונה על ידי</DDTEXT>
+     <REPTEXT>מחבר</REPTEXT>
+     <SCRTEXT_M>שונ.לאחרונה ע&quot;י</SCRTEXT_M>
+     <SCRTEXT_L>שונה לאחרונה על ידי</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Autor poslední změny</DDTEXT>
+     <REPTEXT>Autor</REPTEXT>
+     <SCRTEXT_M>Autor posl.změny</SCRTEXT_M>
+     <SCRTEXT_L>Autor posl.změny</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Autor der letzten Änderung</DDTEXT>
+     <REPTEXT>Autor</REPTEXT>
+     <SCRTEXT_M>Letzter Änderer</SCRTEXT_M>
+     <SCRTEXT_L>Letzter Änderer</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Auteur de la dernière modification</DDTEXT>
+     <REPTEXT>Auteur</REPTEXT>
+     <SCRTEXT_M>Mod. en dern. par</SCRTEXT_M>
+     <SCRTEXT_L>Modifié en dern. par</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Τελευταία Αλλαγή Από</DDTEXT>
+     <REPTEXT>Δημιουργός</REPTEXT>
+     <SCRTEXT_M>Τελ.Αλλαγή Από</SCRTEXT_M>
+     <SCRTEXT_L>Τελευταία Αλλαγή Από</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Az utolsó módosítás végrehajtója</DDTEXT>
+     <REPTEXT>Szerző</REPTEXT>
+     <SCRTEXT_M>Utolsó módosító</SCRTEXT_M>
+     <SCRTEXT_L>Utolsó módosító</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Autore dell&apos;ultima modifica</DDTEXT>
+     <REPTEXT>Autore</REPTEXT>
+     <SCRTEXT_M>Autore ult.mod.</SCRTEXT_M>
+     <SCRTEXT_L>Autore ult.mod.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>最終変更者</DDTEXT>
+     <REPTEXT>登録者</REPTEXT>
+     <SCRTEXT_M>最終変更者</SCRTEXT_M>
+     <SCRTEXT_L>最終変更者</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Senest ændret af</DDTEXT>
+     <REPTEXT>Oprettet af</REPTEXT>
+     <SCRTEXT_M>Senest ændret af</SCRTEXT_M>
+     <SCRTEXT_L>Senest ændret af</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Ostatnio zmienione przez</DDTEXT>
+     <REPTEXT>Autor</REPTEXT>
+     <SCRTEXT_M>Ost.zmien.przez</SCRTEXT_M>
+     <SCRTEXT_L>Ost. zmienione przez</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>上次更改者</DDTEXT>
+     <REPTEXT>作者</REPTEXT>
+     <SCRTEXT_M>上次更改者</SCRTEXT_M>
+     <SCRTEXT_L>上次更改者</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Laatste bewerker</DDTEXT>
+     <REPTEXT>Auteur</REPTEXT>
+     <SCRTEXT_M>Laatste bewerker</SCRTEXT_M>
+     <SCRTEXT_L>Laatste bewerker</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Sist endret av</DDTEXT>
+     <REPTEXT>Opprettet av</REPTEXT>
+     <SCRTEXT_M>Sist endret av</SCRTEXT_M>
+     <SCRTEXT_L>Sist endret av</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Autor da última modificação</DDTEXT>
+     <REPTEXT>Autor</REPTEXT>
+     <SCRTEXT_M>Último modificador</SCRTEXT_M>
+     <SCRTEXT_L>Último modificador</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Autor poslednej zmeny</DDTEXT>
+     <REPTEXT>Autor</REPTEXT>
+     <SCRTEXT_M>Naposledy zmenil</SCRTEXT_M>
+     <SCRTEXT_L>Naposledy zmenil</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Автор последнего изменения</DDTEXT>
+     <REPTEXT>Автор</REPTEXT>
+     <SCRTEXT_M>Автор изменения</SCRTEXT_M>
+     <SCRTEXT_L>Автор изменения</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Autor de la última modificación</DDTEXT>
+     <REPTEXT>Creado por</REPTEXT>
+     <SCRTEXT_M>Modificado por</SCRTEXT_M>
+     <SCRTEXT_L>Modificado por</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Son değişikliği yazan</DDTEXT>
+     <REPTEXT>Yazan</REPTEXT>
+     <SCRTEXT_M>Son değiştiren</SCRTEXT_M>
+     <SCRTEXT_L>Son değiştiren</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Viime muutoksen tekijä:</DDTEXT>
+     <REPTEXT>Tekijä</REPTEXT>
+     <SCRTEXT_M>Viime muuttaja</SCRTEXT_M>
+     <SCRTEXT_L>Viime muuttaja</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Senast ändrad av</DDTEXT>
+     <REPTEXT>Författare</REPTEXT>
+     <SCRTEXT_M>Senaste ändring av</SCRTEXT_M>
+     <SCRTEXT_L>Senaste ändring av</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Последно променен от</DDTEXT>
+     <REPTEXT>Автор</REPTEXT>
+     <SCRTEXT_M>Посл. променен от</SCRTEXT_M>
+     <SCRTEXT_L>Последно променен от</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Poslednji promenio</DDTEXT>
+     <REPTEXT>Autor</REPTEXT>
+     <SCRTEXT_M>Poslednji promenio</SCRTEXT_M>
+     <SCRTEXT_L>Poslednji promenio</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Соңғы өзгерткен</DDTEXT>
+     <REPTEXT>Автор</REPTEXT>
+     <SCRTEXT_M>Соңғы өзгерткен</SCRTEXT_M>
+     <SCRTEXT_L>Соңғы өзгерткен</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

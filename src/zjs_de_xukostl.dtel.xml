@@ -1,0 +1,318 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_XUKOSTL</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>CHAR8</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>08</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Cost center</DDTEXT>
+    <REPTEXT>Cost ctr</REPTEXT>
+    <SCRTEXT_S>Cost ctr</SCRTEXT_S>
+    <SCRTEXT_M>Cost center</SCRTEXT_M>
+    <SCRTEXT_L>Cost center</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <DEFFDNAME>COST CENTER</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>成本中心</DDTEXT>
+     <REPTEXT>成本中心</REPTEXT>
+     <SCRTEXT_S>成本中心</SCRTEXT_S>
+     <SCRTEXT_M>成本中心</SCRTEXT_M>
+     <SCRTEXT_L>成本中心</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>ศูนย์ต้นทุน</DDTEXT>
+     <REPTEXT>ศ.ต้นทุน</REPTEXT>
+     <SCRTEXT_S>ศ.ต้นทุน</SCRTEXT_S>
+     <SCRTEXT_M>ศูนย์ต้นทุน</SCRTEXT_M>
+     <SCRTEXT_L>ศูนย์ต้นทุน</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>코스트 센터</DDTEXT>
+     <REPTEXT>Cost ctr</REPTEXT>
+     <SCRTEXT_S>코스트센터</SCRTEXT_S>
+     <SCRTEXT_M>코스트 센터</SCRTEXT_M>
+     <SCRTEXT_L>코스트 센터</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Centru de cost</DDTEXT>
+     <REPTEXT>Ctr cost</REPTEXT>
+     <SCRTEXT_S>Ctr cost</SCRTEXT_S>
+     <SCRTEXT_M>Centru de cost</SCRTEXT_M>
+     <SCRTEXT_L>Centru de cost</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Stroškovno mesto</DDTEXT>
+     <REPTEXT>StršMest</REPTEXT>
+     <SCRTEXT_S>StršMest</SCRTEXT_S>
+     <SCRTEXT_M>Stroš. mesto</SCRTEXT_M>
+     <SCRTEXT_L>Stroškovno mesto</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Mjesto troška</DDTEXT>
+     <REPTEXT>Mj.troš.</REPTEXT>
+     <SCRTEXT_S>Mj.troška</SCRTEXT_S>
+     <SCRTEXT_M>Mjesto troška</SCRTEXT_M>
+     <SCRTEXT_L>Mjesto troška</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Pusat kos</DDTEXT>
+     <REPTEXT>Pst kos</REPTEXT>
+     <SCRTEXT_S>Pusat kos</SCRTEXT_S>
+     <SCRTEXT_M>Pusat kos</SCRTEXT_M>
+     <SCRTEXT_L>Pusat kos</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Місце виникнення витрат</DDTEXT>
+     <REPTEXT>Міс.в.в.</REPTEXT>
+     <SCRTEXT_S>Міс.в.в.</SCRTEXT_S>
+     <SCRTEXT_M>Міс.вин.вит.</SCRTEXT_M>
+     <SCRTEXT_L>Місце виникн.витрат</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>مركز التكلفة</DDTEXT>
+     <REPTEXT>التكلفة</REPTEXT>
+     <SCRTEXT_S>مركز تكلفة</SCRTEXT_S>
+     <SCRTEXT_M>مركز التكلفة</SCRTEXT_M>
+     <SCRTEXT_L>مركز التكلفة</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>מרכז עלות</DDTEXT>
+     <REPTEXT>מר. עלות</REPTEXT>
+     <SCRTEXT_S>מרכז עלות</SCRTEXT_S>
+     <SCRTEXT_M>מרכז עלות</SCRTEXT_M>
+     <SCRTEXT_L>מרכז עלות</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Nákl.středisko</DDTEXT>
+     <REPTEXT>NáklStř</REPTEXT>
+     <SCRTEXT_S>Nákl.stř.</SCRTEXT_S>
+     <SCRTEXT_M>Náklad.střed.</SCRTEXT_M>
+     <SCRTEXT_L>Nákl.středisko</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Kostenstelle</DDTEXT>
+     <REPTEXT>Kostenst</REPTEXT>
+     <SCRTEXT_S>Kostenst</SCRTEXT_S>
+     <SCRTEXT_M>Kostenstelle</SCRTEXT_M>
+     <SCRTEXT_L>Kostenstelle</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Centre de coûts</DDTEXT>
+     <REPTEXT>Centre</REPTEXT>
+     <SCRTEXT_S>Centre</SCRTEXT_S>
+     <SCRTEXT_M>Centre de coûts</SCRTEXT_M>
+     <SCRTEXT_L>Centre de coûts</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Κέντρο κόστους</DDTEXT>
+     <REPTEXT>ΚέντΚόστ</REPTEXT>
+     <SCRTEXT_S>Κέντ.Κόστ.</SCRTEXT_S>
+     <SCRTEXT_M>Κέντρο κόστους</SCRTEXT_M>
+     <SCRTEXT_L>Κέντρο κόστους</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Költséghely</DDTEXT>
+     <REPTEXT>KtgHely</REPTEXT>
+     <SCRTEXT_S>KtgHely</SCRTEXT_S>
+     <SCRTEXT_M>Költséghely</SCRTEXT_M>
+     <SCRTEXT_L>Költséghely</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Centro di costo</DDTEXT>
+     <REPTEXT>CdC</REPTEXT>
+     <SCRTEXT_S>CdC</SCRTEXT_S>
+     <SCRTEXT_M>Centro di costo</SCRTEXT_M>
+     <SCRTEXT_L>Centro di costo</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>原価センタ</DDTEXT>
+     <REPTEXT>原価 Ctr</REPTEXT>
+     <SCRTEXT_S>原価センタ</SCRTEXT_S>
+     <SCRTEXT_M>原価センタ</SCRTEXT_M>
+     <SCRTEXT_L>原価センタ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Omkostningssted</DDTEXT>
+     <REPTEXT>Omk.sted</REPTEXT>
+     <SCRTEXT_S>Omk.sted</SCRTEXT_S>
+     <SCRTEXT_M>Omkostningssted</SCRTEXT_M>
+     <SCRTEXT_L>Omkostningssted</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Miejsce powstawania kosztów</DDTEXT>
+     <REPTEXT>MPK</REPTEXT>
+     <SCRTEXT_S>MPK</SCRTEXT_S>
+     <SCRTEXT_M>MPK</SCRTEXT_M>
+     <SCRTEXT_L>MPK</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>成本中心</DDTEXT>
+     <REPTEXT>成本中心</REPTEXT>
+     <SCRTEXT_S>成本中心</SCRTEXT_S>
+     <SCRTEXT_M>成本中心</SCRTEXT_M>
+     <SCRTEXT_L>成本中心</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Kostenplaats</DDTEXT>
+     <REPTEXT>KostPlts</REPTEXT>
+     <SCRTEXT_S>KostPlaats</SCRTEXT_S>
+     <SCRTEXT_M>Kostenplaats</SCRTEXT_M>
+     <SCRTEXT_L>Kostenplaats</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Kostnadssted</DDTEXT>
+     <REPTEXT>Kostn.st</REPTEXT>
+     <SCRTEXT_S>Kostn.sted</SCRTEXT_S>
+     <SCRTEXT_M>Kostnadssted</SCRTEXT_M>
+     <SCRTEXT_L>Kostnadssted</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Centro de custo</DDTEXT>
+     <REPTEXT>CenCsts.</REPTEXT>
+     <SCRTEXT_S>CenCsts.</SCRTEXT_S>
+     <SCRTEXT_M>Centro de custo</SCRTEXT_M>
+     <SCRTEXT_L>Centro de custo</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Nákl.stredisko</DDTEXT>
+     <REPTEXT>NáklStr</REPTEXT>
+     <SCRTEXT_S>Nákl.str.</SCRTEXT_S>
+     <SCRTEXT_M>Nákl.stredisko</SCRTEXT_M>
+     <SCRTEXT_L>Nákl.stredisko</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Место возникновения затрат</DDTEXT>
+     <REPTEXT>МВЗ</REPTEXT>
+     <SCRTEXT_S>МВЗ</SCRTEXT_S>
+     <SCRTEXT_M>МВЗ</SCRTEXT_M>
+     <SCRTEXT_L>МВЗ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Centro de coste</DDTEXT>
+     <REPTEXT>Ce.coste</REPTEXT>
+     <SCRTEXT_S>Ce. coste</SCRTEXT_S>
+     <SCRTEXT_M>Centro coste</SCRTEXT_M>
+     <SCRTEXT_L>Centro de coste</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Masraf yeri</DDTEXT>
+     <REPTEXT>Msf.yeri</REPTEXT>
+     <SCRTEXT_S>Msf.yeri</SCRTEXT_S>
+     <SCRTEXT_M>Masraf yeri</SCRTEXT_M>
+     <SCRTEXT_L>Masraf yeri</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Kustannuspaikka</DDTEXT>
+     <REPTEXT>Kust.pka</REPTEXT>
+     <SCRTEXT_S>KustPaikka</SCRTEXT_S>
+     <SCRTEXT_M>Kustannuspaikka</SCRTEXT_M>
+     <SCRTEXT_L>Kustannuspaikka</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Kostnadsställe</DDTEXT>
+     <REPTEXT>Kst</REPTEXT>
+     <SCRTEXT_S>Kostn.st.</SCRTEXT_S>
+     <SCRTEXT_M>Kostnadsställe</SCRTEXT_M>
+     <SCRTEXT_L>Kostnadsställe</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Разходен център</DDTEXT>
+     <REPTEXT>РазхЦент</REPTEXT>
+     <SCRTEXT_S>РазхЦентър</SCRTEXT_S>
+     <SCRTEXT_M>Разходен център</SCRTEXT_M>
+     <SCRTEXT_L>Разходен център</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Mesto troška</DDTEXT>
+     <REPTEXT>Mes.tr.</REPTEXT>
+     <SCRTEXT_S>Mesto tr.</SCRTEXT_S>
+     <SCRTEXT_M>Mesto troška</SCRTEXT_M>
+     <SCRTEXT_L>Mesto troška</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Шығын көзі</DDTEXT>
+     <REPTEXT>ШығКөзі</REPTEXT>
+     <SCRTEXT_S>Шығын көзі</SCRTEXT_S>
+     <SCRTEXT_M>Шығын көзі</SCRTEXT_M>
+     <SCRTEXT_L>Шығын көзі</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

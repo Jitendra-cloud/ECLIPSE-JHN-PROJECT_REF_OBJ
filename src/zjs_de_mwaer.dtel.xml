@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_MWAER</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>WAERS</DOMNAME>
+    <HEADLEN>05</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Standard Currency in Client</DDTEXT>
+    <REPTEXT>Crcy</REPTEXT>
+    <SCRTEXT_S>Currency</SCRTEXT_S>
+    <SCRTEXT_M>Currency</SCRTEXT_M>
+    <SCRTEXT_L>Standard currency</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>客户端标准货币</DDTEXT>
+     <REPTEXT>货币</REPTEXT>
+     <SCRTEXT_S>货币</SCRTEXT_S>
+     <SCRTEXT_M>货币</SCRTEXT_M>
+     <SCRTEXT_L>标准货币</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>สกุลเงินมาตรฐานสำหรับไคลเอนท์</DDTEXT>
+     <REPTEXT>สง.</REPTEXT>
+     <SCRTEXT_S>สกุลเงิน</SCRTEXT_S>
+     <SCRTEXT_M>สกุลเงิน</SCRTEXT_M>
+     <SCRTEXT_L>สกุลเงินมาตรฐาน</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>클라이언트의 표준 통화</DDTEXT>
+     <REPTEXT>통화</REPTEXT>
+     <SCRTEXT_S>통화</SCRTEXT_S>
+     <SCRTEXT_M>통화</SCRTEXT_M>
+     <SCRTEXT_L>표준 통화</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Monedă standard la ansamblu client</DDTEXT>
+     <REPTEXT>Mdă</REPTEXT>
+     <SCRTEXT_S>Monedă</SCRTEXT_S>
+     <SCRTEXT_M>Mon.standard</SCRTEXT_M>
+     <SCRTEXT_L>Monedă standard</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Standardna valuta klienta</DDTEXT>
+     <REPTEXT>Val.</REPTEXT>
+     <SCRTEXT_S>Valuta</SCRTEXT_S>
+     <SCRTEXT_M>Std valuta</SCRTEXT_M>
+     <SCRTEXT_L>Standardna valuta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Standardna valuta u klijentu</DDTEXT>
+     <REPTEXT>Val.</REPTEXT>
+     <SCRTEXT_S>Valuta</SCRTEXT_S>
+     <SCRTEXT_M>Valuta</SCRTEXT_M>
+     <SCRTEXT_L>Standarnda valuta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Mata Wang Piawai dalam Pelanggan</DDTEXT>
+     <REPTEXT>Mt wg</REPTEXT>
+     <SCRTEXT_S>Mata wang</SCRTEXT_S>
+     <SCRTEXT_M>Mata Wang</SCRTEXT_M>
+     <SCRTEXT_L>Mata wang piawai</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Стандартна валюта у манданті</DDTEXT>
+     <REPTEXT>Вал.</REPTEXT>
+     <SCRTEXT_S>Валюта</SCRTEXT_S>
+     <SCRTEXT_M>Валюта</SCRTEXT_M>
+     <SCRTEXT_L>Стандартна валюта</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>العملة القياسية في العميل</DDTEXT>
+     <REPTEXT>عملة</REPTEXT>
+     <SCRTEXT_S>العملة</SCRTEXT_S>
+     <SCRTEXT_M>العملة</SCRTEXT_M>
+     <SCRTEXT_L>العملة القياسية</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>מטבע תקני בסביבה</DDTEXT>
+     <REPTEXT>מטבע</REPTEXT>
+     <SCRTEXT_S>מטבע</SCRTEXT_S>
+     <SCRTEXT_M>מטבע</SCRTEXT_M>
+     <SCRTEXT_L>מטבע תקני</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Standardní měna pro celého klienta</DDTEXT>
+     <REPTEXT>Měna</REPTEXT>
+     <SCRTEXT_S>Měna</SCRTEXT_S>
+     <SCRTEXT_M>Stand.měna</SCRTEXT_M>
+     <SCRTEXT_L>Standardní měna</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Standardwaehrung fuer den gesamten Mandanten</DDTEXT>
+     <REPTEXT>Währ.</REPTEXT>
+     <SCRTEXT_S>Währung</SCRTEXT_S>
+     <SCRTEXT_M>Std.Währung</SCRTEXT_M>
+     <SCRTEXT_L>Standard Währung</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Devise standard pour l&apos;ensemble du mandant</DDTEXT>
+     <REPTEXT>Dev.</REPTEXT>
+     <SCRTEXT_S>Devise</SCRTEXT_S>
+     <SCRTEXT_M>Devise std</SCRTEXT_M>
+     <SCRTEXT_L>Devise standard</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Πρότυπο Νόμισμα σε Εντολέα</DDTEXT>
+     <REPTEXT>Νόμ.</REPTEXT>
+     <SCRTEXT_S>Νόμισμα</SCRTEXT_S>
+     <SCRTEXT_M>Νόμισμα</SCRTEXT_M>
+     <SCRTEXT_L>Σταθερό νόμισμα</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Standard pénznem - teljes mandant</DDTEXT>
+     <REPTEXT>Pnem</REPTEXT>
+     <SCRTEXT_S>Pénznem</SCRTEXT_S>
+     <SCRTEXT_M>Stand.pénznem</SCRTEXT_M>
+     <SCRTEXT_L>Standard pénznem</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Divisa standard per tutti i mandanti</DDTEXT>
+     <REPTEXT>Div.</REPTEXT>
+     <SCRTEXT_S>Divisa</SCRTEXT_S>
+     <SCRTEXT_M>Divisa st.</SCRTEXT_M>
+     <SCRTEXT_L>Divisa standard</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>クライアントの標準通貨</DDTEXT>
+     <REPTEXT>通貨</REPTEXT>
+     <SCRTEXT_S>通貨</SCRTEXT_S>
+     <SCRTEXT_M>通貨</SCRTEXT_M>
+     <SCRTEXT_L>標準通貨</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Standardvaluta for hele klienten</DDTEXT>
+     <REPTEXT>Valu.</REPTEXT>
+     <SCRTEXT_S>Valuta</SCRTEXT_S>
+     <SCRTEXT_M>StandValuta</SCRTEXT_M>
+     <SCRTEXT_L>Standardvaluta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Standard. waluta dla mandanta</DDTEXT>
+     <REPTEXT>Wal.</REPTEXT>
+     <SCRTEXT_S>Waluta</SCRTEXT_S>
+     <SCRTEXT_M>Waluta stand.</SCRTEXT_M>
+     <SCRTEXT_L>Waluta standardowa</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>用戶端的標準貨幣</DDTEXT>
+     <REPTEXT>貨幣</REPTEXT>
+     <SCRTEXT_S>貨幣</SCRTEXT_S>
+     <SCRTEXT_M>貨幣</SCRTEXT_M>
+     <SCRTEXT_L>標準貨幣</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Standaardvaluta voor de gehele mandant</DDTEXT>
+     <REPTEXT>Val.</REPTEXT>
+     <SCRTEXT_S>Valuta</SCRTEXT_S>
+     <SCRTEXT_M>Stand.valuta</SCRTEXT_M>
+     <SCRTEXT_L>Standaardvaluta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Standardvaluta for alle klientene</DDTEXT>
+     <REPTEXT>Val.</REPTEXT>
+     <SCRTEXT_S>Valuta</SCRTEXT_S>
+     <SCRTEXT_M>Stand. valuta</SCRTEXT_M>
+     <SCRTEXT_L>Standard valuta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Moeda standard para todo o mandante</DDTEXT>
+     <REPTEXT>Moeda</REPTEXT>
+     <SCRTEXT_S>Moeda</SCRTEXT_S>
+     <SCRTEXT_M>Moeda standard</SCRTEXT_M>
+     <SCRTEXT_L>Moeda standard</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Štandardná mena pre celého klienta</DDTEXT>
+     <REPTEXT>Mena</REPTEXT>
+     <SCRTEXT_S>Mena</SCRTEXT_S>
+     <SCRTEXT_M>Štand.mena</SCRTEXT_M>
+     <SCRTEXT_L>Štandardná mena</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Стандартная валюта для всего манданта</DDTEXT>
+     <REPTEXT>Влт</REPTEXT>
+     <SCRTEXT_S>Валюта</SCRTEXT_S>
+     <SCRTEXT_M>Станд. валюта</SCRTEXT_M>
+     <SCRTEXT_L>Стандартн. валюта</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Moneda estándar para todo el mandante</DDTEXT>
+     <REPTEXT>Mon.</REPTEXT>
+     <SCRTEXT_S>Moneda</SCRTEXT_S>
+     <SCRTEXT_M>Moneda estánd.</SCRTEXT_M>
+     <SCRTEXT_L>Moneda estándar</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Tüm üst birimler için standart para birimi</DDTEXT>
+     <REPTEXT>PB</REPTEXT>
+     <SCRTEXT_S>PB</SCRTEXT_S>
+     <SCRTEXT_M>Standart PB</SCRTEXT_M>
+     <SCRTEXT_L>Standart PB</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Vakiovaluutta koko järjestelmälle</DDTEXT>
+     <REPTEXT>Val.</REPTEXT>
+     <SCRTEXT_S>Valuutta</SCRTEXT_S>
+     <SCRTEXT_M>Vakiovaluutta</SCRTEXT_M>
+     <SCRTEXT_L>Vakiovaluutta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Standardvaluta för hela klienten</DDTEXT>
+     <REPTEXT>Val.</REPTEXT>
+     <SCRTEXT_S>Valuta</SCRTEXT_S>
+     <SCRTEXT_M>Std.valuta</SCRTEXT_M>
+     <SCRTEXT_L>Standardvaluta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Стандартна валута в клиент</DDTEXT>
+     <REPTEXT>Валут</REPTEXT>
+     <SCRTEXT_S>Валута</SCRTEXT_S>
+     <SCRTEXT_M>Валута</SCRTEXT_M>
+     <SCRTEXT_L>Стандартна валута</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Standardna valuta u klijentu</DDTEXT>
+     <REPTEXT>Val.</REPTEXT>
+     <SCRTEXT_S>Valuta</SCRTEXT_S>
+     <SCRTEXT_M>Valuta</SCRTEXT_M>
+     <SCRTEXT_L>Standardna valuta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Клиенттегі стандартты валюта</DDTEXT>
+     <REPTEXT>Вал.</REPTEXT>
+     <SCRTEXT_S>Валюта</SCRTEXT_S>
+     <SCRTEXT_M>Валюта</SCRTEXT_M>
+     <SCRTEXT_L>Стандартты валюта</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

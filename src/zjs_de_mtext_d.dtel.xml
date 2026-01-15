@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_MTEXT_D</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>TEXT25</DOMNAME>
+    <HEADLEN>25</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Client name</DDTEXT>
+    <REPTEXT>Name</REPTEXT>
+    <SCRTEXT_S>Name</SCRTEXT_S>
+    <SCRTEXT_M>Name</SCRTEXT_M>
+    <SCRTEXT_L>Name</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>集团名</DDTEXT>
+     <REPTEXT>名称</REPTEXT>
+     <SCRTEXT_S>名称</SCRTEXT_S>
+     <SCRTEXT_M>名称</SCRTEXT_M>
+     <SCRTEXT_L>名称</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>ชื่อไคลเอนท์</DDTEXT>
+     <REPTEXT>ชื่อ</REPTEXT>
+     <SCRTEXT_S>ชื่อ</SCRTEXT_S>
+     <SCRTEXT_M>ชื่อ</SCRTEXT_M>
+     <SCRTEXT_L>ชื่อ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>클라이언트 이름</DDTEXT>
+     <REPTEXT>이름</REPTEXT>
+     <SCRTEXT_S>이름</SCRTEXT_S>
+     <SCRTEXT_M>이름</SCRTEXT_M>
+     <SCRTEXT_L>이름</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Nume client</DDTEXT>
+     <REPTEXT>Nume</REPTEXT>
+     <SCRTEXT_S>Nume</SCRTEXT_S>
+     <SCRTEXT_M>Nume</SCRTEXT_M>
+     <SCRTEXT_L>Nume</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Oznaka klienta</DDTEXT>
+     <REPTEXT>Oznaka</REPTEXT>
+     <SCRTEXT_S>Oznaka</SCRTEXT_S>
+     <SCRTEXT_M>Oznaka</SCRTEXT_M>
+     <SCRTEXT_L>Oznaka</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Naziv klijenta</DDTEXT>
+     <REPTEXT>Naziv</REPTEXT>
+     <SCRTEXT_S>Naziv</SCRTEXT_S>
+     <SCRTEXT_M>Naziv</SCRTEXT_M>
+     <SCRTEXT_L>Naziv</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Nama pelanggan</DDTEXT>
+     <REPTEXT>Nama</REPTEXT>
+     <SCRTEXT_S>Nama</SCRTEXT_S>
+     <SCRTEXT_M>Nama</SCRTEXT_M>
+     <SCRTEXT_L>Nama</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Ім&apos;я манданта</DDTEXT>
+     <REPTEXT>Ім&apos;я</REPTEXT>
+     <SCRTEXT_S>Ім&apos;я</SCRTEXT_S>
+     <SCRTEXT_M>Ім&apos;я</SCRTEXT_M>
+     <SCRTEXT_L>Ім&apos;я</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>اسم العميل</DDTEXT>
+     <REPTEXT>اسم</REPTEXT>
+     <SCRTEXT_S>اسم</SCRTEXT_S>
+     <SCRTEXT_M>اسم</SCRTEXT_M>
+     <SCRTEXT_L>اسم</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>שם סביבה</DDTEXT>
+     <REPTEXT>שם</REPTEXT>
+     <SCRTEXT_S>שם</SCRTEXT_S>
+     <SCRTEXT_M>שם</SCRTEXT_M>
+     <SCRTEXT_L>שם</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Označení klienta</DDTEXT>
+     <REPTEXT>Označení</REPTEXT>
+     <SCRTEXT_S>Ozn.</SCRTEXT_S>
+     <SCRTEXT_M>Označení</SCRTEXT_M>
+     <SCRTEXT_L>Označení</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Bezeichnung des Mandanten</DDTEXT>
+     <REPTEXT>Bezeichnung</REPTEXT>
+     <SCRTEXT_S>Bez.</SCRTEXT_S>
+     <SCRTEXT_M>Bezeichnung</SCRTEXT_M>
+     <SCRTEXT_L>Bezeichnung</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Désignation du mandant</DDTEXT>
+     <REPTEXT>Désignation</REPTEXT>
+     <SCRTEXT_S>Dés.</SCRTEXT_S>
+     <SCRTEXT_M>Désignation</SCRTEXT_M>
+     <SCRTEXT_L>Désignation</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Ονομα εντολέα</DDTEXT>
+     <REPTEXT>Ονομα</REPTEXT>
+     <SCRTEXT_S>Ονομα</SCRTEXT_S>
+     <SCRTEXT_M>Ονομα</SCRTEXT_M>
+     <SCRTEXT_L>Ονομα</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Mandant megnevezése</DDTEXT>
+     <REPTEXT>Megnevezés</REPTEXT>
+     <SCRTEXT_S>Megnevezés</SCRTEXT_S>
+     <SCRTEXT_M>Megnevezés</SCRTEXT_M>
+     <SCRTEXT_L>Megnevezés</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Denominazione mandante</DDTEXT>
+     <REPTEXT>Denominazione</REPTEXT>
+     <SCRTEXT_S>Denom.</SCRTEXT_S>
+     <SCRTEXT_M>Denominazione</SCRTEXT_M>
+     <SCRTEXT_L>Denominazione</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>クライアント名</DDTEXT>
+     <REPTEXT>名称</REPTEXT>
+     <SCRTEXT_S>名称</SCRTEXT_S>
+     <SCRTEXT_M>名称</SCRTEXT_M>
+     <SCRTEXT_L>名称</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Betegnelse for klient</DDTEXT>
+     <REPTEXT>Betegnelse</REPTEXT>
+     <SCRTEXT_S>Bet.</SCRTEXT_S>
+     <SCRTEXT_M>Betegnelse</SCRTEXT_M>
+     <SCRTEXT_L>Betegnelse</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Oznaczenie mandanta</DDTEXT>
+     <REPTEXT>Oznaczenie</REPTEXT>
+     <SCRTEXT_S>Oznaczenie</SCRTEXT_S>
+     <SCRTEXT_M>Oznaczenie</SCRTEXT_M>
+     <SCRTEXT_L>Oznaczenie</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>用戶端名稱</DDTEXT>
+     <REPTEXT>名稱</REPTEXT>
+     <SCRTEXT_S>名稱</SCRTEXT_S>
+     <SCRTEXT_M>名稱</SCRTEXT_M>
+     <SCRTEXT_L>名稱</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Omschrijving van de mandant</DDTEXT>
+     <REPTEXT>Omschrijving</REPTEXT>
+     <SCRTEXT_S>Omschr.</SCRTEXT_S>
+     <SCRTEXT_M>Omschrijving</SCRTEXT_M>
+     <SCRTEXT_L>Omschrijving</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Betegnelse på klienten</DDTEXT>
+     <REPTEXT>Betegnelse</REPTEXT>
+     <SCRTEXT_S>Betegnelse</SCRTEXT_S>
+     <SCRTEXT_M>Betegnelse</SCRTEXT_M>
+     <SCRTEXT_L>Betegnelse</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Denominação do mandante</DDTEXT>
+     <REPTEXT>Denominação</REPTEXT>
+     <SCRTEXT_S>Denom.</SCRTEXT_S>
+     <SCRTEXT_M>Denominação</SCRTEXT_M>
+     <SCRTEXT_L>Denominação</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Označenie klienta</DDTEXT>
+     <REPTEXT>Označenie</REPTEXT>
+     <SCRTEXT_S>Ozn.</SCRTEXT_S>
+     <SCRTEXT_M>Označenie</SCRTEXT_M>
+     <SCRTEXT_L>Označenie</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Название манданта</DDTEXT>
+     <REPTEXT>Название</REPTEXT>
+     <SCRTEXT_S>Назв.</SCRTEXT_S>
+     <SCRTEXT_M>Название</SCRTEXT_M>
+     <SCRTEXT_L>Название</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Denominación del mandante</DDTEXT>
+     <REPTEXT>Denominación</REPTEXT>
+     <SCRTEXT_S>Denomin.</SCRTEXT_S>
+     <SCRTEXT_M>Denominación</SCRTEXT_M>
+     <SCRTEXT_L>Denominación</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Üst birimin tanımı</DDTEXT>
+     <REPTEXT>Tanım</REPTEXT>
+     <SCRTEXT_S>Tanım</SCRTEXT_S>
+     <SCRTEXT_M>Tanım</SCRTEXT_M>
+     <SCRTEXT_L>Tanım</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Kirjausjärjestelmän nimitys</DDTEXT>
+     <REPTEXT>Nimitys</REPTEXT>
+     <SCRTEXT_S>Nimitys</SCRTEXT_S>
+     <SCRTEXT_M>Nimitys</SCRTEXT_M>
+     <SCRTEXT_L>Nimitys</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Klientbeteckning</DDTEXT>
+     <REPTEXT>Beteckning</REPTEXT>
+     <SCRTEXT_S>Bet.</SCRTEXT_S>
+     <SCRTEXT_M>Beteckning</SCRTEXT_M>
+     <SCRTEXT_L>Beteckning</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Име на клиента</DDTEXT>
+     <REPTEXT>Име</REPTEXT>
+     <SCRTEXT_S>Име</SCRTEXT_S>
+     <SCRTEXT_M>Име</SCRTEXT_M>
+     <SCRTEXT_L>Име</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Ime klijenta</DDTEXT>
+     <REPTEXT>Ime</REPTEXT>
+     <SCRTEXT_S>Ime</SCRTEXT_S>
+     <SCRTEXT_M>Ime</SCRTEXT_M>
+     <SCRTEXT_L>Ime</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Мандант атауы</DDTEXT>
+     <REPTEXT>Аты</REPTEXT>
+     <SCRTEXT_S>Аты</SCRTEXT_S>
+     <SCRTEXT_M>Аты</SCRTEXT_M>
+     <SCRTEXT_L>Аты</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

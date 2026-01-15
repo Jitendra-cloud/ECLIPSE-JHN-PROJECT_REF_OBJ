@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_AEFLG</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_XFELD</DOMNAME>
+    <HEADLEN>09</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Status allows changes</DDTEXT>
+    <REPTEXT>Chg poss</REPTEXT>
+    <SCRTEXT_S>Chg poss</SCRTEXT_S>
+    <SCRTEXT_M>Changes poss</SCRTEXT_M>
+    <SCRTEXT_L>Changes possible</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>状态允许更改</DDTEXT>
+     <REPTEXT>更改可能</REPTEXT>
+     <SCRTEXT_S>更改可能</SCRTEXT_S>
+     <SCRTEXT_M>可能修改</SCRTEXT_M>
+     <SCRTEXT_L>可能更改</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>สถานะอนุญาตการเปลี่ยนแปลง</DDTEXT>
+     <REPTEXT>Chg poss</REPTEXT>
+     <SCRTEXT_S>เปลี่ยนได้</SCRTEXT_S>
+     <SCRTEXT_M>เปลี่ยนแปลงได้</SCRTEXT_M>
+     <SCRTEXT_L>เปลี่ยนแปลงได้</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>상태허용변경</DDTEXT>
+     <REPTEXT>변경가능</REPTEXT>
+     <SCRTEXT_S>변경 가능</SCRTEXT_S>
+     <SCRTEXT_M>변경 가능</SCRTEXT_M>
+     <SCRTEXT_L>변경 가능</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Această stare permite modificări</DDTEXT>
+     <REPTEXT>Mod.pos.</REPTEXT>
+     <SCRTEXT_S>Modif.pos.</SCRTEXT_S>
+     <SCRTEXT_M>Modif. posibile</SCRTEXT_M>
+     <SCRTEXT_L>Modif. posibile</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Status dovoljuje spremembe</DDTEXT>
+     <REPTEXT>Spr.možna</REPTEXT>
+     <SCRTEXT_S>Spr.možna</SCRTEXT_S>
+     <SCRTEXT_M>Spremembe možne</SCRTEXT_M>
+     <SCRTEXT_L>Spremembe možne</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Status dozvoljava promjene</DDTEXT>
+     <REPTEXT>PromMoguć</REPTEXT>
+     <SCRTEXT_S>PromMoguće</SCRTEXT_S>
+     <SCRTEXT_M>Promjene moguće</SCRTEXT_M>
+     <SCRTEXT_L>Promjene moguće</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Status benarkan perubahan</DDTEXT>
+     <REPTEXT>Prbhn blh</REPTEXT>
+     <SCRTEXT_S>Prbhn blh</SCRTEXT_S>
+     <SCRTEXT_M>Perubahan boleh</SCRTEXT_M>
+     <SCRTEXT_L>Perubahan boleh</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Статус дозволяє зміни</DDTEXT>
+     <REPTEXT>Змін.мож.</REPTEXT>
+     <SCRTEXT_S>Змін.мож.</SCRTEXT_S>
+     <SCRTEXT_M>Зміни можливі</SCRTEXT_M>
+     <SCRTEXT_L>Зміни можливі</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>الحالة تسمح بالتغييرات</DDTEXT>
+     <REPTEXT>بتغييرات</REPTEXT>
+     <SCRTEXT_S>بتغييرات</SCRTEXT_S>
+     <SCRTEXT_M>التغييرات ممكنة</SCRTEXT_M>
+     <SCRTEXT_L>التغييرات ممكنة</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>סטטוס מרשה שינויים</DDTEXT>
+     <REPTEXT>שינ.אפש.</REPTEXT>
+     <SCRTEXT_S>שינוי אפש.</SCRTEXT_S>
+     <SCRTEXT_M>שינויים אפשריים</SCRTEXT_M>
+     <SCRTEXT_L>שינויים אפשריים</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Změny s tímto statusem jsou možné</DDTEXT>
+     <REPTEXT>Zm.možné</REPTEXT>
+     <SCRTEXT_S>Zm.možné</SCRTEXT_S>
+     <SCRTEXT_M>Změny možné</SCRTEXT_M>
+     <SCRTEXT_L>Změny jsou možné</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Änderungen mit diesem Status möglich</DDTEXT>
+     <REPTEXT>Änd.mögl.</REPTEXT>
+     <SCRTEXT_S>Änd.mögl.</SCRTEXT_S>
+     <SCRTEXT_M>Änd. möglich</SCRTEXT_M>
+     <SCRTEXT_L>Änderungen möglich</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Modifications possibles avec ce statut</DDTEXT>
+     <REPTEXT>Mod.poss.</REPTEXT>
+     <SCRTEXT_S>Modif.poss</SCRTEXT_S>
+     <SCRTEXT_M>Modif. possible</SCRTEXT_M>
+     <SCRTEXT_L>Modif. possibles</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Κατάσταση επιτρέπει αλλαγές</DDTEXT>
+     <REPTEXT>Δυν.αλλαγ</REPTEXT>
+     <SCRTEXT_S>Δυν.αλλαγ.</SCRTEXT_S>
+     <SCRTEXT_M>Δυνατ.αλλαγής</SCRTEXT_M>
+     <SCRTEXT_L>Δυνατότητα αλλαγής</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Ezzel a státussal módosítás lehetséges</DDTEXT>
+     <REPTEXT>Mód.lehet</REPTEXT>
+     <SCRTEXT_S>Mód.lehet</SCRTEXT_S>
+     <SCRTEXT_M>Mód.lehetséges</SCRTEXT_M>
+     <SCRTEXT_L>Módosítás lehetséges</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Questo stato ammette modifiche</DDTEXT>
+     <REPTEXT>Mod.amm.</REPTEXT>
+     <SCRTEXT_S>Mod.amm.</SCRTEXT_S>
+     <SCRTEXT_M>Mod. ammesse</SCRTEXT_M>
+     <SCRTEXT_L>Modifiche ammesse</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>ステータス変更可能</DDTEXT>
+     <REPTEXT>変更可能</REPTEXT>
+     <SCRTEXT_S>変更可能</SCRTEXT_S>
+     <SCRTEXT_M>変更可能</SCRTEXT_M>
+     <SCRTEXT_L>変更可能</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Ændringer med denne status mulige</DDTEXT>
+     <REPTEXT>ÆndrMulig</REPTEXT>
+     <SCRTEXT_S>Ændr.mulig</SCRTEXT_S>
+     <SCRTEXT_M>Ændr. mulige</SCRTEXT_M>
+     <SCRTEXT_L>Ændringer mulige</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Status pozwala na zmiany</DDTEXT>
+     <REPTEXT>Zm. możl.</REPTEXT>
+     <SCRTEXT_S>Zm. możl.</SCRTEXT_S>
+     <SCRTEXT_M>Zmiany możliwe</SCRTEXT_M>
+     <SCRTEXT_L>Zmiany możliwe</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>狀態允許更改</DDTEXT>
+     <REPTEXT>可能更改</REPTEXT>
+     <SCRTEXT_S>可能更改</SCRTEXT_S>
+     <SCRTEXT_M>可能更改</SCRTEXT_M>
+     <SCRTEXT_L>可能更改</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Wijzigingen met deze status mogelijk</DDTEXT>
+     <REPTEXT>WijzMogl</REPTEXT>
+     <SCRTEXT_S>Wijz.mogl.</SCRTEXT_S>
+     <SCRTEXT_M>Wijzig.mogelijk</SCRTEXT_M>
+     <SCRTEXT_L>Wijzigingen mogelijk</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Endringer er mulig med denne statusen</DDTEXT>
+     <REPTEXT>EndrMulig</REPTEXT>
+     <SCRTEXT_S>Endr mulig</SCRTEXT_S>
+     <SCRTEXT_M>Endr. mulig</SCRTEXT_M>
+     <SCRTEXT_L>Endringer mulig</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Modificações possíveis com este status</DDTEXT>
+     <REPTEXT>Mod.poss.</REPTEXT>
+     <SCRTEXT_S>Mod.possív</SCRTEXT_S>
+     <SCRTEXT_M>Modif.possíveis</SCRTEXT_M>
+     <SCRTEXT_L>Modificaç.possíveis</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Zmeny s týmto statusom sú možné</DDTEXT>
+     <REPTEXT>Zm.možná</REPTEXT>
+     <SCRTEXT_S>Zm.možná</SCRTEXT_S>
+     <SCRTEXT_M>Zmeny možné</SCRTEXT_M>
+     <SCRTEXT_L>Zmeny sú možné</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Изменения с этим статусом возможны</DDTEXT>
+     <REPTEXT>ИзменВозм</REPTEXT>
+     <SCRTEXT_S>ИзменВозм</SCRTEXT_S>
+     <SCRTEXT_M>ИзмененВозможны</SCRTEXT_M>
+     <SCRTEXT_L>Изменения возможны</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Son posibles las modificaciones con este status</DDTEXT>
+     <REPTEXT>Mod.posbl</REPTEXT>
+     <SCRTEXT_S>Mod.posibl</SCRTEXT_S>
+     <SCRTEXT_M>Modif. posibles</SCRTEXT_M>
+     <SCRTEXT_L>Modif. posibles</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Durum değişikliklere olanak tanıyor</DDTEXT>
+     <REPTEXT>Dğşl.olnk</REPTEXT>
+     <SCRTEXT_S>Dğşl.olnk.</SCRTEXT_S>
+     <SCRTEXT_M>Dğşl.olanaklı</SCRTEXT_M>
+     <SCRTEXT_L>Değişiklik olanaklı</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Tila sallii muutokset</DDTEXT>
+     <REPTEXT>MuutMahd</REPTEXT>
+     <SCRTEXT_S>MuutMahd</SCRTEXT_S>
+     <SCRTEXT_M>Muutokset mahd.</SCRTEXT_M>
+     <SCRTEXT_L>Muutokset mahdollis.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Ändringar tillåtna med denna status</DDTEXT>
+     <REPTEXT>Får ändr.</REPTEXT>
+     <SCRTEXT_S>Får ändr.</SCRTEXT_S>
+     <SCRTEXT_M>Ändr. tillåt.</SCRTEXT_M>
+     <SCRTEXT_L>Ändringar tillåtna</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Статуса позволява промени</DDTEXT>
+     <REPTEXT>ПромВъзм</REPTEXT>
+     <SCRTEXT_S>ПромВъзм</SCRTEXT_S>
+     <SCRTEXT_M>ПромениВъзможни</SCRTEXT_M>
+     <SCRTEXT_L>Промените са възм.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Status dozvoljava promene</DDTEXT>
+     <REPTEXT>Prom.mog.</REPTEXT>
+     <SCRTEXT_S>Prom.mog.</SCRTEXT_S>
+     <SCRTEXT_M>Promene moguće</SCRTEXT_M>
+     <SCRTEXT_L>Promene moguće</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Күй өзгерістерге рұқсат етеді</DDTEXT>
+     <REPTEXT>Өзг.бол.</REPTEXT>
+     <SCRTEXT_S>Өзг.бол.</SCRTEXT_S>
+     <SCRTEXT_M>Өзг.ықт.</SCRTEXT_M>
+     <SCRTEXT_L>Өзгерістер ықтимал</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

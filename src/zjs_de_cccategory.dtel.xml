@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CCCATEGORY</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_CCCATEGORY</DOMNAME>
+    <HEADLEN>08</HEADLEN>
+    <SCRLEN1>08</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Client control: Role of client (production, test,...)</DDTEXT>
+    <REPTEXT>Role</REPTEXT>
+    <SCRTEXT_S>Role</SCRTEXT_S>
+    <SCRTEXT_M>Role</SCRTEXT_M>
+    <SCRTEXT_L>Client Role</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>客户控制：客户的角色（生产性，测试，...）</DDTEXT>
+     <REPTEXT>角色</REPTEXT>
+     <SCRTEXT_S>角色</SCRTEXT_S>
+     <SCRTEXT_M>角色</SCRTEXT_M>
+     <SCRTEXT_L>客户端角色</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>클라이언트 제어: 클라이언트 역할(운영, 테스트 등)</DDTEXT>
+     <REPTEXT>역할</REPTEXT>
+     <SCRTEXT_S>역할</SCRTEXT_S>
+     <SCRTEXT_M>역할</SCRTEXT_M>
+     <SCRTEXT_L>클라이언트 역할</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Řízení klientů: Role klienta (produktivita, test,...)</DDTEXT>
+     <REPTEXT>Role</REPTEXT>
+     <SCRTEXT_S>Role</SCRTEXT_S>
+     <SCRTEXT_M>Role</SCRTEXT_M>
+     <SCRTEXT_L>Role klienta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>MandantSteuerung: Rolle des Mandanten (Productive, Test,...)</DDTEXT>
+     <REPTEXT>Rolle</REPTEXT>
+     <SCRTEXT_S>Rolle</SCRTEXT_S>
+     <SCRTEXT_M>Rolle</SCRTEXT_M>
+     <SCRTEXT_L>Mandantenrolle</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Pilotage mandant : rôle du mandant (production, test, etc.)</DDTEXT>
+     <REPTEXT>Rôle</REPTEXT>
+     <SCRTEXT_S>Rôle</SCRTEXT_S>
+     <SCRTEXT_M>Rôle</SCRTEXT_M>
+     <SCRTEXT_L>Rôle du mandant</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Mandantvezérlés: mandant szerepe (produktív, teszt,...)</DDTEXT>
+     <REPTEXT>Szerep</REPTEXT>
+     <SCRTEXT_S>Szerep</SCRTEXT_S>
+     <SCRTEXT_M>Szerep</SCRTEXT_M>
+     <SCRTEXT_L>Mandantszerep</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Controllo mand.: ruolo del mandante (produttivo, test, ...)</DDTEXT>
+     <REPTEXT>Ruolo</REPTEXT>
+     <SCRTEXT_S>Ruolo</SCRTEXT_S>
+     <SCRTEXT_M>Ruolo</SCRTEXT_M>
+     <SCRTEXT_L>Ruolo del mandante</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>クライアント制御: クライアントのロール(生産、テスト、...)</DDTEXT>
+     <REPTEXT>ロール</REPTEXT>
+     <SCRTEXT_S>ロール</SCRTEXT_S>
+     <SCRTEXT_M>ロール</SCRTEXT_M>
+     <SCRTEXT_L>クライアントロール</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Sterowanie mandantem: Rola mandanta (produkt., test.,...)</DDTEXT>
+     <REPTEXT>Rola</REPTEXT>
+     <SCRTEXT_S>Rola</SCRTEXT_S>
+     <SCRTEXT_M>Rola</SCRTEXT_M>
+     <SCRTEXT_L>Rola mandanta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Mandantbesturing: rol van mandant (productief, test,...)</DDTEXT>
+     <REPTEXT>Rol</REPTEXT>
+     <SCRTEXT_S>Rol</SCRTEXT_S>
+     <SCRTEXT_M>Rol</SCRTEXT_M>
+     <SCRTEXT_L>Rol van mandant</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Controle mandante: função do mandante (produtivo, teste,...)</DDTEXT>
+     <REPTEXT>Função</REPTEXT>
+     <SCRTEXT_S>Função</SCRTEXT_S>
+     <SCRTEXT_M>Função</SCRTEXT_M>
+     <SCRTEXT_L>Função de mandante</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Riadenie klientov: Rola klienta (produktív., test,...)</DDTEXT>
+     <REPTEXT>Rola</REPTEXT>
+     <SCRTEXT_S>Rola</SCRTEXT_S>
+     <SCRTEXT_M>Rola</SCRTEXT_M>
+     <SCRTEXT_L>Rola klienta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Упр. мандантами: роль манданта (продуктивный, тестовый, ...)</DDTEXT>
+     <REPTEXT>Роль</REPTEXT>
+     <SCRTEXT_S>Роль</SCRTEXT_S>
+     <SCRTEXT_M>Роль</SCRTEXT_M>
+     <SCRTEXT_L>Роль манданта</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Control mandante: función mandante (productivo, prueba,...)</DDTEXT>
+     <REPTEXT>Rol</REPTEXT>
+     <SCRTEXT_S>Rol</SCRTEXT_S>
+     <SCRTEXT_M>Rol</SCRTEXT_M>
+     <SCRTEXT_L>Función del mandante</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_SUID_ORGTYPE</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_SUID_ORGTYPE</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>20</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>20</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Organization Type</DDTEXT>
+    <REPTEXT>Organization Type</REPTEXT>
+    <SCRTEXT_S>Org. Type</SCRTEXT_S>
+    <SCRTEXT_M>Organization Type</SCRTEXT_M>
+    <SCRTEXT_L>Organization Type</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>组织类型</DDTEXT>
+     <REPTEXT>组织类型</REPTEXT>
+     <SCRTEXT_S>组织类型</SCRTEXT_S>
+     <SCRTEXT_M>组织类型</SCRTEXT_M>
+     <SCRTEXT_L>组织类型</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>ประเภทองค์กร</DDTEXT>
+     <REPTEXT>ประเภทองค์กร</REPTEXT>
+     <SCRTEXT_S>ปภ.องค์กร</SCRTEXT_S>
+     <SCRTEXT_M>ประเภทองค์กร</SCRTEXT_M>
+     <SCRTEXT_L>ประเภทองค์กร</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>조직 유형</DDTEXT>
+     <REPTEXT>조직 유형</REPTEXT>
+     <SCRTEXT_S>조직 유형</SCRTEXT_S>
+     <SCRTEXT_M>조직 유형</SCRTEXT_M>
+     <SCRTEXT_L>조직 유형</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Tip organizaţie</DDTEXT>
+     <REPTEXT>Tip organizaţie</REPTEXT>
+     <SCRTEXT_S>Tip org.</SCRTEXT_S>
+     <SCRTEXT_M>Tip organizaţie</SCRTEXT_M>
+     <SCRTEXT_L>Tip organizaţie</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Tip organizacije</DDTEXT>
+     <REPTEXT>Tip organizacije</REPTEXT>
+     <SCRTEXT_S>Tip organ.</SCRTEXT_S>
+     <SCRTEXT_M>Tip organizacije</SCRTEXT_M>
+     <SCRTEXT_L>Tip organizacije</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Tip organizacije</DDTEXT>
+     <REPTEXT>Tip organizacije</REPTEXT>
+     <SCRTEXT_S>Tip org.</SCRTEXT_S>
+     <SCRTEXT_M>Tip organizacije</SCRTEXT_M>
+     <SCRTEXT_L>Tip organizacije</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Jenis Organisasi</DDTEXT>
+     <REPTEXT>Jenis Organisasi</REPTEXT>
+     <SCRTEXT_S>Jns Orgnss</SCRTEXT_S>
+     <SCRTEXT_M>Jenis Organisasi</SCRTEXT_M>
+     <SCRTEXT_L>Jenis Organisasi</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Тип організації</DDTEXT>
+     <REPTEXT>Тип організації</REPTEXT>
+     <SCRTEXT_S>Тип ор-ції</SCRTEXT_S>
+     <SCRTEXT_M>Тип організації</SCRTEXT_M>
+     <SCRTEXT_L>Тип організації</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>نوع المنظمة</DDTEXT>
+     <REPTEXT>نوع المنظمة</REPTEXT>
+     <SCRTEXT_S>نوع منظمة</SCRTEXT_S>
+     <SCRTEXT_M>نوع المنظمة</SCRTEXT_M>
+     <SCRTEXT_L>نوع المنظمة</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>סוג ארגון</DDTEXT>
+     <REPTEXT>סוג ארגון</REPTEXT>
+     <SCRTEXT_S>סוג ארגון</SCRTEXT_S>
+     <SCRTEXT_M>סוג ארגון</SCRTEXT_M>
+     <SCRTEXT_L>סוג ארגון</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Typ organizace</DDTEXT>
+     <REPTEXT>Typ organizace</REPTEXT>
+     <SCRTEXT_S>Typ org.</SCRTEXT_S>
+     <SCRTEXT_M>Typ organizace</SCRTEXT_M>
+     <SCRTEXT_L>Typ organizace</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Typ der Organisation</DDTEXT>
+     <REPTEXT>Typ der Organisation</REPTEXT>
+     <SCRTEXT_S>Org-Typ</SCRTEXT_S>
+     <SCRTEXT_M>Typ der Organisation</SCRTEXT_M>
+     <SCRTEXT_L>Typ der Organisation</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Type de l&apos;organisation</DDTEXT>
+     <REPTEXT>Type d&apos;organisation</REPTEXT>
+     <SCRTEXT_S>Type org.</SCRTEXT_S>
+     <SCRTEXT_M>Type d&apos;organisation</SCRTEXT_M>
+     <SCRTEXT_L>Type d&apos;organisation</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Τύπος Οργάνωσης</DDTEXT>
+     <REPTEXT>Τύπος Οργάνωσης</REPTEXT>
+     <SCRTEXT_S>Τύπ.Οργαν.</SCRTEXT_S>
+     <SCRTEXT_M>Τύπος Οργάνωσης</SCRTEXT_M>
+     <SCRTEXT_L>Τύπος Οργάνωσης</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Szervezet típusa</DDTEXT>
+     <REPTEXT>Szervezet típusa</REPTEXT>
+     <SCRTEXT_S>Szerv.típ.</SCRTEXT_S>
+     <SCRTEXT_M>Szervezet típusa</SCRTEXT_M>
+     <SCRTEXT_L>Szervezet típusa</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Tipo di organizzazione</DDTEXT>
+     <REPTEXT>Tipo organizzazione</REPTEXT>
+     <SCRTEXT_S>Tp. org.</SCRTEXT_S>
+     <SCRTEXT_M>Tipo organizzazione</SCRTEXT_M>
+     <SCRTEXT_L>Tipo organizzazione</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>組織タイプ</DDTEXT>
+     <REPTEXT>組織タイプ</REPTEXT>
+     <SCRTEXT_S>組織タイプ</SCRTEXT_S>
+     <SCRTEXT_M>組織タイプ</SCRTEXT_M>
+     <SCRTEXT_L>組織タイプ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Type organisation</DDTEXT>
+     <REPTEXT>Type organisation</REPTEXT>
+     <SCRTEXT_S>Org.type</SCRTEXT_S>
+     <SCRTEXT_M>Type organisation</SCRTEXT_M>
+     <SCRTEXT_L>Type organisation</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Typ organizacji</DDTEXT>
+     <REPTEXT>Typ organizacji</REPTEXT>
+     <SCRTEXT_S>Typ organ.</SCRTEXT_S>
+     <SCRTEXT_M>Typ organizacji</SCRTEXT_M>
+     <SCRTEXT_L>Typ organizacji</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>組織類型</DDTEXT>
+     <REPTEXT>組織類型</REPTEXT>
+     <SCRTEXT_S>組織類型</SCRTEXT_S>
+     <SCRTEXT_M>組織類型</SCRTEXT_M>
+     <SCRTEXT_L>組織類型</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Type organisatie</DDTEXT>
+     <REPTEXT>Type organisatie</REPTEXT>
+     <SCRTEXT_S>Org.type</SCRTEXT_S>
+     <SCRTEXT_M>Type organisatie</SCRTEXT_M>
+     <SCRTEXT_L>Type organisatie</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Type organisasjon</DDTEXT>
+     <REPTEXT>Type organisasjon</REPTEXT>
+     <SCRTEXT_S>Org.type</SCRTEXT_S>
+     <SCRTEXT_M>Type organisasjon</SCRTEXT_M>
+     <SCRTEXT_L>Type organisasjon</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Tipo da organização</DDTEXT>
+     <REPTEXT>Tipo da organização</REPTEXT>
+     <SCRTEXT_S>Tp.org.</SCRTEXT_S>
+     <SCRTEXT_M>Tipo da organização</SCRTEXT_M>
+     <SCRTEXT_L>Tipo da organização</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Typ organizácie</DDTEXT>
+     <REPTEXT>Typ organizácie</REPTEXT>
+     <SCRTEXT_S>Typ org.</SCRTEXT_S>
+     <SCRTEXT_M>Typ organizácie</SCRTEXT_M>
+     <SCRTEXT_L>Typ organizácie</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Тип организации</DDTEXT>
+     <REPTEXT>Тип организации</REPTEXT>
+     <SCRTEXT_S>Тип орг.</SCRTEXT_S>
+     <SCRTEXT_M>Тип организации</SCRTEXT_M>
+     <SCRTEXT_L>Тип организации</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Tipo de organización</DDTEXT>
+     <REPTEXT>Tipo de organización</REPTEXT>
+     <SCRTEXT_S>Tp.org.</SCRTEXT_S>
+     <SCRTEXT_M>Tipo de organización</SCRTEXT_M>
+     <SCRTEXT_L>Tipo de organización</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Organizasyon tipi</DDTEXT>
+     <REPTEXT>Organizasyon tipi</REPTEXT>
+     <SCRTEXT_S>Org.tipi</SCRTEXT_S>
+     <SCRTEXT_M>Organizasyon tipi</SCRTEXT_M>
+     <SCRTEXT_L>Organizasyon tipi</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Organisaation tyyppi</DDTEXT>
+     <REPTEXT>Organisaation tyyppi</REPTEXT>
+     <SCRTEXT_S>Org.tyyppi</SCRTEXT_S>
+     <SCRTEXT_M>Organisaation tyyppi</SCRTEXT_M>
+     <SCRTEXT_L>Organisaation tyyppi</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Organisationstyp</DDTEXT>
+     <REPTEXT>Organisationstyp</REPTEXT>
+     <SCRTEXT_S>Org.typ</SCRTEXT_S>
+     <SCRTEXT_M>Organisationstyp</SCRTEXT_M>
+     <SCRTEXT_L>Organisationstyp</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Вид организация</DDTEXT>
+     <REPTEXT>Вид организация</REPTEXT>
+     <SCRTEXT_S>Вид орган.</SCRTEXT_S>
+     <SCRTEXT_M>Вид организация</SCRTEXT_M>
+     <SCRTEXT_L>Вид организация</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Tip organizacije</DDTEXT>
+     <REPTEXT>Tip organizacije</REPTEXT>
+     <SCRTEXT_S>Tip org.</SCRTEXT_S>
+     <SCRTEXT_M>Tip organizacije</SCRTEXT_M>
+     <SCRTEXT_L>Tip organizacije</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Ұйым түрі</DDTEXT>
+     <REPTEXT>Ұйым түрі</REPTEXT>
+     <SCRTEXT_S>Ұйым түрі</SCRTEXT_S>
+     <SCRTEXT_M>Ұйым түрі</SCRTEXT_M>
+     <SCRTEXT_L>Ұйым түрі</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

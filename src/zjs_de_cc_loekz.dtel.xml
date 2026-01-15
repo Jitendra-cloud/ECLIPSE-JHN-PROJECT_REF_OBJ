@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CC_LOEKZ</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_CC_XFELD</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>15</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>24</SCRLEN3>
+    <DDTEXT>Deletion Flag for Change Number (Reorganization)</DDTEXT>
+    <REPTEXT>Deletion Flag</REPTEXT>
+    <SCRTEXT_S>Del. Flag</SCRTEXT_S>
+    <SCRTEXT_M>Deletion Flag</SCRTEXT_M>
+    <SCRTEXT_L>Deletion Flag (Reorg.)</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>更改编号的删除标记（重组）</DDTEXT>
+     <REPTEXT>删除标记</REPTEXT>
+     <SCRTEXT_S>删除标记</SCRTEXT_S>
+     <SCRTEXT_M>删除标记</SCRTEXT_M>
+     <SCRTEXT_L>删除标记（重组）</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>แฟลกการลบสำหรับเลขที่การเปลี่ยนแปลง(การจัดโครงสร้างใหม่)</DDTEXT>
+     <REPTEXT>แฟลกการลบ</REPTEXT>
+     <SCRTEXT_S>แฟลกการลบ</SCRTEXT_S>
+     <SCRTEXT_M>แฟลกการลบ</SCRTEXT_M>
+     <SCRTEXT_L>แฟลกการลบ (Reorg.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>변경 번호 삭제 플래그(재구성)</DDTEXT>
+     <REPTEXT>삭제 플래그</REPTEXT>
+     <SCRTEXT_S>삭제플래그</SCRTEXT_S>
+     <SCRTEXT_M>삭제 플래그</SCRTEXT_M>
+     <SCRTEXT_L>삭제 플래그(재구성)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Marcator ştergere pt. număr modificare (reorganizare)</DDTEXT>
+     <REPTEXT>MarcatorŞterg</REPTEXT>
+     <SCRTEXT_S>Mar.şterg.</SCRTEXT_S>
+     <SCRTEXT_M>MarcatorŞterg</SCRTEXT_M>
+     <SCRTEXT_L>Marcator şterg. (reorg.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Označba brisanja za številko spremembe (reorganizacija)</DDTEXT>
+     <REPTEXT>Označ. brisanja</REPTEXT>
+     <SCRTEXT_S>OznačBris</SCRTEXT_S>
+     <SCRTEXT_M>Označ. brisanja</SCRTEXT_M>
+     <SCRTEXT_L>Označ. brisanja (reorg.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Oznaka brisanja za broj promjene (reorganizacija)</DDTEXT>
+     <REPTEXT>Oznaka brisanja</REPTEXT>
+     <SCRTEXT_S>Ozn.bris.</SCRTEXT_S>
+     <SCRTEXT_M>Oznaka brisanja</SCRTEXT_M>
+     <SCRTEXT_L>Oznaka brisanja (reorg.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Bendera Pemadaman untuk Nombor Perubahan (Pengaturan Semula)</DDTEXT>
+     <REPTEXT>Bndra Pemadaman</REPTEXT>
+     <SCRTEXT_S>Bndr Pmdmn</SCRTEXT_S>
+     <SCRTEXT_M>Bndra Pemadaman</SCRTEXT_M>
+     <SCRTEXT_L>Bndra Pmdmn (Pgatrn Sml)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Мітка видалення для номера зміни (реорганізація)</DDTEXT>
+     <REPTEXT>Мітка видалення</REPTEXT>
+     <SCRTEXT_S>Міт.видал.</SCRTEXT_S>
+     <SCRTEXT_M>Мітка видалення</SCRTEXT_M>
+     <SCRTEXT_L>Мітка видалення (реорг.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>(إشارة حذف لرقم التغيير (إعادة تنظيم)</DDTEXT>
+     <REPTEXT>إشارة الحذف</REPTEXT>
+     <SCRTEXT_S>إشارة حذف</SCRTEXT_S>
+     <SCRTEXT_M>إشارة الحذف</SCRTEXT_M>
+     <SCRTEXT_L>(إشارة حذف (إعادة تنظيم)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>סימון מחיקה עבור שינוי מספר - ארגון מחדש</DDTEXT>
+     <REPTEXT>סימון מחיקה</REPTEXT>
+     <SCRTEXT_S>סימ.מחיקה</SCRTEXT_S>
+     <SCRTEXT_M>סימון מחיקה</SCRTEXT_M>
+     <SCRTEXT_L>סימון מחיקה - ארגון מחדש</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Označení k výmazu pro číslo změny (reorganizace)</DDTEXT>
+     <REPTEXT>Označ.k výmazu</REPTEXT>
+     <SCRTEXT_S>Ozn.k vým.</SCRTEXT_S>
+     <SCRTEXT_M>Označ.k výmazu</SCRTEXT_M>
+     <SCRTEXT_L>Označ.k výmazu (reorg.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Löschvormerkung für Änderungsnummer (Reorganisation)</DDTEXT>
+     <REPTEXT>Löschvormerkung</REPTEXT>
+     <SCRTEXT_S>LöVorm</SCRTEXT_S>
+     <SCRTEXT_M>Löschvormerkung</SCRTEXT_M>
+     <SCRTEXT_L>Löschvormerkung (Reorg.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Témoin de suppression pour numéro de modification (réorg.)</DDTEXT>
+     <REPTEXT>Tém.suppression</REPTEXT>
+     <SCRTEXT_S>Tém.suppr.</SCRTEXT_S>
+     <SCRTEXT_M>Tém.suppression</SCRTEXT_M>
+     <SCRTEXT_L>Témoin suppr. (réorg.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Δείκτης Διαγραφής για Αριθμό Αλλαγής (Αναδιοργάνωση)</DDTEXT>
+     <REPTEXT>Δείκ.Διαγραφής</REPTEXT>
+     <SCRTEXT_S>Δείκ.Διαγ.</SCRTEXT_S>
+     <SCRTEXT_M>Δείκ.Διαγραφής</SCRTEXT_M>
+     <SCRTEXT_L>Δείκτ.Διαγρ.(Αναδιοργ.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Törléselőjegyzés módosítási számhoz (reorganizáció)</DDTEXT>
+     <REPTEXT>Törléselőjegyz.</REPTEXT>
+     <SCRTEXT_S>Törl.előj.</SCRTEXT_S>
+     <SCRTEXT_M>Törléselőjegyz.</SCRTEXT_M>
+     <SCRTEXT_L>Törléselőjegyzés (reorg)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Indic. cancellazione per numero modifica (riorganizzazione)</DDTEXT>
+     <REPTEXT>Indic. di canc.</REPTEXT>
+     <SCRTEXT_S>Ind. canc.</SCRTEXT_S>
+     <SCRTEXT_M>Indic. di canc.</SCRTEXT_M>
+     <SCRTEXT_L>Ind. di canc. (riorg.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>変更番号の削除フラグ (再編成)</DDTEXT>
+     <REPTEXT>削除フラグ</REPTEXT>
+     <SCRTEXT_S>削除フラグ</SCRTEXT_S>
+     <SCRTEXT_M>削除フラグ</SCRTEXT_M>
+     <SCRTEXT_L>削除フラグ (再編成)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Slettemarkering for ændringsnummer (reorganisering)</DDTEXT>
+     <REPTEXT>Slettemarkering</REPTEXT>
+     <SCRTEXT_S>Slettemar.</SCRTEXT_S>
+     <SCRTEXT_M>Slettemarkering</SCRTEXT_M>
+     <SCRTEXT_L>Slettemarkering (reorg.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Znacznik usuwania dla numeru zmiany (reorganizacja)</DDTEXT>
+     <REPTEXT>Znacznik usuw.</REPTEXT>
+     <SCRTEXT_S>Zn. usuw.</SCRTEXT_S>
+     <SCRTEXT_M>Znacznik usuw.</SCRTEXT_M>
+     <SCRTEXT_L>Znacznik usuwania(reor.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>更改號碼的刪除旗標〈重新組織〉</DDTEXT>
+     <REPTEXT>刪除旗標</REPTEXT>
+     <SCRTEXT_S>刪除旗標</SCRTEXT_S>
+     <SCRTEXT_M>刪除旗標</SCRTEXT_M>
+     <SCRTEXT_L>刪除旗標〈重新組織〉</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Verwijdermarkering voor wijzigingsnummer (reorganisatie)</DDTEXT>
+     <REPTEXT>Verwijdermark.</REPTEXT>
+     <SCRTEXT_S>Verw.mark</SCRTEXT_S>
+     <SCRTEXT_M>Verwijdermark.</SCRTEXT_M>
+     <SCRTEXT_L>Verwijdermark. (reorg.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Slettemerking for endringsnummer (reorganisasjon)</DDTEXT>
+     <REPTEXT>Slettemerking</REPTEXT>
+     <SCRTEXT_S>Sl.merking</SCRTEXT_S>
+     <SCRTEXT_M>Slettemerking</SCRTEXT_M>
+     <SCRTEXT_L>Slettemerking (reorg.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Marcação para eliminação de um nºmodificação (reorganização)</DDTEXT>
+     <REPTEXT>Marc.eliminação</REPTEXT>
+     <SCRTEXT_S>Marc.elim.</SCRTEXT_S>
+     <SCRTEXT_M>Marc.eliminação</SCRTEXT_M>
+     <SCRTEXT_L>Marc.p/elimin.(reorg.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Označenie na výmaz pre číslo zmeny (Reorganizácia)</DDTEXT>
+     <REPTEXT>Označ.na výmaz</REPTEXT>
+     <SCRTEXT_S>OznVým</SCRTEXT_S>
+     <SCRTEXT_M>Označ.na výmaz</SCRTEXT_M>
+     <SCRTEXT_L>Označenie na vým.(Reorg)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Метка удаления для номера изменений (реорганизация)</DDTEXT>
+     <REPTEXT>Метка удаления</REPTEXT>
+     <SCRTEXT_S>МеткаУдал</SCRTEXT_S>
+     <SCRTEXT_M>Метка удаления</SCRTEXT_M>
+     <SCRTEXT_L>Метка удаления (реорг.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Petición borrado p.núm.modificación (reorganización)</DDTEXT>
+     <REPTEXT>Pet.borrado</REPTEXT>
+     <SCRTEXT_S>Pet.borr.</SCRTEXT_S>
+     <SCRTEXT_M>Pet.borrado</SCRTEXT_M>
+     <SCRTEXT_L>Petición borr.(Reorg.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Değişiklik numarası için silme işareti (yeniden düzenleme)</DDTEXT>
+     <REPTEXT>Silme işareti</REPTEXT>
+     <SCRTEXT_S>Silme işr.</SCRTEXT_S>
+     <SCRTEXT_M>Silme işareti</SCRTEXT_M>
+     <SCRTEXT_L>Silme işareti(yeni.dznl)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Muutosnumeroiden poistomerkki (uudelleenorganisointi)</DDTEXT>
+     <REPTEXT>Poistomerkki</REPTEXT>
+     <SCRTEXT_S>Poistomrki</SCRTEXT_S>
+     <SCRTEXT_M>Poistomerkki</SCRTEXT_M>
+     <SCRTEXT_L>Poistomerkki (uud.organ)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Raderingsmärkning för ändringsnummer (reorganisation)</DDTEXT>
+     <REPTEXT>Raderingsmärkn.</REPTEXT>
+     <SCRTEXT_S>Rad.märkn.</SCRTEXT_S>
+     <SCRTEXT_M>Raderingsmärkn.</SCRTEXT_M>
+     <SCRTEXT_L>Raderingsmärkn. (reorg.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Флаг за изтриване на номер промяна (реорганизация)</DDTEXT>
+     <REPTEXT>Флаг за изтрив.</REPTEXT>
+     <SCRTEXT_S>Флаг изтр.</SCRTEXT_S>
+     <SCRTEXT_M>Флаг за изтрив.</SCRTEXT_M>
+     <SCRTEXT_L>Флаг изтриване (реорг.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Oznaka za brisanje za broj promene (reorganizacija)</DDTEXT>
+     <REPTEXT>Oznaka brisanja</REPTEXT>
+     <SCRTEXT_S>OznakaBris</SCRTEXT_S>
+     <SCRTEXT_M>Oznaka brisanja</SCRTEXT_M>
+     <SCRTEXT_L>Ozn.za brisanje (reorg.)</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Өзгеріс нөмірінің жою жалаушасы (қайта ұйымдастыру)</DDTEXT>
+     <REPTEXT>Жою жалаушасы</REPTEXT>
+     <SCRTEXT_S>ЖоюЖалауш.</SCRTEXT_S>
+     <SCRTEXT_M>Жою жалаушасы</SCRTEXT_M>
+     <SCRTEXT_L>Жою жалаушасы (қт.ұмд.)</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

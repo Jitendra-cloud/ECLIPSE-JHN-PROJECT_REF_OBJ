@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CC_AEERL</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_CC_XFELD</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>08</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Indicator for basic change</DDTEXT>
+    <REPTEXT>Bas. chg</REPTEXT>
+    <SCRTEXT_S>Basis chg.</SCRTEXT_S>
+    <SCRTEXT_M>Basic change</SCRTEXT_M>
+    <SCRTEXT_L>Basic change</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>基本更改的标识符</DDTEXT>
+     <REPTEXT>基本更改</REPTEXT>
+     <SCRTEXT_S>基本更改</SCRTEXT_S>
+     <SCRTEXT_M>基本更改</SCRTEXT_M>
+     <SCRTEXT_L>基本更改</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>ตัวบ่งชี้สำหรับการเปลี่ยนแปลงพื้นฐาน</DDTEXT>
+     <REPTEXT>Bas. chg</REPTEXT>
+     <SCRTEXT_S>Basis chg.</SCRTEXT_S>
+     <SCRTEXT_M>การ ปป.พื้นฐาน</SCRTEXT_M>
+     <SCRTEXT_L>ก.เปลี่ยนแปลงพื้นฐาน</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>기본변경 지시자</DDTEXT>
+     <REPTEXT>기본변경</REPTEXT>
+     <SCRTEXT_S>기본변경</SCRTEXT_S>
+     <SCRTEXT_M>기본변경</SCRTEXT_M>
+     <SCRTEXT_L>기본변경</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Indicator pt. modificare de bază</DDTEXT>
+     <REPTEXT>ModfBază</REPTEXT>
+     <SCRTEXT_S>Modif.bază</SCRTEXT_S>
+     <SCRTEXT_M>Modif.bază</SCRTEXT_M>
+     <SCRTEXT_L>Modif.bază</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Oznaka: Sprememba osnove</DDTEXT>
+     <REPTEXT>SpremOsn</REPTEXT>
+     <SCRTEXT_S>SpremOsn</SCRTEXT_S>
+     <SCRTEXT_M>Sprem.osnove</SCRTEXT_M>
+     <SCRTEXT_L>Sprememba osnove</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Pokazatelj osnovne promjene</DDTEXT>
+     <REPTEXT>OsnPromj</REPTEXT>
+     <SCRTEXT_S>Osn.promj.</SCRTEXT_S>
+     <SCRTEXT_M>Osnovna promj.</SCRTEXT_M>
+     <SCRTEXT_L>Osnovna promjena</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Penunjuk untuk perubahan asas</DDTEXT>
+     <REPTEXT>Prbhn as</REPTEXT>
+     <SCRTEXT_S>Prubhn ass</SCRTEXT_S>
+     <SCRTEXT_M>Perubahan asas</SCRTEXT_M>
+     <SCRTEXT_L>Perubahan asas</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Індикатор для базової зміни</DDTEXT>
+     <REPTEXT>Баз.зм.</REPTEXT>
+     <SCRTEXT_S>Баз.зміна</SCRTEXT_S>
+     <SCRTEXT_M>Базова зміна</SCRTEXT_M>
+     <SCRTEXT_L>Базова зміна</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>مؤشر لتغيير أساسي</DDTEXT>
+     <REPTEXT>التغيير</REPTEXT>
+     <SCRTEXT_S>تغييرأساسي</SCRTEXT_S>
+     <SCRTEXT_M>تغيير أساسي</SCRTEXT_M>
+     <SCRTEXT_L>تغيير أساسي</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>סמן לשינוי בסיסי</DDTEXT>
+     <REPTEXT>שינ.בסיס</REPTEXT>
+     <SCRTEXT_S>שינוי בסיס</SCRTEXT_S>
+     <SCRTEXT_M>שינוי בסיסי</SCRTEXT_M>
+     <SCRTEXT_L>שינוי בסיסי</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Znak: Změna báze</DDTEXT>
+     <REPTEXT>Změny-B</REPTEXT>
+     <SCRTEXT_S>Změna báze</SCRTEXT_S>
+     <SCRTEXT_M>Změna báze</SCRTEXT_M>
+     <SCRTEXT_L>Změna báze</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Kennzeichen Basisänderung</DDTEXT>
+     <REPTEXT>BasisÄnd</REPTEXT>
+     <SCRTEXT_S>BasisÄnd.</SCRTEXT_S>
+     <SCRTEXT_M>Basisänderung</SCRTEXT_M>
+     <SCRTEXT_L>Basisänderung</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Indication modification de base</DDTEXT>
+     <REPTEXT>Mod.base</REPTEXT>
+     <SCRTEXT_S>Mod. base</SCRTEXT_S>
+     <SCRTEXT_M>Modif. de base</SCRTEXT_M>
+     <SCRTEXT_L>Modification de base</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Δείκτης για βασική αλλαγή</DDTEXT>
+     <REPTEXT>Βασ.αλ.</REPTEXT>
+     <SCRTEXT_S>Βασ.αλλαγή</SCRTEXT_S>
+     <SCRTEXT_M>Βασική αλλαγή</SCRTEXT_M>
+     <SCRTEXT_L>Βασική αλλαγή</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Kód: bázismódosítás</DDTEXT>
+     <REPTEXT>Bázismód</REPTEXT>
+     <SCRTEXT_S>Bázismód.</SCRTEXT_S>
+     <SCRTEXT_M>Bázismódosítás</SCRTEXT_M>
+     <SCRTEXT_L>Bázismódosítás</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Codice: modifica di base</DDTEXT>
+     <REPTEXT>Mod.base</REPTEXT>
+     <SCRTEXT_S>Mod. base</SCRTEXT_S>
+     <SCRTEXT_M>Modifica base</SCRTEXT_M>
+     <SCRTEXT_L>Modifica base</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>基本変更区分</DDTEXT>
+     <REPTEXT>Bas.変更</REPTEXT>
+     <SCRTEXT_S>Basis 変更</SCRTEXT_S>
+     <SCRTEXT_M>基本変更</SCRTEXT_M>
+     <SCRTEXT_L>基本変更</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>IN: Basisændring</DDTEXT>
+     <REPTEXT>Basisænd</REPTEXT>
+     <SCRTEXT_S>Basisændr.</SCRTEXT_S>
+     <SCRTEXT_M>Basisændring</SCRTEXT_M>
+     <SCRTEXT_L>Basisændring</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Zmiana bazy</DDTEXT>
+     <REPTEXT>Zm. bazy</REPTEXT>
+     <SCRTEXT_S>Zm. bazy</SCRTEXT_S>
+     <SCRTEXT_M>Zmiana bazy</SCRTEXT_M>
+     <SCRTEXT_L>Zmiana bazy</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>基本更改的指示碼</DDTEXT>
+     <REPTEXT>基本更改</REPTEXT>
+     <SCRTEXT_S>基本更改</SCRTEXT_S>
+     <SCRTEXT_M>基本更改</SCRTEXT_M>
+     <SCRTEXT_L>基本更改</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Teken: Basiswijziging</DDTEXT>
+     <REPTEXT>Bas.wijz</REPTEXT>
+     <SCRTEXT_S>Basiswijz.</SCRTEXT_S>
+     <SCRTEXT_M>Basiswijziging</SCRTEXT_M>
+     <SCRTEXT_L>Basiswijziging</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Indikator - basisendring</DDTEXT>
+     <REPTEXT>Basisend</REPTEXT>
+     <SCRTEXT_S>Basisendr.</SCRTEXT_S>
+     <SCRTEXT_M>Basisendring</SCRTEXT_M>
+     <SCRTEXT_L>Basisendring</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Cód.: modificação base</DDTEXT>
+     <REPTEXT>Mod.base</REPTEXT>
+     <SCRTEXT_S>Modif.base</SCRTEXT_S>
+     <SCRTEXT_M>Modific.base</SCRTEXT_M>
+     <SCRTEXT_L>Modificação base</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Znak: Zmena bázy</DDTEXT>
+     <REPTEXT>ZmenaBáz</REPTEXT>
+     <SCRTEXT_S>Zmena bázy</SCRTEXT_S>
+     <SCRTEXT_M>Zmena bázy</SCRTEXT_M>
+     <SCRTEXT_L>Zmena bázy</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Индикатор: базисное изменение</DDTEXT>
+     <REPTEXT>БазисИзм</REPTEXT>
+     <SCRTEXT_S>БазиснИзм</SCRTEXT_S>
+     <SCRTEXT_M>БазиснИзменение</SCRTEXT_M>
+     <SCRTEXT_L>Базисное изменение</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Indicador modificación base</DDTEXT>
+     <REPTEXT>Mod.base</REPTEXT>
+     <SCRTEXT_S>Modif.base</SCRTEXT_S>
+     <SCRTEXT_M>Modific.base</SCRTEXT_M>
+     <SCRTEXT_L>Modificación base</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Gösterge: Temel değişiklik</DDTEXT>
+     <REPTEXT>Tml.dğşk</REPTEXT>
+     <SCRTEXT_S>Tml.dğşk.</SCRTEXT_S>
+     <SCRTEXT_M>Temel dğşk.</SCRTEXT_M>
+     <SCRTEXT_L>Temel değişiklik</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Tunnus - perusmuutos</DDTEXT>
+     <REPTEXT>Per.muu.</REPTEXT>
+     <SCRTEXT_S>Per.muutos</SCRTEXT_S>
+     <SCRTEXT_M>Perusmuutos</SCRTEXT_M>
+     <SCRTEXT_L>Perusmuutos</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Ind.: Basändring</DDTEXT>
+     <REPTEXT>BasisÄnd</REPTEXT>
+     <SCRTEXT_S>BasisÄndr.</SCRTEXT_S>
+     <SCRTEXT_M>Basändring</SCRTEXT_M>
+     <SCRTEXT_L>Basändring</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Индикатор за основна промяна</DDTEXT>
+     <REPTEXT>ОснПром</REPTEXT>
+     <SCRTEXT_S>ОсновПром.</SCRTEXT_S>
+     <SCRTEXT_M>Основна промяна</SCRTEXT_M>
+     <SCRTEXT_L>Основна промяна</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Pokazatelj za osnovnu promenu</DDTEXT>
+     <REPTEXT>OsnProm</REPTEXT>
+     <SCRTEXT_S>Osn.prom.</SCRTEXT_S>
+     <SCRTEXT_M>Osnovna promena</SCRTEXT_M>
+     <SCRTEXT_L>Osnovna promena</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Негізгі өзгеріс үшін индикатор</DDTEXT>
+     <REPTEXT>Нег.өзг.</REPTEXT>
+     <SCRTEXT_S>Нег.өзг.</SCRTEXT_S>
+     <SCRTEXT_M>Негізгі өзгеріс</SCRTEXT_M>
+     <SCRTEXT_L>Негізгі өзгеріс</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

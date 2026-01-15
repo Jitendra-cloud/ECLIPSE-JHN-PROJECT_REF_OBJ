@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_AENST</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_AENST</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>10</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Status of change number</DDTEXT>
+    <REPTEXT>Chg.no.st</REPTEXT>
+    <SCRTEXT_S>Chg.no.st</SCRTEXT_S>
+    <SCRTEXT_M>Chg. no. status</SCRTEXT_M>
+    <SCRTEXT_L>Change no. status</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>更改号的状态</DDTEXT>
+     <REPTEXT>改号状态</REPTEXT>
+     <SCRTEXT_S>改号状态</SCRTEXT_S>
+     <SCRTEXT_M>更改编号状态</SCRTEXT_M>
+     <SCRTEXT_L>更改编号状态</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>สถานะของเลขที่การเปลี่ยนแปลง</DDTEXT>
+     <REPTEXT>สถานะ</REPTEXT>
+     <SCRTEXT_S>สถานะ</SCRTEXT_S>
+     <SCRTEXT_M>สถานะการเปลี่ยน</SCRTEXT_M>
+     <SCRTEXT_L>สถานะเลขการเปลี่ยน</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>변경 번호 상태</DDTEXT>
+     <REPTEXT>Chg.no.st</REPTEXT>
+     <SCRTEXT_S>Chg.no.st</SCRTEXT_S>
+     <SCRTEXT_M>변경 번호 상태</SCRTEXT_M>
+     <SCRTEXT_L>변경 번호 상태</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Stare număr modificare</DDTEXT>
+     <REPTEXT>St.nr.mod.</REPTEXT>
+     <SCRTEXT_S>St.nr.mod.</SCRTEXT_S>
+     <SCRTEXT_M>Stare nr.modif.</SCRTEXT_M>
+     <SCRTEXT_L>Stare nr.modificare</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Status številke spremembe</DDTEXT>
+     <REPTEXT>St.št.spr.</REPTEXT>
+     <SCRTEXT_S>St.št.spr.</SCRTEXT_S>
+     <SCRTEXT_M>Status št.spr.</SCRTEXT_M>
+     <SCRTEXT_L>Status št.spremembe</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Status broja promjene</DDTEXT>
+     <REPTEXT>StatBrProm</REPTEXT>
+     <SCRTEXT_S>StatBrProm</SCRTEXT_S>
+     <SCRTEXT_M>Status br.prom.</SCRTEXT_M>
+     <SCRTEXT_L>Status broja promj.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Status nombor perubahan</DDTEXT>
+     <REPTEXT>St.no.prbh</REPTEXT>
+     <SCRTEXT_S>St.no.prbh</SCRTEXT_S>
+     <SCRTEXT_M>Stat. no. prbhn</SCRTEXT_M>
+     <SCRTEXT_L>Status nombor prbhan</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Статус номера зміни</DDTEXT>
+     <REPTEXT>Ст.№ зміни</REPTEXT>
+     <SCRTEXT_S>Ст.№ зміни</SCRTEXT_S>
+     <SCRTEXT_M>Стат.ном.зміни</SCRTEXT_M>
+     <SCRTEXT_L>Статус номера зміни</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>حالة رقم التغيير</DDTEXT>
+     <REPTEXT>حالة الرقم</REPTEXT>
+     <SCRTEXT_S>حالة الرقم</SCRTEXT_S>
+     <SCRTEXT_M>حالة رقم تغيير</SCRTEXT_M>
+     <SCRTEXT_L>حالة رقم التغيير</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>סטטוס של מספר שינוי</DDTEXT>
+     <REPTEXT>סטט.מס.שנ.</REPTEXT>
+     <SCRTEXT_S>סטט.מס.שנ.</SCRTEXT_S>
+     <SCRTEXT_M>סטטוס מס. שינוי</SCRTEXT_M>
+     <SCRTEXT_L>סטטוס מספר שינוי</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Status čísla změny</DDTEXT>
+     <REPTEXT>Stat.č.zm.</REPTEXT>
+     <SCRTEXT_S>St.č.zm.</SCRTEXT_S>
+     <SCRTEXT_M>Status č.změny</SCRTEXT_M>
+     <SCRTEXT_L>Status čísla změny</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Status einer Änderungsnummer</DDTEXT>
+     <REPTEXT>Stat.ÄndNr</REPTEXT>
+     <SCRTEXT_S>St.ÄndNr</SCRTEXT_S>
+     <SCRTEXT_M>Status ÄndNr</SCRTEXT_M>
+     <SCRTEXT_L>Status Änderungsnr</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Statut d&apos;un numéro de modif.</DDTEXT>
+     <REPTEXT>Stat.N°mod</REPTEXT>
+     <SCRTEXT_S>Stat.N°mod</SCRTEXT_S>
+     <SCRTEXT_M>Stat. N° modif.</SCRTEXT_M>
+     <SCRTEXT_L>Statut N° modif.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Κατάσταση του αριθμού αλλαγής</DDTEXT>
+     <REPTEXT>ΚατΑρΑλλαγ</REPTEXT>
+     <SCRTEXT_S>ΚατΑρΑλλαγ</SCRTEXT_S>
+     <SCRTEXT_M>ΚατΑριΘΑλλαγής</SCRTEXT_M>
+     <SCRTEXT_L>ΚαταστΑριθμΑλλαγής</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Módosítási szám státusa</DDTEXT>
+     <REPTEXT>Mód.sz.st.</REPTEXT>
+     <SCRTEXT_S>Mód.sz.st.</SCRTEXT_S>
+     <SCRTEXT_M>Mód.szám státus</SCRTEXT_M>
+     <SCRTEXT_L>Mód.szám státusa</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Stato del numero di modifica</DDTEXT>
+     <REPTEXT>St.n.mod.</REPTEXT>
+     <SCRTEXT_S>St.n.mod.</SCRTEXT_S>
+     <SCRTEXT_M>Stato n. mod.</SCRTEXT_M>
+     <SCRTEXT_L>Stato n. modifica</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>変更番号ステータス</DDTEXT>
+     <REPTEXT>変更番号St</REPTEXT>
+     <SCRTEXT_S>変更番号St</SCRTEXT_S>
+     <SCRTEXT_M>変更番号 Status</SCRTEXT_M>
+     <SCRTEXT_L>変更番号ステータス</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Status på ændringsnummer</DDTEXT>
+     <REPTEXT>St. ændrNr</REPTEXT>
+     <SCRTEXT_S>St. ændrNr</SCRTEXT_S>
+     <SCRTEXT_M>Status ændr.nr.</SCRTEXT_M>
+     <SCRTEXT_L>Status ændringsnr.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Status numeru zmiany</DDTEXT>
+     <REPTEXT>Status NrZ</REPTEXT>
+     <SCRTEXT_S>Status NrZ</SCRTEXT_S>
+     <SCRTEXT_M>Stat. nr zmiany</SCRTEXT_M>
+     <SCRTEXT_L>Status numeru zmiany</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>更改號碼狀態</DDTEXT>
+     <REPTEXT>更改號狀態</REPTEXT>
+     <SCRTEXT_S>更改號狀態</SCRTEXT_S>
+     <SCRTEXT_M>更改號碼狀態</SCRTEXT_M>
+     <SCRTEXT_L>更改號碼狀態</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Status van een wijzigingsnummer</DDTEXT>
+     <REPTEXT>St.wijzNr</REPTEXT>
+     <SCRTEXT_S>St.wijzNr</SCRTEXT_S>
+     <SCRTEXT_M>Status wijzNr</SCRTEXT_M>
+     <SCRTEXT_L>Status wijzigingsnr.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Status på endringsnummeret</DDTEXT>
+     <REPTEXT>Endringsnr</REPTEXT>
+     <SCRTEXT_S>Endringsnr</SCRTEXT_S>
+     <SCRTEXT_M>Status endr.nr.</SCRTEXT_M>
+     <SCRTEXT_L>Status endringsnr.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Status de um nº modificação</DDTEXT>
+     <REPTEXT>St.nº mod.</REPTEXT>
+     <SCRTEXT_S>St.nº mod.</SCRTEXT_S>
+     <SCRTEXT_M>Stat.nº modif.</SCRTEXT_M>
+     <SCRTEXT_L>Stat.nº modificação</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Status čísla zmeny</DDTEXT>
+     <REPTEXT>Stat.č.zm.</REPTEXT>
+     <SCRTEXT_S>St.č.zm.</SCRTEXT_S>
+     <SCRTEXT_M>Status č.zmeny</SCRTEXT_M>
+     <SCRTEXT_L>Status čísla zmeny</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Статус номера изменений</DDTEXT>
+     <REPTEXT>Стат№Измен</REPTEXT>
+     <SCRTEXT_S>Стат№Измен</SCRTEXT_S>
+     <SCRTEXT_M>Статус№Изменен</SCRTEXT_M>
+     <SCRTEXT_L>Статус № изменения</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Status de número de modificación</DDTEXT>
+     <REPTEXT>Stat.NºMod</REPTEXT>
+     <SCRTEXT_S>Stat.NºMod</SCRTEXT_S>
+     <SCRTEXT_M>Status NºModif.</SCRTEXT_M>
+     <SCRTEXT_L>Status Nº modific.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Değişiklik numarası durumu</DDTEXT>
+     <REPTEXT>Dğşk.no.</REPTEXT>
+     <SCRTEXT_S>Dğşk.no.</SCRTEXT_S>
+     <SCRTEXT_M>Dğşk.no.durumu</SCRTEXT_M>
+     <SCRTEXT_L>Değişiklik no.durumu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Muutosnumeron tila</DDTEXT>
+     <REPTEXT>Muutostila</REPTEXT>
+     <SCRTEXT_S>Muutostila</SCRTEXT_S>
+     <SCRTEXT_M>Muutosnron tila</SCRTEXT_M>
+     <SCRTEXT_L>Muutosnumeron tila</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Status på ändringsnummer</DDTEXT>
+     <REPTEXT>Stat.ÄndNr</REPTEXT>
+     <SCRTEXT_S>St.ÄndNr</SCRTEXT_S>
+     <SCRTEXT_M>Status ändr.nr</SCRTEXT_M>
+     <SCRTEXT_L>Status ändringsnr</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Статус на номер на промяна</DDTEXT>
+     <REPTEXT>Стат.№Пром</REPTEXT>
+     <SCRTEXT_S>Стат.№Пром</SCRTEXT_S>
+     <SCRTEXT_M>Статус №Промяна</SCRTEXT_M>
+     <SCRTEXT_L>Статус на № промяна</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Status broja promene</DDTEXT>
+     <REPTEXT>StBrProm.</REPTEXT>
+     <SCRTEXT_S>StBrProm.</SCRTEXT_S>
+     <SCRTEXT_M>Status br.prom.</SCRTEXT_M>
+     <SCRTEXT_L>Status br. promene</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Өзгеріс нөмірінің күйі</DDTEXT>
+     <REPTEXT>ӨзгНөмКүй</REPTEXT>
+     <SCRTEXT_S>ӨзгНөмКүй</SCRTEXT_S>
+     <SCRTEXT_M>Өзгеріс № күйі</SCRTEXT_M>
+     <SCRTEXT_L>Өзгеріс № күйі</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

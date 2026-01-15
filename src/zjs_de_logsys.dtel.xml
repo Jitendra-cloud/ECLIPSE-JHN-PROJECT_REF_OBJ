@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_LOGSYS</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_LOGSYS</DOMNAME>
+    <HEADLEN>10</HEADLEN>
+    <SCRLEN1>09</SCRLEN1>
+    <SCRLEN2>16</SCRLEN2>
+    <SCRLEN3>16</SCRLEN3>
+    <DDTEXT>Logical System</DDTEXT>
+    <REPTEXT>Log.System</REPTEXT>
+    <SCRTEXT_S>LogSystem</SCRTEXT_S>
+    <SCRTEXT_M>Logical System</SCRTEXT_M>
+    <SCRTEXT_L>Logical System</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <DEFFDNAME>LOG_SYSTEM</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>逻辑系统</DDTEXT>
+     <REPTEXT>逻辑系统</REPTEXT>
+     <SCRTEXT_S>逻辑系统</SCRTEXT_S>
+     <SCRTEXT_M>逻辑系统</SCRTEXT_M>
+     <SCRTEXT_L>逻辑系统</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>논리시스템</DDTEXT>
+     <REPTEXT>논리시스템</REPTEXT>
+     <SCRTEXT_S>논리 체계</SCRTEXT_S>
+     <SCRTEXT_M>논리시스템</SCRTEXT_M>
+     <SCRTEXT_L>논리시스템</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Logický systém</DDTEXT>
+     <REPTEXT>Log.systém</REPTEXT>
+     <SCRTEXT_S>LogSystém</SCRTEXT_S>
+     <SCRTEXT_M>Logický systém</SCRTEXT_M>
+     <SCRTEXT_L>Logický systém</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Logisches System</DDTEXT>
+     <REPTEXT>LogSystem</REPTEXT>
+     <SCRTEXT_S>LogSystem</SCRTEXT_S>
+     <SCRTEXT_M>Logisches System</SCRTEXT_M>
+     <SCRTEXT_L>Logisches System</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Système logique</DDTEXT>
+     <REPTEXT>Syst.log.</REPTEXT>
+     <SCRTEXT_S>Syst.log.</SCRTEXT_S>
+     <SCRTEXT_M>Système logique</SCRTEXT_M>
+     <SCRTEXT_L>Système logique</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Logikai rendszer</DDTEXT>
+     <REPTEXT>Log.rendsz</REPTEXT>
+     <SCRTEXT_S>Log.rndsz</SCRTEXT_S>
+     <SCRTEXT_M>Logikai rendszer</SCRTEXT_M>
+     <SCRTEXT_L>Logikai rendszer</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Sistema logico</DDTEXT>
+     <REPTEXT>Sist.log.</REPTEXT>
+     <SCRTEXT_S>Sist.log.</SCRTEXT_S>
+     <SCRTEXT_M>Sistema logico</SCRTEXT_M>
+     <SCRTEXT_L>Sistema logico</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>論理システム</DDTEXT>
+     <REPTEXT>論理 Sys.</REPTEXT>
+     <SCRTEXT_S>論理Systm</SCRTEXT_S>
+     <SCRTEXT_M>論理システム</SCRTEXT_M>
+     <SCRTEXT_L>論理システム</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>System logiczny</DDTEXT>
+     <REPTEXT>Syst.log.</REPTEXT>
+     <SCRTEXT_S>Syst.log.</SCRTEXT_S>
+     <SCRTEXT_M>System logiczny</SCRTEXT_M>
+     <SCRTEXT_L>System logiczny</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Logisch systeem</DDTEXT>
+     <REPTEXT>Log.syst.</REPTEXT>
+     <SCRTEXT_S>Log.syst.</SCRTEXT_S>
+     <SCRTEXT_M>Logisch systeem</SCRTEXT_M>
+     <SCRTEXT_L>Logisch systeem</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Sistema lógico</DDTEXT>
+     <REPTEXT>Sist.lóg.</REPTEXT>
+     <SCRTEXT_S>Sist.lóg.</SCRTEXT_S>
+     <SCRTEXT_M>Sistema lógico</SCRTEXT_M>
+     <SCRTEXT_L>Sistema lógico</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Logický systém</DDTEXT>
+     <REPTEXT>Log.systém</REPTEXT>
+     <SCRTEXT_S>Log.syst.</SCRTEXT_S>
+     <SCRTEXT_M>Logický systém</SCRTEXT_M>
+     <SCRTEXT_L>Logický systém</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Логическая система</DDTEXT>
+     <REPTEXT>ЛогичСист</REPTEXT>
+     <SCRTEXT_S>ЛогичСист</SCRTEXT_S>
+     <SCRTEXT_M>Логич. система</SCRTEXT_M>
+     <SCRTEXT_L>Логич. система</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Sistema lógico</DDTEXT>
+     <REPTEXT>Sist.lóg.</REPTEXT>
+     <SCRTEXT_S>Sist.lóg.</SCRTEXT_S>
+     <SCRTEXT_M>Sistema lógico</SCRTEXT_M>
+     <SCRTEXT_L>Sistema lógico</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

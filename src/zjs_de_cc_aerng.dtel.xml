@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CC_AERNG</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_CC_NUMC2</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>04</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>ECM: rank of change number</DDTEXT>
+    <REPTEXT>Rank</REPTEXT>
+    <SCRTEXT_S>Rank</SCRTEXT_S>
+    <SCRTEXT_M>Rank</SCRTEXT_M>
+    <SCRTEXT_L>Rank</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>ECM：修改号的等级</DDTEXT>
+     <REPTEXT>等级</REPTEXT>
+     <SCRTEXT_S>等级</SCRTEXT_S>
+     <SCRTEXT_M>等级</SCRTEXT_M>
+     <SCRTEXT_L>等级</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>ECM: ลำดับของเลขที่การเปลี่ยนแปลง</DDTEXT>
+     <REPTEXT>Rank</REPTEXT>
+     <SCRTEXT_S>Rank</SCRTEXT_S>
+     <SCRTEXT_M>Rank</SCRTEXT_M>
+     <SCRTEXT_L>Rank</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>ECM: 변경번호순위</DDTEXT>
+     <REPTEXT>순위</REPTEXT>
+     <SCRTEXT_S>순위</SCRTEXT_S>
+     <SCRTEXT_M>순위</SCRTEXT_M>
+     <SCRTEXT_L>순위</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>MPM: rang pt. număr modificare</DDTEXT>
+     <REPTEXT>Rang</REPTEXT>
+     <SCRTEXT_S>Rang</SCRTEXT_S>
+     <SCRTEXT_M>Rang</SCRTEXT_M>
+     <SCRTEXT_L>Rang</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>ECM: rang številke spremembe</DDTEXT>
+     <REPTEXT>Rang</REPTEXT>
+     <SCRTEXT_S>Rang</SCRTEXT_S>
+     <SCRTEXT_M>Rang</SCRTEXT_M>
+     <SCRTEXT_L>Rang</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>ECM: rang broja promjene</DDTEXT>
+     <REPTEXT>Rang</REPTEXT>
+     <SCRTEXT_S>Rang</SCRTEXT_S>
+     <SCRTEXT_M>Rang</SCRTEXT_M>
+     <SCRTEXT_L>Rang</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>PPK: Kedudukan nombor perubahan</DDTEXT>
+     <REPTEXT>Kduk</REPTEXT>
+     <SCRTEXT_S>Kedudukan</SCRTEXT_S>
+     <SCRTEXT_M>Kedudukan</SCRTEXT_M>
+     <SCRTEXT_L>Kedudukan</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>ECM: ранг номера зміни</DDTEXT>
+     <REPTEXT>Ранг</REPTEXT>
+     <SCRTEXT_S>Ранг</SCRTEXT_S>
+     <SCRTEXT_M>Ранг</SCRTEXT_M>
+     <SCRTEXT_L>Ранг</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>ECM: تصنيف رقم التغيير</DDTEXT>
+     <REPTEXT>درجة</REPTEXT>
+     <SCRTEXT_S>التصنيف</SCRTEXT_S>
+     <SCRTEXT_M>التصنيف</SCRTEXT_M>
+     <SCRTEXT_L>التصنيف</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>ECM: דרגה של שינוי מספר</DDTEXT>
+     <REPTEXT>דרוג</REPTEXT>
+     <SCRTEXT_S>דרוג</SCRTEXT_S>
+     <SCRTEXT_M>דרוג</SCRTEXT_M>
+     <SCRTEXT_L>דרוג</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Změnová služba: Hierarchická úroveň čísla změny</DDTEXT>
+     <REPTEXT>Úrov</REPTEXT>
+     <SCRTEXT_S>Úroveň</SCRTEXT_S>
+     <SCRTEXT_M>Úroveň</SCRTEXT_M>
+     <SCRTEXT_L>Úroveň</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Änderungsdienst: Rang einer Änderungsnummer</DDTEXT>
+     <REPTEXT>Rang</REPTEXT>
+     <SCRTEXT_S>Rang</SCRTEXT_S>
+     <SCRTEXT_M>Rang</SCRTEXT_M>
+     <SCRTEXT_L>Rang</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Gestion des modif. : niveau de structure numéro de modif.</DDTEXT>
+     <REPTEXT>Niv.</REPTEXT>
+     <SCRTEXT_S>Niv.strct.</SCRTEXT_S>
+     <SCRTEXT_M>Niveau struct.</SCRTEXT_M>
+     <SCRTEXT_L>Niveau de structure</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>ECM: Κατηγορία αριθμού αλλαγής</DDTEXT>
+     <REPTEXT>Κτξη</REPTEXT>
+     <SCRTEXT_S>Κατάταξη</SCRTEXT_S>
+     <SCRTEXT_M>Κατάταξη</SCRTEXT_M>
+     <SCRTEXT_L>Κατάταξη</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Módosításszolgálat: módosítási szám rangja</DDTEXT>
+     <REPTEXT>Rang</REPTEXT>
+     <SCRTEXT_S>Rang</SCRTEXT_S>
+     <SCRTEXT_M>Rang</SCRTEXT_M>
+     <SCRTEXT_L>Rang</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Servizio modifiche: ranking del numero modifica</DDTEXT>
+     <REPTEXT>Rnk.</REPTEXT>
+     <SCRTEXT_S>Ranking</SCRTEXT_S>
+     <SCRTEXT_M>Ranking</SCRTEXT_M>
+     <SCRTEXT_L>Ranking</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>ECM: 変更番号のランク</DDTEXT>
+     <REPTEXT>Rank</REPTEXT>
+     <SCRTEXT_S>ランク</SCRTEXT_S>
+     <SCRTEXT_M>ランク</SCRTEXT_M>
+     <SCRTEXT_L>ランク</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Ændringsadministration: Rang for ændringsnummer</DDTEXT>
+     <REPTEXT>Rang</REPTEXT>
+     <SCRTEXT_S>Rang</SCRTEXT_S>
+     <SCRTEXT_M>Rang</SCRTEXT_M>
+     <SCRTEXT_L>Rang</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Zarządzanie zmianami: zakres numeru zmiany</DDTEXT>
+     <REPTEXT>Rank</REPTEXT>
+     <SCRTEXT_S>Ranking</SCRTEXT_S>
+     <SCRTEXT_M>Ranking</SCRTEXT_M>
+     <SCRTEXT_L>Ranking</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>ECM: 更改號碼的等級</DDTEXT>
+     <REPTEXT>等級</REPTEXT>
+     <SCRTEXT_S>等級</SCRTEXT_S>
+     <SCRTEXT_M>等級</SCRTEXT_M>
+     <SCRTEXT_L>等級</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Wijzigingsbeheer: niveau van een wijzigingsnummer</DDTEXT>
+     <REPTEXT>Niv.</REPTEXT>
+     <SCRTEXT_S>Niveau</SCRTEXT_S>
+     <SCRTEXT_M>Niveau</SCRTEXT_M>
+     <SCRTEXT_L>Niveau</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Endringssystem: Rang på et endringsnummer</DDTEXT>
+     <REPTEXT>Rang</REPTEXT>
+     <SCRTEXT_S>Rang</SCRTEXT_S>
+     <SCRTEXT_M>Rang</SCRTEXT_M>
+     <SCRTEXT_L>Rang</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Controle de alterações: nível hierárquico do nº modificação</DDTEXT>
+     <REPTEXT>NvHq</REPTEXT>
+     <SCRTEXT_S>NvHq</SCRTEXT_S>
+     <SCRTEXT_M>NvHq</SCRTEXT_M>
+     <SCRTEXT_L>Nível hierárquico</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Zmenová služba: Hierarch.úroveň čísla zmeny</DDTEXT>
+     <REPTEXT>HieÚ</REPTEXT>
+     <SCRTEXT_S>Hier.úrov.</SCRTEXT_S>
+     <SCRTEXT_M>Hierar.úroveň</SCRTEXT_M>
+     <SCRTEXT_L>Hierarchická úroveň</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Служба изменений: ранг номера изменений</DDTEXT>
+     <REPTEXT>Ранг</REPTEXT>
+     <SCRTEXT_S>Ранг</SCRTEXT_S>
+     <SCRTEXT_M>Ранг</SCRTEXT_M>
+     <SCRTEXT_L>Ранг</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Servicio modificaciones: Nivel jerarquía núm.modificación</DDTEXT>
+     <REPTEXT>NivJ</REPTEXT>
+     <SCRTEXT_S>NivJ</SCRTEXT_S>
+     <SCRTEXT_M>Nivel jerarquía</SCRTEXT_M>
+     <SCRTEXT_L>Nivel jerarquía</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Değişiklik yönetimi: Değişiklik no sırası</DDTEXT>
+     <REPTEXT>Sıra</REPTEXT>
+     <SCRTEXT_S>Sıra</SCRTEXT_S>
+     <SCRTEXT_M>Sıra</SCRTEXT_M>
+     <SCRTEXT_L>Sıralama derecesi</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Muutostenhallinta: muutosnumeron sija</DDTEXT>
+     <REPTEXT>Sija</REPTEXT>
+     <SCRTEXT_S>Sija</SCRTEXT_S>
+     <SCRTEXT_M>Sija</SCRTEXT_M>
+     <SCRTEXT_L>Sija</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Ändringshantering: Ändringsnumrets rang</DDTEXT>
+     <REPTEXT>Rang</REPTEXT>
+     <SCRTEXT_S>Rang</SCRTEXT_S>
+     <SCRTEXT_M>Rang</SCRTEXT_M>
+     <SCRTEXT_L>Rang</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>ECM: ранг на номер промяна</DDTEXT>
+     <REPTEXT>Ранг</REPTEXT>
+     <SCRTEXT_S>Ранг</SCRTEXT_S>
+     <SCRTEXT_M>Ранг</SCRTEXT_M>
+     <SCRTEXT_L>Ранг</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>ECM: Rang broja promene</DDTEXT>
+     <REPTEXT>Rang</REPTEXT>
+     <SCRTEXT_S>Rang</SCRTEXT_S>
+     <SCRTEXT_M>Rang</SCRTEXT_M>
+     <SCRTEXT_L>Rang</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>ECM: өзгеріс нөмірінің деңгейі</DDTEXT>
+     <REPTEXT>Дңг.</REPTEXT>
+     <SCRTEXT_S>Деңгей</SCRTEXT_S>
+     <SCRTEXT_M>Деңгей</SCRTEXT_M>
+     <SCRTEXT_L>Деңгей</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CCNOCLIIND</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_CCNOCLIIND</DOMNAME>
+    <HEADLEN>08</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>40</SCRLEN3>
+    <DDTEXT>Maintenance authorization for objects in all clients</DDTEXT>
+    <REPTEXT>NoCrsCli</REPTEXT>
+    <SCRTEXT_S>NoCrsCli</SCRTEXT_S>
+    <SCRTEXT_M>No cross-client</SCRTEXT_M>
+    <SCRTEXT_L>No cross-client maintenance</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>所有客户端中对象的维护权限</DDTEXT>
+     <REPTEXT>无跨客端</REPTEXT>
+     <SCRTEXT_S>无跨客户端</SCRTEXT_S>
+     <SCRTEXT_M>无跨客户端</SCRTEXT_M>
+     <SCRTEXT_L>无跨客户端维护</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>모든 클라이언트의 오브젝트에 대한 유지보수 권한</DDTEXT>
+     <REPTEXT>NoCrsCli</REPTEXT>
+     <SCRTEXT_S>NoCrsCli</SCRTEXT_S>
+     <SCRTEXT_M>No cross-client</SCRTEXT_M>
+     <SCRTEXT_L>클라이언트 전반 유지보수 안 함</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Povolení k údržbě objektů přesahujících klienta</DDTEXT>
+     <REPTEXT>NeNdRáKl</REPTEXT>
+     <SCRTEXT_S>NeNdRáKl</SCRTEXT_S>
+     <SCRTEXT_M>Ne nad r.klient</SCRTEXT_M>
+     <SCRTEXT_L>Bez zpracování nad rámec klienta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Pflegeerlaubnis mandantenübergreifender Objekte</DDTEXT>
+     <REPTEXT>NManÜber</REPTEXT>
+     <SCRTEXT_S>NManÜber</SCRTEXT_S>
+     <SCRTEXT_M>N.Mand.übergr.</SCRTEXT_M>
+     <SCRTEXT_L>Keine mandantenübergreifende Bearbeitung</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Autorisation de gestion d&apos;objets inter-mandants</DDTEXT>
+     <REPTEXT>PasIntMn</REPTEXT>
+     <SCRTEXT_S>PasIntMndt</SCRTEXT_S>
+     <SCRTEXT_M>Pas inter-mndts</SCRTEXT_M>
+     <SCRTEXT_L>Aucun traitement inter-mandants</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Karbantartási engedély - mandantok közötti objektumok</DDTEXT>
+     <REPTEXT>NMandFgl</REPTEXT>
+     <SCRTEXT_S>NMandFgl</SCRTEXT_S>
+     <SCRTEXT_M>N.mand.függetl.</SCRTEXT_M>
+     <SCRTEXT_L>Nincs mandantfüggetlen feldolgozás</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Autorizzazione all&apos;agg. di oggetti validi in tutti i mand.</DDTEXT>
+     <REPTEXT>NTtMand.</REPTEXT>
+     <SCRTEXT_S>NTtMand.</SCRTEXT_S>
+     <SCRTEXT_M>Non tutti mand.</SCRTEXT_M>
+     <SCRTEXT_L>Nessuna elab.val.per tutti i mandanti</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>全クライアント内の対象に対する権限更新</DDTEXT>
+     <REPTEXT>NoCrsCli</REPTEXT>
+     <SCRTEXT_S>NoCrsCli</SCRTEXT_S>
+     <SCRTEXT_M>Client 非依存</SCRTEXT_M>
+     <SCRTEXT_L>クライアント非依存の更新不可</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Uprawnienia do opracowania obiektów we wszystkich mandantach</DDTEXT>
+     <REPTEXT>NDWszMan</REPTEXT>
+     <SCRTEXT_S>N.d.wsz.m.</SCRTEXT_S>
+     <SCRTEXT_M>Nie d.wsz.mand.</SCRTEXT_M>
+     <SCRTEXT_L>Bez opracowania dla wszystkich mandantów</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Verzorgingstoestemming mandantoverkoepelende objecten</DDTEXT>
+     <REPTEXT>GnMandOv</REPTEXT>
+     <SCRTEXT_S>GnMandOv</SCRTEXT_S>
+     <SCRTEXT_M>Gn mand.overk.</SCRTEXT_M>
+     <SCRTEXT_L>Geen mandantoverkoepelende bewerking</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Autorização de atualização objetos válidos p/tds.mandantes</DDTEXT>
+     <REPTEXT>NVálVárM</REPTEXT>
+     <SCRTEXT_S>NVálVárM</SCRTEXT_S>
+     <SCRTEXT_M>NãoVálP/VárMnd.</SCRTEXT_M>
+     <SCRTEXT_L>Nenh.processamento válido p/todos mands.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Povolenie na údržbu objektov presahujúcich klienta</DDTEXT>
+     <REPTEXT>NNezOdKl</REPTEXT>
+     <SCRTEXT_S>NNezOdKl</SCRTEXT_S>
+     <SCRTEXT_M>Nezáv.od klien.</SCRTEXT_M>
+     <SCRTEXT_L>Bez spracovania nad rámec klienta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Разрешение на ведение объектов во всех мандантах</DDTEXT>
+     <REPTEXT>НеВсеМан</REPTEXT>
+     <SCRTEXT_S>НеВсеМан</SCRTEXT_S>
+     <SCRTEXT_M>Не во всех ман.</SCRTEXT_M>
+     <SCRTEXT_L>Обработка не во всех мандантах</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Autoriz.para actual.objetos válidos para todos los mandantes</DDTEXT>
+     <REPTEXT>NVálTMdt</REPTEXT>
+     <SCRTEXT_S>NoVálToMdt</SCRTEXT_S>
+     <SCRTEXT_M>No VálTodMdte.</SCRTEXT_M>
+     <SCRTEXT_L>Sin tratam.válido en todos los mandantes</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

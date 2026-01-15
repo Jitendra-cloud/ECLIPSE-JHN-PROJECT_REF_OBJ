@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CCCORACTIV</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_CCCORACTIV</DOMNAME>
+    <HEADLEN>07</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>18</SCRLEN2>
+    <SCRLEN3>30</SCRLEN3>
+    <DDTEXT>Changes and transports for client-specific objects</DDTEXT>
+    <REPTEXT>CorrSys</REPTEXT>
+    <SCRTEXT_S>Corr. sys.</SCRTEXT_S>
+    <SCRTEXT_M>Transp. connection</SCRTEXT_M>
+    <SCRTEXT_L>Changes and transports</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>客户端特定对象的更改和传输</DDTEXT>
+     <REPTEXT>CorrSys</REPTEXT>
+     <SCRTEXT_S>更正系统</SCRTEXT_S>
+     <SCRTEXT_M>传送连接</SCRTEXT_M>
+     <SCRTEXT_L>更改和传送</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>클라이언트 종속오브젝트에 대한 변경과 전송</DDTEXT>
+     <REPTEXT>CorrSys</REPTEXT>
+     <SCRTEXT_S>Corr. sys.</SCRTEXT_S>
+     <SCRTEXT_M>전송 연결</SCRTEXT_M>
+     <SCRTEXT_L>변경과 전송</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Změny a transporty pro objekty závislé na zákazníkovi</DDTEXT>
+     <REPTEXT>Corrsys</REPTEXT>
+     <SCRTEXT_S>CorrSys</SCRTEXT_S>
+     <SCRTEXT_M>Transp.přípoj</SCRTEXT_M>
+     <SCRTEXT_L>Změna a transporty</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Änderungen und Transporte für mandantenabhängige Objekte</DDTEXT>
+     <REPTEXT>Corrsys</REPTEXT>
+     <SCRTEXT_S>CorrSys</SCRTEXT_S>
+     <SCRTEXT_M>Transp.anschluß</SCRTEXT_M>
+     <SCRTEXT_L>Änderungen und Transporte</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Modifications et transferts d&apos;objets dépendants du mandant</DDTEXT>
+     <REPTEXT>Corrsys</REPTEXT>
+     <SCRTEXT_S>CorrSys</SCRTEXT_S>
+     <SCRTEXT_M>Connex. transft</SCRTEXT_M>
+     <SCRTEXT_L>Modif. et transferts</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Módosítások és transzportok: mandantfüggő objektumok</DDTEXT>
+     <REPTEXT>Corrsys</REPTEXT>
+     <SCRTEXT_S>CorrSys</SCRTEXT_S>
+     <SCRTEXT_M>Transzp.csatlakoz.</SCRTEXT_M>
+     <SCRTEXT_L>Módosítások és transzportok</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Modifiche e trasporti di oggetti specifici di un mandante</DDTEXT>
+     <REPTEXT>S.corr.</REPTEXT>
+     <SCRTEXT_S>Sis.corr.</SCRTEXT_S>
+     <SCRTEXT_M>Colleg. trasp.</SCRTEXT_M>
+     <SCRTEXT_L>Modifiche e trasporti</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>クライアント依存オブジェクトに対する変更および移送</DDTEXT>
+     <REPTEXT>修正Sys</REPTEXT>
+     <SCRTEXT_S>修正 sys.</SCRTEXT_S>
+     <SCRTEXT_M>移送接続</SCRTEXT_M>
+     <SCRTEXT_L>変更と移送</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Zmiany i transporty obiektów zależnych od mandanta</DDTEXT>
+     <REPTEXT>Corrsys</REPTEXT>
+     <SCRTEXT_S>CorrSys</SCRTEXT_S>
+     <SCRTEXT_M>Połącz. transportu</SCRTEXT_M>
+     <SCRTEXT_L>Zmiany i transport</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Wijzigingen en transporten voor mandantafhankelijke objecten</DDTEXT>
+     <REPTEXT>CorrSys</REPTEXT>
+     <SCRTEXT_S>CorrSys</SCRTEXT_S>
+     <SCRTEXT_M>Transportaansluit.</SCRTEXT_M>
+     <SCRTEXT_L>Wijzigingen en transporten</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Modificações e transporte p/objetos dependentes de objetos</DDTEXT>
+     <REPTEXT>Corrsys</REPTEXT>
+     <SCRTEXT_S>CorrSys</SCRTEXT_S>
+     <SCRTEXT_M>Conexão transporte</SCRTEXT_M>
+     <SCRTEXT_L>Modificações e transporte</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Zmeny a transporty pre objekty závislé od zákazníka</DDTEXT>
+     <REPTEXT>Corrsys</REPTEXT>
+     <SCRTEXT_S>CorrSys</SCRTEXT_S>
+     <SCRTEXT_M>Transp.prípoj</SCRTEXT_M>
+     <SCRTEXT_L>Zmeny a transporty</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Изменения и переносы для зависимых от манданта объектов</DDTEXT>
+     <REPTEXT>СтСздКр</REPTEXT>
+     <SCRTEXT_S>СисСозКорр</SCRTEXT_S>
+     <SCRTEXT_M>Связь для переноса</SCRTEXT_M>
+     <SCRTEXT_L>Изменения и переносы</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Modificación y transporte objetos específicos mandante</DDTEXT>
+     <REPTEXT>Corrsys</REPTEXT>
+     <SCRTEXT_S>CorrSys</SCRTEXT_S>
+     <SCRTEXT_M>Conexión transp.</SCRTEXT_M>
+     <SCRTEXT_L>Modificaciones y transporte</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

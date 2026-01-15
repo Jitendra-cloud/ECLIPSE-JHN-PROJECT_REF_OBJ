@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_SEOEXPOSE</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_SEOEXPOSE</DOMNAME>
+    <HEADLEN>01</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Visibility of a class or component</DDTEXT>
+    <REPTEXT>V</REPTEXT>
+    <SCRTEXT_S>Visible</SCRTEXT_S>
+    <SCRTEXT_M>Visibility</SCRTEXT_M>
+    <SCRTEXT_L>Visibility</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>类别或组件的可见性</DDTEXT>
+     <REPTEXT>V</REPTEXT>
+     <SCRTEXT_S>可视</SCRTEXT_S>
+     <SCRTEXT_M>可见性</SCRTEXT_M>
+     <SCRTEXT_L>可见性</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>클래스나 구성요소의 가시성</DDTEXT>
+     <REPTEXT>V</REPTEXT>
+     <SCRTEXT_S>표시</SCRTEXT_S>
+     <SCRTEXT_M>가시성</SCRTEXT_M>
+     <SCRTEXT_L>가시성</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Viditelnost třídy příp.komponenty</DDTEXT>
+     <REPTEXT>Š</REPTEXT>
+     <SCRTEXT_S>Viditel.</SCRTEXT_S>
+     <SCRTEXT_M>Viditelnost</SCRTEXT_M>
+     <SCRTEXT_L>Viditelnost</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Sichtbarkeit einer Klasse bzw. Komponente</DDTEXT>
+     <REPTEXT>S</REPTEXT>
+     <SCRTEXT_S>Sichtbar</SCRTEXT_S>
+     <SCRTEXT_M>Sichtbarkeit</SCRTEXT_M>
+     <SCRTEXT_L>Sichtbarkeit</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Visibilité d&apos;une classe/d&apos;une composante</DDTEXT>
+     <REPTEXT>V</REPTEXT>
+     <SCRTEXT_S>Visible</SCRTEXT_S>
+     <SCRTEXT_M>Visibilité</SCRTEXT_M>
+     <SCRTEXT_L>Visibilité</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Osztály, ill. komponens láthatósága</DDTEXT>
+     <REPTEXT>S</REPTEXT>
+     <SCRTEXT_S>Látható</SCRTEXT_S>
+     <SCRTEXT_M>Láthatóság</SCRTEXT_M>
+     <SCRTEXT_L>Láthatóság</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Visibilità classe o componente</DDTEXT>
+     <REPTEXT>V</REPTEXT>
+     <SCRTEXT_S>Visibile</SCRTEXT_S>
+     <SCRTEXT_M>Visibilità</SCRTEXT_M>
+     <SCRTEXT_L>Visibilità</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>クラス/コンポーネントの可視性</DDTEXT>
+     <REPTEXT>V</REPTEXT>
+     <SCRTEXT_S>可視</SCRTEXT_S>
+     <SCRTEXT_M>可視性</SCRTEXT_M>
+     <SCRTEXT_L>可視性</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Widoczność klasy lub składników</DDTEXT>
+     <REPTEXT>W</REPTEXT>
+     <SCRTEXT_S>Widoczny</SCRTEXT_S>
+     <SCRTEXT_M>Widoczność</SCRTEXT_M>
+     <SCRTEXT_L>Widoczność</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Zichtbaarheid van een klasse of component</DDTEXT>
+     <REPTEXT>Z</REPTEXT>
+     <SCRTEXT_S>Zichtbaar</SCRTEXT_S>
+     <SCRTEXT_M>Zichtbaarheid</SCRTEXT_M>
+     <SCRTEXT_L>Zichtbaarheid</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Visibilidade de uma classe ou componente</DDTEXT>
+     <REPTEXT>V</REPTEXT>
+     <SCRTEXT_S>Visível</SCRTEXT_S>
+     <SCRTEXT_M>Visibilidade</SCRTEXT_M>
+     <SCRTEXT_L>Visibilidade</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Viditeľnosť triedy príp. komponentu</DDTEXT>
+     <REPTEXT>S</REPTEXT>
+     <SCRTEXT_S>Viditeľné</SCRTEXT_S>
+     <SCRTEXT_M>Viditeľnosť</SCRTEXT_M>
+     <SCRTEXT_L>Viditeľnosť</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Видимость класса или компонента</DDTEXT>
+     <REPTEXT>В</REPTEXT>
+     <SCRTEXT_S>Видимо</SCRTEXT_S>
+     <SCRTEXT_M>Видимость</SCRTEXT_M>
+     <SCRTEXT_L>Видимость</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Visibilidad de una clase o componente</DDTEXT>
+     <REPTEXT>V</REPTEXT>
+     <SCRTEXT_S>Visible</SCRTEXT_S>
+     <SCRTEXT_M>Visibilidad</SCRTEXT_M>
+     <SCRTEXT_L>Visibilidad</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_AEGRU</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>TEXT40</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>40</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Reason for change</DDTEXT>
+    <REPTEXT>Reason for Change</REPTEXT>
+    <SCRTEXT_S>Reason chg</SCRTEXT_S>
+    <SCRTEXT_M>Reason for chg</SCRTEXT_M>
+    <SCRTEXT_L>Reason for Change</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>更改原因</DDTEXT>
+     <REPTEXT>更改原因</REPTEXT>
+     <SCRTEXT_S>更改原因</SCRTEXT_S>
+     <SCRTEXT_M>更改原因</SCRTEXT_M>
+     <SCRTEXT_L>更改原因</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>เหตุผลในการเปลี่ยนแปลง</DDTEXT>
+     <REPTEXT>เหตุผลในการเปลี่ยนแปลง</REPTEXT>
+     <SCRTEXT_S>เหตุผลปป.</SCRTEXT_S>
+     <SCRTEXT_M>เหตุผลในการปป.</SCRTEXT_M>
+     <SCRTEXT_L>เหตุผลการเปลี่ยนแปลง</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>변경 사유</DDTEXT>
+     <REPTEXT>변경 사유</REPTEXT>
+     <SCRTEXT_S>변경 사유</SCRTEXT_S>
+     <SCRTEXT_M>변경 사유</SCRTEXT_M>
+     <SCRTEXT_L>변경 사유</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Motiv pentru modificare</DDTEXT>
+     <REPTEXT>Motiv pentru modificare</REPTEXT>
+     <SCRTEXT_S>Motiv.mod.</SCRTEXT_S>
+     <SCRTEXT_M>Motiv pt.modif.</SCRTEXT_M>
+     <SCRTEXT_L>Motiv pt.modificare</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Razlog za spremembo</DDTEXT>
+     <REPTEXT>Razlog za spremembo</REPTEXT>
+     <SCRTEXT_S>Razlog spr</SCRTEXT_S>
+     <SCRTEXT_M>Razlog za spr.</SCRTEXT_M>
+     <SCRTEXT_L>Razlog za spremembo</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Razlog za promjenu</DDTEXT>
+     <REPTEXT>Razlog za promjenu</REPTEXT>
+     <SCRTEXT_S>Razl.prom.</SCRTEXT_S>
+     <SCRTEXT_M>Razlog promjene</SCRTEXT_M>
+     <SCRTEXT_L>Razlog za promjenu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Sebab untuk Ubah</DDTEXT>
+     <REPTEXT>Sebab Perubahan</REPTEXT>
+     <SCRTEXT_S>Sbb prubhn</SCRTEXT_S>
+     <SCRTEXT_M>Sbb utk prubahn</SCRTEXT_M>
+     <SCRTEXT_L>Sebab Perubahan</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Підстава для зміни</DDTEXT>
+     <REPTEXT>Причина зміни</REPTEXT>
+     <SCRTEXT_S>Підс.зміни</SCRTEXT_S>
+     <SCRTEXT_M>Підст.для зміни</SCRTEXT_M>
+     <SCRTEXT_L>Причина зміни</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>سبب التغيير</DDTEXT>
+     <REPTEXT>سبب التغيير</REPTEXT>
+     <SCRTEXT_S>سبب تغيير</SCRTEXT_S>
+     <SCRTEXT_M>سبب التغيير</SCRTEXT_M>
+     <SCRTEXT_L>سبب التغيير</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>סיבה לשינוי</DDTEXT>
+     <REPTEXT>סיבה לשינוי</REPTEXT>
+     <SCRTEXT_S>סיבה לשנוי</SCRTEXT_S>
+     <SCRTEXT_M>סיבה לשינוי</SCRTEXT_M>
+     <SCRTEXT_L>סיבה לשינוי</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Důvod změny</DDTEXT>
+     <REPTEXT>Důvod změny</REPTEXT>
+     <SCRTEXT_S>DůvZměny</SCRTEXT_S>
+     <SCRTEXT_M>Důvod změny</SCRTEXT_M>
+     <SCRTEXT_L>Důvod změny</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Grund der Änderung</DDTEXT>
+     <REPTEXT>Änderungsgrund</REPTEXT>
+     <SCRTEXT_S>ÄndGrund</SCRTEXT_S>
+     <SCRTEXT_M>ÄndGrund</SCRTEXT_M>
+     <SCRTEXT_L>Änderungsgrund</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Motif de la modification</DDTEXT>
+     <REPTEXT>Motif de modification</REPTEXT>
+     <SCRTEXT_S>Motif mod.</SCRTEXT_S>
+     <SCRTEXT_M>Motif  modif.</SCRTEXT_M>
+     <SCRTEXT_L>Motif modification</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Αιτία για αλλαγή</DDTEXT>
+     <REPTEXT>Αιτία Αλλαγής</REPTEXT>
+     <SCRTEXT_S>Αιτ. αλλαγ</SCRTEXT_S>
+     <SCRTEXT_M>Αιτ.για αλλαγή</SCRTEXT_M>
+     <SCRTEXT_L>Αιτία Αλλαγής</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Módosítás oka</DDTEXT>
+     <REPTEXT>Módosítás oka</REPTEXT>
+     <SCRTEXT_S>Mód.oka</SCRTEXT_S>
+     <SCRTEXT_M>Módosítás oka</SCRTEXT_M>
+     <SCRTEXT_L>Módosítás oka</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Motivo della modifica</DDTEXT>
+     <REPTEXT>Motivo della modifica</REPTEXT>
+     <SCRTEXT_S>Mot. mod.</SCRTEXT_S>
+     <SCRTEXT_M>Motivo modifica</SCRTEXT_M>
+     <SCRTEXT_L>Motivo modifica</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>変更理由</DDTEXT>
+     <REPTEXT>変更理由</REPTEXT>
+     <SCRTEXT_S>変更理由</SCRTEXT_S>
+     <SCRTEXT_M>変更理由</SCRTEXT_M>
+     <SCRTEXT_L>変更理由</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Ændringsårsag</DDTEXT>
+     <REPTEXT>Ændringsårsag</REPTEXT>
+     <SCRTEXT_S>Ændr.årsag</SCRTEXT_S>
+     <SCRTEXT_M>Ændringsårsag</SCRTEXT_M>
+     <SCRTEXT_L>Ændringsårsag</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Powód zmiany</DDTEXT>
+     <REPTEXT>Powód zmiany</REPTEXT>
+     <SCRTEXT_S>Powód zm.</SCRTEXT_S>
+     <SCRTEXT_M>Powód zmiany</SCRTEXT_M>
+     <SCRTEXT_L>Powód zmiany</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>更改原因</DDTEXT>
+     <REPTEXT>更改原因</REPTEXT>
+     <SCRTEXT_S>原因更改</SCRTEXT_S>
+     <SCRTEXT_M>更改原因</SCRTEXT_M>
+     <SCRTEXT_L>更改原因</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Reden van wijziging</DDTEXT>
+     <REPTEXT>Wijzigingsreden</REPTEXT>
+     <SCRTEXT_S>WijzReden</SCRTEXT_S>
+     <SCRTEXT_M>Wijzigingsreden</SCRTEXT_M>
+     <SCRTEXT_L>Wijzigingsreden</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Endringsårsak</DDTEXT>
+     <REPTEXT>Endringsårsak</REPTEXT>
+     <SCRTEXT_S>Endr.årsak</SCRTEXT_S>
+     <SCRTEXT_M>Endr.årsak</SCRTEXT_M>
+     <SCRTEXT_L>Endringsårsak</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Motivo da modificação</DDTEXT>
+     <REPTEXT>Motivo de modificação</REPTEXT>
+     <SCRTEXT_S>Mot.modif.</SCRTEXT_S>
+     <SCRTEXT_M>Mot.modificação</SCRTEXT_M>
+     <SCRTEXT_L>Motivo modificação</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Dôvod zmeny</DDTEXT>
+     <REPTEXT>Dôvod zmeny</REPTEXT>
+     <SCRTEXT_S>DôvZmeny</SCRTEXT_S>
+     <SCRTEXT_M>Dôvod zmeny</SCRTEXT_M>
+     <SCRTEXT_L>Dôvod zmeny</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Причина изменения</DDTEXT>
+     <REPTEXT>Причина изменения</REPTEXT>
+     <SCRTEXT_S>ПричИзмен</SCRTEXT_S>
+     <SCRTEXT_M>ПричИзменения</SCRTEXT_M>
+     <SCRTEXT_L>Причина изменения</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Motivo de modificación</DDTEXT>
+     <REPTEXT>Motivo modificación</REPTEXT>
+     <SCRTEXT_S>MotivModif</SCRTEXT_S>
+     <SCRTEXT_M>Motivo modific.</SCRTEXT_M>
+     <SCRTEXT_L>Motivo modificación</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Değişiklik nedeni</DDTEXT>
+     <REPTEXT>Dğşk.nedeni</REPTEXT>
+     <SCRTEXT_S>Dğşk.ndn.</SCRTEXT_S>
+     <SCRTEXT_M>Dğşk.nedeni</SCRTEXT_M>
+     <SCRTEXT_L>Değişiklik nedeni</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Muutosperuste</DDTEXT>
+     <REPTEXT>Muutoksen syy</REPTEXT>
+     <SCRTEXT_S>Muutosper.</SCRTEXT_S>
+     <SCRTEXT_M>Muutosperuste</SCRTEXT_M>
+     <SCRTEXT_L>Muutoksen syy</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Ändringsorsak</DDTEXT>
+     <REPTEXT>Ändringsorsak</REPTEXT>
+     <SCRTEXT_S>Ändr.orsak</SCRTEXT_S>
+     <SCRTEXT_M>Ändringsorsak</SCRTEXT_M>
+     <SCRTEXT_L>Ändringsorsak</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Причина за промяна</DDTEXT>
+     <REPTEXT>Причина за промяна</REPTEXT>
+     <SCRTEXT_S>ПричПромян</SCRTEXT_S>
+     <SCRTEXT_M>ПричинаПромяна</SCRTEXT_M>
+     <SCRTEXT_L>Причина за промяна</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Razlog za promenu</DDTEXT>
+     <REPTEXT>Razlog za promenu</REPTEXT>
+     <SCRTEXT_S>RazlZaProm</SCRTEXT_S>
+     <SCRTEXT_M>Razl.za promenu</SCRTEXT_M>
+     <SCRTEXT_L>Razlog za promenu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Өзгерту себебі</DDTEXT>
+     <REPTEXT>Өзгеріс себебі</REPTEXT>
+     <SCRTEXT_S>Өзг.себ.</SCRTEXT_S>
+     <SCRTEXT_M>Өзгерту себебі</SCRTEXT_M>
+     <SCRTEXT_L>Өзгеріс себебі</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

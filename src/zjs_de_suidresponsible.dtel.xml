@@ -1,0 +1,318 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_SUIDRESPONSIBLE</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>XUBNAME</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>25</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>25</SCRLEN3>
+    <DDTEXT>User Responsible for Technical User Account</DDTEXT>
+    <REPTEXT>User Responsible</REPTEXT>
+    <SCRTEXT_S>User</SCRTEXT_S>
+    <SCRTEXT_M>Responsible</SCRTEXT_M>
+    <SCRTEXT_L>User Responsible</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <DEFFDNAME>RESPONSIBLE</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>业务用户账单的责任用户</DDTEXT>
+     <REPTEXT>责任用户</REPTEXT>
+     <SCRTEXT_S>用户</SCRTEXT_S>
+     <SCRTEXT_M>负责人</SCRTEXT_M>
+     <SCRTEXT_L>责任用户</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>ผู้ใช้ที่รับผิดชอบสำหรับบัญชีผู้ใช้ทางเทคนิค</DDTEXT>
+     <REPTEXT>ผู้ใช้ที่รับผิดชอบ</REPTEXT>
+     <SCRTEXT_S>ผู้ใช้</SCRTEXT_S>
+     <SCRTEXT_M>ผู้รับผิดชอบ</SCRTEXT_M>
+     <SCRTEXT_L>ผู้ใช้ที่รับผิดชอบ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>고급 사용자 계정의 책임자</DDTEXT>
+     <REPTEXT>책임자</REPTEXT>
+     <SCRTEXT_S>사용자</SCRTEXT_S>
+     <SCRTEXT_M>책임자</SCRTEXT_M>
+     <SCRTEXT_L>책임자</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Utilizator responsabil pt. cont utilizator tehnic</DDTEXT>
+     <REPTEXT>Utilizator responsabil</REPTEXT>
+     <SCRTEXT_S>Utilizator</SCRTEXT_S>
+     <SCRTEXT_M>Responsabil</SCRTEXT_M>
+     <SCRTEXT_L>Utilizator responsabil</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Odgovorni za tehnični konto uporabnika</DDTEXT>
+     <REPTEXT>Odgovorni uporabnik</REPTEXT>
+     <SCRTEXT_S>Odgovorni</SCRTEXT_S>
+     <SCRTEXT_M>Odgovorni</SCRTEXT_M>
+     <SCRTEXT_L>Odgovorni uporabnik</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Korisnik odgovoran za račun tehničkog korisnika</DDTEXT>
+     <REPTEXT>Odgovorni korisnik</REPTEXT>
+     <SCRTEXT_S>Korisnik</SCRTEXT_S>
+     <SCRTEXT_M>Odgovoran</SCRTEXT_M>
+     <SCRTEXT_L>Odgovorni korisnik</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Pengguna Bertanggungjawab untuk Akaun Pengguna Teknikal</DDTEXT>
+     <REPTEXT>Pengguna Bertanggungjawab</REPTEXT>
+     <SCRTEXT_S>Pengguna</SCRTEXT_S>
+     <SCRTEXT_M>Tanggungjawab</SCRTEXT_M>
+     <SCRTEXT_L>Pengguna Bertanggungjawab</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Відповідальний користувач за технічний користувацький рахун.</DDTEXT>
+     <REPTEXT>Відповідальний користувач</REPTEXT>
+     <SCRTEXT_S>Користувач</SCRTEXT_S>
+     <SCRTEXT_M>Відповід.особа</SCRTEXT_M>
+     <SCRTEXT_L>Відповідальний користувач</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>المستخدم المسؤول عن حساب المستخدم التقني</DDTEXT>
+     <REPTEXT>المستخدم المسؤول</REPTEXT>
+     <SCRTEXT_S>المستخدم</SCRTEXT_S>
+     <SCRTEXT_M>مسؤول</SCRTEXT_M>
+     <SCRTEXT_L>المستخدم المسؤول</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>משתמש אחראי עבור חשבון המשתמש הטכני</DDTEXT>
+     <REPTEXT>באחריות משתמש</REPTEXT>
+     <SCRTEXT_S>משתמש</SCRTEXT_S>
+     <SCRTEXT_M>אחראי</SCRTEXT_M>
+     <SCRTEXT_L>באחריות משתמש</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Osoba odpovědná za technický účet uživatele</DDTEXT>
+     <REPTEXT>Odpovědný uživatel</REPTEXT>
+     <SCRTEXT_S>Odp.osoba</SCRTEXT_S>
+     <SCRTEXT_M>Odpovědná osoba</SCRTEXT_M>
+     <SCRTEXT_L>Odpovědný uživatel</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Verantwortlicher für das technische Benutzerkonto</DDTEXT>
+     <REPTEXT>Verantwortlicher Benutzer</REPTEXT>
+     <SCRTEXT_S>Verantw.</SCRTEXT_S>
+     <SCRTEXT_M>Verantwortl.</SCRTEXT_M>
+     <SCRTEXT_L>Verantwortlicher Benutzer</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Responsable du compte utilisateur technique</DDTEXT>
+     <REPTEXT>Utilisateur responsable</REPTEXT>
+     <SCRTEXT_S>Responsab.</SCRTEXT_S>
+     <SCRTEXT_M>Responsable</SCRTEXT_M>
+     <SCRTEXT_L>Utilisateur responsable</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Υπεύθυνος Χρήστης για Τεχνικό Λογαριασμό Χρήστη</DDTEXT>
+     <REPTEXT>Υπεύθυνος Χρήστης</REPTEXT>
+     <SCRTEXT_S>Χρ.</SCRTEXT_S>
+     <SCRTEXT_M>Υπεύθυνος</SCRTEXT_M>
+     <SCRTEXT_L>Υπεύθυνος Χρήστης</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Műszaki felhasználói fiók felelőse</DDTEXT>
+     <REPTEXT>Felelős felhasználó</REPTEXT>
+     <SCRTEXT_S>Felelős</SCRTEXT_S>
+     <SCRTEXT_M>Felelős</SCRTEXT_M>
+     <SCRTEXT_L>Felelős felhasználó</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Responsabile per il conto utente tecnico</DDTEXT>
+     <REPTEXT>Utente responsabile</REPTEXT>
+     <SCRTEXT_S>Resp.</SCRTEXT_S>
+     <SCRTEXT_M>Responsabile</SCRTEXT_M>
+     <SCRTEXT_L>Utente responsabile</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>テクニカルユーザアカウントに責任のあるユーザ</DDTEXT>
+     <REPTEXT>責任ユーザ</REPTEXT>
+     <SCRTEXT_S>ユーザ</SCRTEXT_S>
+     <SCRTEXT_M>責任者</SCRTEXT_M>
+     <SCRTEXT_L>責任ユーザ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Ansvarlig for teknisk brugerkonto</DDTEXT>
+     <REPTEXT>Ansvarlig</REPTEXT>
+     <SCRTEXT_S>Ansvarlig</SCRTEXT_S>
+     <SCRTEXT_M>Ansvarlig</SCRTEXT_M>
+     <SCRTEXT_L>Ansvarlig</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Użytkownik odpowiedzialny dla technicznego konta użytkownika</DDTEXT>
+     <REPTEXT>Użytkownik odpowiedzialny</REPTEXT>
+     <SCRTEXT_S>Odpowiedz.</SCRTEXT_S>
+     <SCRTEXT_M>Os.odp.</SCRTEXT_M>
+     <SCRTEXT_L>Użytkownik odpowiedzialny</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>技術使用者帳戶的負責使用者</DDTEXT>
+     <REPTEXT>負責的使用者</REPTEXT>
+     <SCRTEXT_S>使用者</SCRTEXT_S>
+     <SCRTEXT_M>負責人</SCRTEXT_M>
+     <SCRTEXT_L>負責的使用者</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Verantwoordelijke voor technische gebruikersaccount</DDTEXT>
+     <REPTEXT>Verantwoord. gebruiker</REPTEXT>
+     <SCRTEXT_S>Verantwrd.</SCRTEXT_S>
+     <SCRTEXT_M>Verantwoordel.</SCRTEXT_M>
+     <SCRTEXT_L>Verantwoord. gebruiker</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Ansvarlig for teknisk brukerkonto</DDTEXT>
+     <REPTEXT>Ansvarlig bruker</REPTEXT>
+     <SCRTEXT_S>Ansvarlig</SCRTEXT_S>
+     <SCRTEXT_M>Ansvarlig</SCRTEXT_M>
+     <SCRTEXT_L>Ansvarlig bruker</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Responsável pela conta de usuário técnica</DDTEXT>
+     <REPTEXT>Usuário responsável</REPTEXT>
+     <SCRTEXT_S>Resp.</SCRTEXT_S>
+     <SCRTEXT_M>Responsável</SCRTEXT_M>
+     <SCRTEXT_L>Usuário responsável</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Osoba zodpovedná za technické konto užívateľa</DDTEXT>
+     <REPTEXT>Zodpovedný užívateľ</REPTEXT>
+     <SCRTEXT_S>Zodp.osoba</SCRTEXT_S>
+     <SCRTEXT_M>Zodp.osoba</SCRTEXT_M>
+     <SCRTEXT_L>Zodpovedný užívateľ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Ответственный за техническую учетную запись пользователя</DDTEXT>
+     <REPTEXT>Ответств. пользователь</REPTEXT>
+     <SCRTEXT_S>Ответств.</SCRTEXT_S>
+     <SCRTEXT_M>Ответственный</SCRTEXT_M>
+     <SCRTEXT_L>Ответств. пользователь</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Responsable de la cuenta de usuario técnica</DDTEXT>
+     <REPTEXT>Responsable</REPTEXT>
+     <SCRTEXT_S>Respons.</SCRTEXT_S>
+     <SCRTEXT_M>Responsable</SCRTEXT_M>
+     <SCRTEXT_L>Responsable</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Teknik kullanıcı hesabı için sorumlu</DDTEXT>
+     <REPTEXT>Sorumlu kullanıcı</REPTEXT>
+     <SCRTEXT_S>Sorumlu</SCRTEXT_S>
+     <SCRTEXT_M>Sorumlu</SCRTEXT_M>
+     <SCRTEXT_L>Sorumlu kullanıcı</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Teknisen käyttäjätilin vastuuhenkilö</DDTEXT>
+     <REPTEXT>Vastuuhenkilö</REPTEXT>
+     <SCRTEXT_S>Vastuuhlö</SCRTEXT_S>
+     <SCRTEXT_M>Vastuuhenkilö</SCRTEXT_M>
+     <SCRTEXT_L>Vastuuhenkilö</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Ansvarig för det tekniska användarkontot</DDTEXT>
+     <REPTEXT>Ansvarig användare</REPTEXT>
+     <SCRTEXT_S>Ansvarig</SCRTEXT_S>
+     <SCRTEXT_M>Ansvarig</SCRTEXT_M>
+     <SCRTEXT_L>Ansvarig användare</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Отговорен потребител за техническа сметка потребител</DDTEXT>
+     <REPTEXT>Отговорен потребител</REPTEXT>
+     <SCRTEXT_S>Потребител</SCRTEXT_S>
+     <SCRTEXT_M>Отговорно лице</SCRTEXT_M>
+     <SCRTEXT_L>Отговорен потребител</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Korisnik odgovoran za tehnički korisnički nalog</DDTEXT>
+     <REPTEXT>Odgovorni korisnik</REPTEXT>
+     <SCRTEXT_S>Korisnik</SCRTEXT_S>
+     <SCRTEXT_M>Odgovorno lice</SCRTEXT_M>
+     <SCRTEXT_L>Odgovorni korisnik</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Техникалық пайдаланушы тіркелгісіне жауапты пайдаланушы</DDTEXT>
+     <REPTEXT>Жауапты пайдаланушы</REPTEXT>
+     <SCRTEXT_S>П-шы</SCRTEXT_S>
+     <SCRTEXT_M>Жауапты тұлға</SCRTEXT_M>
+     <SCRTEXT_L>Жауапты пайдаланушы</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

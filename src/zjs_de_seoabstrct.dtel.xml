@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_SEOABSTRCT</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>CHAR1_X</DOMNAME>
+    <HEADLEN>08</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Flag for abstract class or method</DDTEXT>
+    <REPTEXT>Abstract</REPTEXT>
+    <SCRTEXT_S>Abstract</SCRTEXT_S>
+    <SCRTEXT_M>Abstract</SCRTEXT_M>
+    <SCRTEXT_L>Abstract</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>抽象类或方法的标志</DDTEXT>
+     <REPTEXT>抽象</REPTEXT>
+     <SCRTEXT_S>抽象</SCRTEXT_S>
+     <SCRTEXT_M>抽象</SCRTEXT_M>
+     <SCRTEXT_L>抽象</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>추상 클래스 또는 방법에 대한 플래그</DDTEXT>
+     <REPTEXT>추상</REPTEXT>
+     <SCRTEXT_S>추상</SCRTEXT_S>
+     <SCRTEXT_M>추상</SCRTEXT_M>
+     <SCRTEXT_L>추상</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Označení abstraktní třídy/metody</DDTEXT>
+     <REPTEXT>Abstrakt</REPTEXT>
+     <SCRTEXT_S>Abstrakt</SCRTEXT_S>
+     <SCRTEXT_M>Abstrakt</SCRTEXT_M>
+     <SCRTEXT_L>Abstrakt</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Kennzeichen Abstrakte Klasse/Methode</DDTEXT>
+     <REPTEXT>Abstrakt</REPTEXT>
+     <SCRTEXT_S>Abstrakt</SCRTEXT_S>
+     <SCRTEXT_M>Abstrakt</SCRTEXT_M>
+     <SCRTEXT_L>Abstrakt</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Code de classe/méthode abstraite</DDTEXT>
+     <REPTEXT>Abstrait</REPTEXT>
+     <SCRTEXT_S>Abstrait</SCRTEXT_S>
+     <SCRTEXT_M>Abstrait</SCRTEXT_M>
+     <SCRTEXT_L>Abstrait</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Osztály/módszer absztraktjainak kódja</DDTEXT>
+     <REPTEXT>Absztr.</REPTEXT>
+     <SCRTEXT_S>Absztrakt</SCRTEXT_S>
+     <SCRTEXT_M>Absztrakt</SCRTEXT_M>
+     <SCRTEXT_L>Absztrakt</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Flag classe/metodo astratti</DDTEXT>
+     <REPTEXT>Astratto</REPTEXT>
+     <SCRTEXT_S>Astratto</SCRTEXT_S>
+     <SCRTEXT_M>Astratto</SCRTEXT_M>
+     <SCRTEXT_L>Astratto</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>抽象クラス/メソッドのフラグ</DDTEXT>
+     <REPTEXT>抽象</REPTEXT>
+     <SCRTEXT_S>抽象</SCRTEXT_S>
+     <SCRTEXT_M>抽象</SCRTEXT_M>
+     <SCRTEXT_L>抽象</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Abstrakcyjna klasa/metoda</DDTEXT>
+     <REPTEXT>Abstrak.</REPTEXT>
+     <SCRTEXT_S>Abstrakc.</SCRTEXT_S>
+     <SCRTEXT_M>Abstrakcyjny</SCRTEXT_M>
+     <SCRTEXT_L>Abstrakcyjny</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Teken abstracte klasse/methode</DDTEXT>
+     <REPTEXT>Abstract</REPTEXT>
+     <SCRTEXT_S>Abstract</SCRTEXT_S>
+     <SCRTEXT_M>Abstract</SCRTEXT_M>
+     <SCRTEXT_L>Abstract</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Código classe/método abstrato</DDTEXT>
+     <REPTEXT>Abstrato</REPTEXT>
+     <SCRTEXT_S>Abstrato</SCRTEXT_S>
+     <SCRTEXT_M>Abstrato</SCRTEXT_M>
+     <SCRTEXT_L>Abstrato</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Znak - abstraktná trieda/metóda</DDTEXT>
+     <REPTEXT>Abstrakt</REPTEXT>
+     <SCRTEXT_S>Abstrakt</SCRTEXT_S>
+     <SCRTEXT_M>Abstrakt</SCRTEXT_M>
+     <SCRTEXT_L>Abstrakt</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Индикатор: абстрактный класс/метод</DDTEXT>
+     <REPTEXT>Абстрак.</REPTEXT>
+     <SCRTEXT_S>Абстрактн.</SCRTEXT_S>
+     <SCRTEXT_M>Абстрактный</SCRTEXT_M>
+     <SCRTEXT_L>Абстрактный</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Indicador clase/método abstractos</DDTEXT>
+     <REPTEXT>Abstrac.</REPTEXT>
+     <SCRTEXT_S>Abstracto</SCRTEXT_S>
+     <SCRTEXT_M>Abstracto</SCRTEXT_M>
+     <SCRTEXT_L>Abstracto</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

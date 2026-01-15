@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CCORIGCONT</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>CHAR1</DOMNAME>
+    <HEADLEN>12</HEADLEN>
+    <SCRLEN3>30</SCRLEN3>
+    <DDTEXT>Recording Client for Switch BC Sets</DDTEXT>
+    <REPTEXT>S BC Sets</REPTEXT>
+    <SCRTEXT_L>Create Switch BC Sets</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>切换业务配置集的记录客户端</DDTEXT>
+     <REPTEXT>切换 BC 集</REPTEXT>
+     <SCRTEXT_L>创建切换业务配置集</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>전환 BC 세트를 위한 기록 클라이언트</DDTEXT>
+     <REPTEXT>S BC 세트</REPTEXT>
+     <SCRTEXT_L>전환 BC 세트 생성</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Záznamový klient pro přepínač sad BC</DDTEXT>
+     <REPTEXT>Sady SBC</REPTEXT>
+     <SCRTEXT_L>Vytvoření přepínače sad BC</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Aufzeichnungsmandant für Switch BC-Sets</DDTEXT>
+     <REPTEXT>SBC-Sets</REPTEXT>
+     <SCRTEXT_L>Erstellung von Switch BC-Sets</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Mandant d&apos;enregistrement pour BC sets Switch</DDTEXT>
+     <REPTEXT>BCsetsSwitch</REPTEXT>
+     <SCRTEXT_L>Création de BC sets Switch</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Rögzítési mandant switch BC-setekhez</DDTEXT>
+     <REPTEXT>SBC-setek</REPTEXT>
+     <SCRTEXT_L>Switch BC-setek létrehozása</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Mandante di registrazione per sets BC switch</DDTEXT>
+     <REPTEXT>Sets SBC</REPTEXT>
+     <SCRTEXT_L>Creazione di sets BC switch</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>切替 BC セット用記録クライアント</DDTEXT>
+     <REPTEXT>S BC セット</REPTEXT>
+     <SCRTEXT_L>切替 BC セット登録</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Mandant zapisu dla przeł. zbiorów profili konfiguracji</DDTEXT>
+     <REPTEXT>Zbiory PK</REPTEXT>
+     <SCRTEXT_L>Tworzenie przeł. zbiorów PK</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Opnamemandant voor switch BC-sets</DDTEXT>
+     <REPTEXT>Sw. BC-sets</REPTEXT>
+     <SCRTEXT_L>Switch BC-sets creëren</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Mandante de registro para switch de CCNs</DDTEXT>
+     <REPTEXT>Switch CCNs</REPTEXT>
+     <SCRTEXT_L>Criação de switch de CCNs</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Klient záznamu pre Switch BC-sady</DDTEXT>
+     <REPTEXT>SBC-sady</REPTEXT>
+     <SCRTEXT_L>Vytvorenie Switch BC sád</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Мандант записи для выключателя пакетов НБК</DDTEXT>
+     <REPTEXT>Пакеты НБК</REPTEXT>
+     <SCRTEXT_L>Создание выключат. пакетов НБК</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Mandante de grabación p.sets de CE switch</DDTEXT>
+     <REPTEXT>Sets CES</REPTEXT>
+     <SCRTEXT_L>Creación de sets de CE switch</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

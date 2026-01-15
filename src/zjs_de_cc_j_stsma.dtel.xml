@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CC_J_STSMA</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_CC_J_STSMA</DOMNAME>
+    <HEADLEN>08</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Status Profile</DDTEXT>
+    <REPTEXT>StatProf</REPTEXT>
+    <SCRTEXT_S>Stat.Prof.</SCRTEXT_S>
+    <SCRTEXT_M>Status Profile</SCRTEXT_M>
+    <SCRTEXT_L>Status Profile</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <DEFFDNAME>STAT_PROF</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>状态参数文件</DDTEXT>
+     <REPTEXT>StatProf</REPTEXT>
+     <SCRTEXT_S>状态参数文</SCRTEXT_S>
+     <SCRTEXT_M>状态参数文件</SCRTEXT_M>
+     <SCRTEXT_L>状态参数文件</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>โปรไฟล์สถานะ</DDTEXT>
+     <REPTEXT>StatProf</REPTEXT>
+     <SCRTEXT_S>Stat.Prof.</SCRTEXT_S>
+     <SCRTEXT_M>โปรไฟล์สถานะ</SCRTEXT_M>
+     <SCRTEXT_L>โปรไฟล์สถานะ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>상태 프로파일</DDTEXT>
+     <REPTEXT>프로파일</REPTEXT>
+     <SCRTEXT_S>상태 Prof</SCRTEXT_S>
+     <SCRTEXT_M>상태 프로파일</SCRTEXT_M>
+     <SCRTEXT_L>상태 프로파일</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Profil stare</DDTEXT>
+     <REPTEXT>ProfStar</REPTEXT>
+     <SCRTEXT_S>Prof.stare</SCRTEXT_S>
+     <SCRTEXT_M>Profil stare</SCRTEXT_M>
+     <SCRTEXT_L>Profil stare</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Shema statusa</DDTEXT>
+     <REPTEXT>ShemStat</REPTEXT>
+     <SCRTEXT_S>ShemStat</SCRTEXT_S>
+     <SCRTEXT_M>Shema statusa</SCRTEXT_M>
+     <SCRTEXT_L>Shema statusa</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Profil statusa</DDTEXT>
+     <REPTEXT>ProfStat</REPTEXT>
+     <SCRTEXT_S>Prof.stat.</SCRTEXT_S>
+     <SCRTEXT_M>Profil statusa</SCRTEXT_M>
+     <SCRTEXT_L>Profil statusa</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Profil Status</DDTEXT>
+     <REPTEXT>ProfStat</REPTEXT>
+     <SCRTEXT_S>Profil St.</SCRTEXT_S>
+     <SCRTEXT_M>Profil Status</SCRTEXT_M>
+     <SCRTEXT_L>Profil Status</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Схема статусу</DDTEXT>
+     <REPTEXT>Сх.стат.</REPTEXT>
+     <SCRTEXT_S>Стат.проф.</SCRTEXT_S>
+     <SCRTEXT_M>Схема статусу</SCRTEXT_M>
+     <SCRTEXT_L>Схема статусу</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>ملف تعريف الحالات</DDTEXT>
+     <REPTEXT>ملف حالة</REPTEXT>
+     <SCRTEXT_S>ملف ت.حالة</SCRTEXT_S>
+     <SCRTEXT_M>ملف تعريف حالات</SCRTEXT_M>
+     <SCRTEXT_L>ملف تعريف الحالات</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>פרופיל סטטוס</DDTEXT>
+     <REPTEXT>פר.סטטוס</REPTEXT>
+     <SCRTEXT_S>פרופ.סטטוס</SCRTEXT_S>
+     <SCRTEXT_M>פרופיל סטטוס</SCRTEXT_M>
+     <SCRTEXT_L>פרופיל סטטוס</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Schéma statusu</DDTEXT>
+     <REPTEXT>SchémaSt</REPTEXT>
+     <SCRTEXT_S>SchémaSt</SCRTEXT_S>
+     <SCRTEXT_M>Schéma statusu</SCRTEXT_M>
+     <SCRTEXT_L>Schéma statusu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Statusschema</DDTEXT>
+     <REPTEXT>StSchema</REPTEXT>
+     <SCRTEXT_S>StSchema</SCRTEXT_S>
+     <SCRTEXT_M>Statusschema</SCRTEXT_M>
+     <SCRTEXT_L>Statusschema</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Schéma de pilotage des statuts</DDTEXT>
+     <REPTEXT>SchémaSt</REPTEXT>
+     <SCRTEXT_S>Schéma st.</SCRTEXT_S>
+     <SCRTEXT_M>Schéma statuts</SCRTEXT_M>
+     <SCRTEXT_L>Schéma de statuts</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Προφίλ Κατάστασης</DDTEXT>
+     <REPTEXT>ΠροφΚατ.</REPTEXT>
+     <SCRTEXT_S>ΠροφΚατάστ</SCRTEXT_S>
+     <SCRTEXT_M>Προφίλ Κατάστ.</SCRTEXT_M>
+     <SCRTEXT_L>Προφίλ Κατάστασης</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Státusséma</DDTEXT>
+     <REPTEXT>StátSéma</REPTEXT>
+     <SCRTEXT_S>Státusséma</SCRTEXT_S>
+     <SCRTEXT_M>Státusséma</SCRTEXT_M>
+     <SCRTEXT_L>Státusséma</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Schema stato</DDTEXT>
+     <REPTEXT>Sch.st.</REPTEXT>
+     <SCRTEXT_S>Schema st.</SCRTEXT_S>
+     <SCRTEXT_M>Schema stato</SCRTEXT_M>
+     <SCRTEXT_L>Schema stato</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>ステータスプロファイル</DDTEXT>
+     <REPTEXT>StatProf</REPTEXT>
+     <SCRTEXT_S>Stat.Prof.</SCRTEXT_S>
+     <SCRTEXT_M>ステータスProf.</SCRTEXT_M>
+     <SCRTEXT_L>ステータス Profile</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Statusskema</DDTEXT>
+     <REPTEXT>StSkema</REPTEXT>
+     <SCRTEXT_S>StSkema</SCRTEXT_S>
+     <SCRTEXT_M>Statusskema</SCRTEXT_M>
+     <SCRTEXT_L>Statusskema</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Schemat statusu</DDTEXT>
+     <REPTEXT>SchStat</REPTEXT>
+     <SCRTEXT_S>Schem. st.</SCRTEXT_S>
+     <SCRTEXT_M>Schemat statusu</SCRTEXT_M>
+     <SCRTEXT_L>Schemat statusu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>狀態設定檔</DDTEXT>
+     <REPTEXT>狀態設定</REPTEXT>
+     <SCRTEXT_S>狀態設定檔</SCRTEXT_S>
+     <SCRTEXT_M>狀態設定檔</SCRTEXT_M>
+     <SCRTEXT_L>狀態設定檔</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Statusschema</DDTEXT>
+     <REPTEXT>StSchema</REPTEXT>
+     <SCRTEXT_S>StSchema</SCRTEXT_S>
+     <SCRTEXT_M>Statusschema</SCRTEXT_M>
+     <SCRTEXT_L>Statusschema</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Statusskjema</DDTEXT>
+     <REPTEXT>St.skj.</REPTEXT>
+     <SCRTEXT_S>St.skjema</SCRTEXT_S>
+     <SCRTEXT_M>Statusskjema</SCRTEXT_M>
+     <SCRTEXT_L>Statusskjema</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Esquema de status</DDTEXT>
+     <REPTEXT>EsqStat</REPTEXT>
+     <SCRTEXT_S>Esq.status</SCRTEXT_S>
+     <SCRTEXT_M>Esquema status</SCRTEXT_M>
+     <SCRTEXT_L>Esquema de status</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Schéma statusu</DDTEXT>
+     <REPTEXT>SchémaSt</REPTEXT>
+     <SCRTEXT_S>SchémaSt</SCRTEXT_S>
+     <SCRTEXT_M>Schéma statusu</SCRTEXT_M>
+     <SCRTEXT_L>Schéma statusu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Статусная схема</DDTEXT>
+     <REPTEXT>СтатСхем</REPTEXT>
+     <SCRTEXT_S>СтатСхема</SCRTEXT_S>
+     <SCRTEXT_M>Статусная схема</SCRTEXT_M>
+     <SCRTEXT_L>Статусная схема</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Esquema de status</DDTEXT>
+     <REPTEXT>EsqStat</REPTEXT>
+     <SCRTEXT_S>EsqStat</SCRTEXT_S>
+     <SCRTEXT_M>Esquema status</SCRTEXT_M>
+     <SCRTEXT_L>Esquema de status</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Durum şeması</DDTEXT>
+     <REPTEXT>Drm.şm.</REPTEXT>
+     <SCRTEXT_S>Durum şm.</SCRTEXT_S>
+     <SCRTEXT_M>Durum şeması</SCRTEXT_M>
+     <SCRTEXT_L>Durum şeması</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Tilakaavio</DDTEXT>
+     <REPTEXT>Tilak.</REPTEXT>
+     <SCRTEXT_S>Tilakaavio</SCRTEXT_S>
+     <SCRTEXT_M>Tilakaavio</SCRTEXT_M>
+     <SCRTEXT_L>Tilakaavio</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Statusschema</DDTEXT>
+     <REPTEXT>StSchema</REPTEXT>
+     <SCRTEXT_S>StSchema</SCRTEXT_S>
+     <SCRTEXT_M>Statusschema</SCRTEXT_M>
+     <SCRTEXT_L>Statusschema</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Профил на статус</DDTEXT>
+     <REPTEXT>ПрофСтат</REPTEXT>
+     <SCRTEXT_S>ПрофСтатус</SCRTEXT_S>
+     <SCRTEXT_M>Профил статус</SCRTEXT_M>
+     <SCRTEXT_L>Профил на статус</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Profil statusa</DDTEXT>
+     <REPTEXT>ProfStat</REPTEXT>
+     <SCRTEXT_S>ProfStatus</SCRTEXT_S>
+     <SCRTEXT_M>Profil statusa</SCRTEXT_M>
+     <SCRTEXT_L>Profil statusa</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Күй профилі</DDTEXT>
+     <REPTEXT>КүйПроф.</REPTEXT>
+     <SCRTEXT_S>Күй проф.</SCRTEXT_S>
+     <SCRTEXT_M>Күй профилі</SCRTEXT_M>
+     <SCRTEXT_L>Күй профилі</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

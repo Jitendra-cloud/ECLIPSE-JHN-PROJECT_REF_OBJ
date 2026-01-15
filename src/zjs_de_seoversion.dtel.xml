@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_SEOVERSION</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_SEOVERSION</DOMNAME>
+    <HEADLEN>07</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Version indicator (active/inactive)</DDTEXT>
+    <REPTEXT>Version</REPTEXT>
+    <SCRTEXT_S>V</SCRTEXT_S>
+    <SCRTEXT_M>Version</SCRTEXT_M>
+    <SCRTEXT_L>Version</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>版本指示器（活动/不活动）</DDTEXT>
+     <REPTEXT>版本</REPTEXT>
+     <SCRTEXT_S>V</SCRTEXT_S>
+     <SCRTEXT_M>版本</SCRTEXT_M>
+     <SCRTEXT_L>版本</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>버젼지시자 (활성/비활성)</DDTEXT>
+     <REPTEXT>버전</REPTEXT>
+     <SCRTEXT_S>V</SCRTEXT_S>
+     <SCRTEXT_M>버전</SCRTEXT_M>
+     <SCRTEXT_L>버전</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Znak verze (aktivní/neaktivní)</DDTEXT>
+     <REPTEXT>Verze</REPTEXT>
+     <SCRTEXT_S>V</SCRTEXT_S>
+     <SCRTEXT_M>Verze</SCRTEXT_M>
+     <SCRTEXT_L>Verze</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Versionskennzeichen (aktiv/inaktiv)</DDTEXT>
+     <REPTEXT>Version</REPTEXT>
+     <SCRTEXT_S>V</SCRTEXT_S>
+     <SCRTEXT_M>Version</SCRTEXT_M>
+     <SCRTEXT_L>Version</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Témoin de version (actif/inactif)</DDTEXT>
+     <REPTEXT>Version</REPTEXT>
+     <SCRTEXT_S>V</SCRTEXT_S>
+     <SCRTEXT_M>Version</SCRTEXT_M>
+     <SCRTEXT_L>Version</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Verziókód (aktív/inaktív)</DDTEXT>
+     <REPTEXT>Verzió</REPTEXT>
+     <SCRTEXT_S>Változott</SCRTEXT_S>
+     <SCRTEXT_M>Verzió</SCRTEXT_M>
+     <SCRTEXT_L>Verzió</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Flag versione (attivo/disattivo)</DDTEXT>
+     <REPTEXT>Vers.</REPTEXT>
+     <SCRTEXT_S>V</SCRTEXT_S>
+     <SCRTEXT_M>Versione</SCRTEXT_M>
+     <SCRTEXT_L>Versione</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>バージョンフラグ (有効/無効)</DDTEXT>
+     <REPTEXT>Version</REPTEXT>
+     <SCRTEXT_S>V</SCRTEXT_S>
+     <SCRTEXT_M>バージョン</SCRTEXT_M>
+     <SCRTEXT_L>バージョン</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Wskaźnik wersji (aktywna/nieaktywna)</DDTEXT>
+     <REPTEXT>Wersja</REPTEXT>
+     <SCRTEXT_S>W</SCRTEXT_S>
+     <SCRTEXT_M>Wersja</SCRTEXT_M>
+     <SCRTEXT_L>Wersja</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Versieteken (actief/inactief)</DDTEXT>
+     <REPTEXT>Versie</REPTEXT>
+     <SCRTEXT_S>V</SCRTEXT_S>
+     <SCRTEXT_M>Versie</SCRTEXT_M>
+     <SCRTEXT_L>Versie</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Código de versão (ativo/inativo)</DDTEXT>
+     <REPTEXT>Versão</REPTEXT>
+     <SCRTEXT_S>V</SCRTEXT_S>
+     <SCRTEXT_M>Versão</SCRTEXT_M>
+     <SCRTEXT_L>Versão</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Znak verzie (aktív./inaktív.)</DDTEXT>
+     <REPTEXT>Verzia</REPTEXT>
+     <SCRTEXT_S>V</SCRTEXT_S>
+     <SCRTEXT_M>Verzia</SCRTEXT_M>
+     <SCRTEXT_L>Verzia</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Индикатор версии (активно/неактивно)</DDTEXT>
+     <REPTEXT>Версия</REPTEXT>
+     <SCRTEXT_S>В</SCRTEXT_S>
+     <SCRTEXT_M>Версия</SCRTEXT_M>
+     <SCRTEXT_L>Версия</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Indicador de versión (activo/inactivo)</DDTEXT>
+     <REPTEXT>Versión</REPTEXT>
+     <SCRTEXT_S>V</SCRTEXT_S>
+     <SCRTEXT_M>Versión</SCRTEXT_M>
+     <SCRTEXT_L>Versión</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

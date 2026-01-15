@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_XUBNAME</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_XUBNAME</DOMNAME>
+    <HEADLEN>12</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>User Name in User Master Record</DDTEXT>
+    <REPTEXT>User Name</REPTEXT>
+    <SCRTEXT_S>User</SCRTEXT_S>
+    <SCRTEXT_M>User</SCRTEXT_M>
+    <SCRTEXT_L>User</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>用户主记录中的用户名称</DDTEXT>
+     <REPTEXT>用户名</REPTEXT>
+     <SCRTEXT_S>用户</SCRTEXT_S>
+     <SCRTEXT_M>用户</SCRTEXT_M>
+     <SCRTEXT_L>用户</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>ชื่อผู้ใช้ในเรคคอร์ดหลักของผู้ใช้</DDTEXT>
+     <REPTEXT>ชื่อผู้ใช้</REPTEXT>
+     <SCRTEXT_S>ผู้ใช้</SCRTEXT_S>
+     <SCRTEXT_M>ผู้ใช้</SCRTEXT_M>
+     <SCRTEXT_L>ผู้ใช้</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>사용자 마스터 레코드의 사용자 이름</DDTEXT>
+     <REPTEXT>사용자 이름</REPTEXT>
+     <SCRTEXT_S>사용자</SCRTEXT_S>
+     <SCRTEXT_M>사용자</SCRTEXT_M>
+     <SCRTEXT_L>사용자</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Nume utilizator în înregistrare de bază utilizator</DDTEXT>
+     <REPTEXT>Nume utlz</REPTEXT>
+     <SCRTEXT_S>Utilizator</SCRTEXT_S>
+     <SCRTEXT_M>Utilizator</SCRTEXT_M>
+     <SCRTEXT_L>Utilizator</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Uporabniško ime v glavnem zapisu uporabnika</DDTEXT>
+     <REPTEXT>Uporab. ime</REPTEXT>
+     <SCRTEXT_S>Uporabnik</SCRTEXT_S>
+     <SCRTEXT_M>Uporabnik</SCRTEXT_M>
+     <SCRTEXT_L>Uporabnik</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Korisničko ime u matičnom slogu korisnika</DDTEXT>
+     <REPTEXT>Koris.ime</REPTEXT>
+     <SCRTEXT_S>Korisnik</SCRTEXT_S>
+     <SCRTEXT_M>Korisnik</SCRTEXT_M>
+     <SCRTEXT_L>Korisnik</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Nama Pengguna dalam Rekod Induk Pengguna</DDTEXT>
+     <REPTEXT>Nama Pngguna</REPTEXT>
+     <SCRTEXT_S>Pengguna</SCRTEXT_S>
+     <SCRTEXT_M>Pengguna</SCRTEXT_M>
+     <SCRTEXT_L>Pengguna</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Ім&apos;я користувача в основному записі користувача</DDTEXT>
+     <REPTEXT>Ім&apos;я кор.</REPTEXT>
+     <SCRTEXT_S>Користувач</SCRTEXT_S>
+     <SCRTEXT_M>Користувач</SCRTEXT_M>
+     <SCRTEXT_L>Користувач</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>اسم المستخدم في السجل الرئيسي للمستخدم</DDTEXT>
+     <REPTEXT>اسم المستخدم</REPTEXT>
+     <SCRTEXT_S>المستخدم</SCRTEXT_S>
+     <SCRTEXT_M>المستخدم</SCRTEXT_M>
+     <SCRTEXT_L>المستخدم</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>שם משתמש ברשומת אב משתמש</DDTEXT>
+     <REPTEXT>שם משתמש</REPTEXT>
+     <SCRTEXT_S>משתמש</SCRTEXT_S>
+     <SCRTEXT_M>משתמש</SCRTEXT_M>
+     <SCRTEXT_L>משתמש</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Uživatel v km.souboru uživatelů</DDTEXT>
+     <REPTEXT>Uživatel</REPTEXT>
+     <SCRTEXT_S>Uživatel</SCRTEXT_S>
+     <SCRTEXT_M>Uživatel</SCRTEXT_M>
+     <SCRTEXT_L>Uživatel</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Benutzername im Benutzerstamm</DDTEXT>
+     <REPTEXT>Benutzername</REPTEXT>
+     <SCRTEXT_S>Benutzer</SCRTEXT_S>
+     <SCRTEXT_M>Benutzer</SCRTEXT_M>
+     <SCRTEXT_L>Benutzer</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Nom de l&apos;utilisateur ds fiche utilisateur</DDTEXT>
+     <REPTEXT>Utilisateur</REPTEXT>
+     <SCRTEXT_S>Util.</SCRTEXT_S>
+     <SCRTEXT_M>Util.</SCRTEXT_M>
+     <SCRTEXT_L>Util.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Ονομα Χρήστη σε Εγγραφή Βασικού Αρχείου Χρηστών</DDTEXT>
+     <REPTEXT>Ονομα Χρήστη</REPTEXT>
+     <SCRTEXT_S>Χρήστης</SCRTEXT_S>
+     <SCRTEXT_M>Χρήστης</SCRTEXT_M>
+     <SCRTEXT_L>Χρήστης</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Felhasználói név a felhasználói törzsben</DDTEXT>
+     <REPTEXT>Felh. neve</REPTEXT>
+     <SCRTEXT_S>Felhaszn.</SCRTEXT_S>
+     <SCRTEXT_M>Felhasználó</SCRTEXT_M>
+     <SCRTEXT_L>Felhasználó</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Nome riportato nell&apos;anagrafica utente</DDTEXT>
+     <REPTEXT>Nome utente</REPTEXT>
+     <SCRTEXT_S>Utente</SCRTEXT_S>
+     <SCRTEXT_M>Utente</SCRTEXT_M>
+     <SCRTEXT_L>Utente</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>ユーザマスタレコードのユーザ名</DDTEXT>
+     <REPTEXT>ユーザ名</REPTEXT>
+     <SCRTEXT_S>ユーザ</SCRTEXT_S>
+     <SCRTEXT_M>ユーザ</SCRTEXT_M>
+     <SCRTEXT_L>ユーザ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Brugernavn i brugerstamdata</DDTEXT>
+     <REPTEXT>Brugernavn</REPTEXT>
+     <SCRTEXT_S>Bruger</SCRTEXT_S>
+     <SCRTEXT_M>Bruger</SCRTEXT_M>
+     <SCRTEXT_L>Bruger</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Nazwa użytkownika w rekordzie danych podstaw. użytkownika</DDTEXT>
+     <REPTEXT>Nazwa użytk.</REPTEXT>
+     <SCRTEXT_S>Użytkownik</SCRTEXT_S>
+     <SCRTEXT_M>Użytkownik</SCRTEXT_M>
+     <SCRTEXT_L>Użytkownik</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>使用者主檔記錄中的使用者名稱</DDTEXT>
+     <REPTEXT>使用者名稱</REPTEXT>
+     <SCRTEXT_S>使用者</SCRTEXT_S>
+     <SCRTEXT_M>使用者</SCRTEXT_M>
+     <SCRTEXT_L>使用者</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Gebruikersnaam in gebruikersstamrecord</DDTEXT>
+     <REPTEXT>Gebr.naam</REPTEXT>
+     <SCRTEXT_S>Gebruiker</SCRTEXT_S>
+     <SCRTEXT_M>Gebruiker</SCRTEXT_M>
+     <SCRTEXT_L>Gebruiker</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Brukernavn i brukerstamdata</DDTEXT>
+     <REPTEXT>Brukernavn</REPTEXT>
+     <SCRTEXT_S>Bruker</SCRTEXT_S>
+     <SCRTEXT_M>Bruker</SCRTEXT_M>
+     <SCRTEXT_L>Bruker</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Nome do usuário no mestre de usuários</DDTEXT>
+     <REPTEXT>Nome usuário</REPTEXT>
+     <SCRTEXT_S>Usuário</SCRTEXT_S>
+     <SCRTEXT_M>Usuário</SCRTEXT_M>
+     <SCRTEXT_L>Usuário</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Meno užívateľa v kmeňovom súbore užívateľov</DDTEXT>
+     <REPTEXT>Meno užívat.</REPTEXT>
+     <SCRTEXT_S>Užívateľ</SCRTEXT_S>
+     <SCRTEXT_M>Užívateľ</SCRTEXT_M>
+     <SCRTEXT_L>Užívateľ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Имя пользователя в основной записи пользователя</DDTEXT>
+     <REPTEXT>Пользователь</REPTEXT>
+     <SCRTEXT_S>Пользов.</SCRTEXT_S>
+     <SCRTEXT_M>Пользователь</SCRTEXT_M>
+     <SCRTEXT_L>Пользователь</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Nombre de usuario en el maestro de usuarios</DDTEXT>
+     <REPTEXT>Usuario</REPTEXT>
+     <SCRTEXT_S>Usuario</SCRTEXT_S>
+     <SCRTEXT_M>Usuario</SCRTEXT_M>
+     <SCRTEXT_L>Usuarios</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Kullanıcı ana verilerinde kullanıcı adı</DDTEXT>
+     <REPTEXT>Klnc.adı</REPTEXT>
+     <SCRTEXT_S>Kullanıcı</SCRTEXT_S>
+     <SCRTEXT_M>Kullanıcı</SCRTEXT_M>
+     <SCRTEXT_L>Kullanıcı</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Käyttäjänimi käyttäjäperustiedoissa</DDTEXT>
+     <REPTEXT>Käyttäjänimi</REPTEXT>
+     <SCRTEXT_S>Käyttäjä</SCRTEXT_S>
+     <SCRTEXT_M>Käyttäjä</SCRTEXT_M>
+     <SCRTEXT_L>Käyttäjä</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Användarnamn i användarbasposten</DDTEXT>
+     <REPTEXT>Användarnamn</REPTEXT>
+     <SCRTEXT_S>Användare</SCRTEXT_S>
+     <SCRTEXT_M>Användare</SCRTEXT_M>
+     <SCRTEXT_L>Användare</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Име на потребител в основен запис на потребител</DDTEXT>
+     <REPTEXT>Потребит.име</REPTEXT>
+     <SCRTEXT_S>Потребител</SCRTEXT_S>
+     <SCRTEXT_M>Потребител</SCRTEXT_M>
+     <SCRTEXT_L>Потребител</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Korisničko ime u matičnom zapisu korisnika</DDTEXT>
+     <REPTEXT>Korisnič.ime</REPTEXT>
+     <SCRTEXT_S>Korisnik</SCRTEXT_S>
+     <SCRTEXT_M>Korisnik</SCRTEXT_M>
+     <SCRTEXT_L>Korisnik</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Пайдаланушының негізгі жазбасындағы пайдаланушы аты</DDTEXT>
+     <REPTEXT>Пайд. аты</REPTEXT>
+     <SCRTEXT_S>П-шы</SCRTEXT_S>
+     <SCRTEXT_M>Пайдаланушы</SCRTEXT_M>
+     <SCRTEXT_L>Пайдаланушы</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

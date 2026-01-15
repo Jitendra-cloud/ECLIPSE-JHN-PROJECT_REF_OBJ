@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CCIMAILDIS</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_SECURECATT</DOMNAME>
+    <HEADLEN>06</HEADLEN>
+    <SCRLEN1>06</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>40</SCRLEN3>
+    <DDTEXT>Client Control: CATT und eCATT Start Authorization</DDTEXT>
+    <REPTEXT>CATT</REPTEXT>
+    <SCRTEXT_S>CATT</SCRTEXT_S>
+    <SCRTEXT_M>CATT Allowed</SCRTEXT_M>
+    <SCRTEXT_L>CATT Authorization</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>客户端控制：CATT 和 eCATT 启动权限</DDTEXT>
+     <REPTEXT>CATT</REPTEXT>
+     <SCRTEXT_S>CATT</SCRTEXT_S>
+     <SCRTEXT_M>允许的 CATT</SCRTEXT_M>
+     <SCRTEXT_L>CATT 权限</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>클라이언트 제어: CATT 및 eCATT 시작 권한</DDTEXT>
+     <REPTEXT>CATT</REPTEXT>
+     <SCRTEXT_S>CATT</SCRTEXT_S>
+     <SCRTEXT_M>CATT 허용</SCRTEXT_M>
+     <SCRTEXT_L>CATT 권한</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Řízení klientů: Povolení ke spuštění CATT a eCATT</DDTEXT>
+     <REPTEXT>CATT</REPTEXT>
+     <SCRTEXT_S>CATT</SCRTEXT_S>
+     <SCRTEXT_M>Povoleno CATT</SCRTEXT_M>
+     <SCRTEXT_L>Oprávnění ke CATT</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Mandantensteuerung: Startberechtigung für CATT und eCATT</DDTEXT>
+     <REPTEXT>CATT</REPTEXT>
+     <SCRTEXT_S>CATT</SCRTEXT_S>
+     <SCRTEXT_M>CATT erlaubt</SCRTEXT_M>
+     <SCRTEXT_L>CATT-Berechtigung</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Pilotage mandant : autorisation de lancement CATT et e-CATT</DDTEXT>
+     <REPTEXT>CATT</REPTEXT>
+     <SCRTEXT_S>CATT</SCRTEXT_S>
+     <SCRTEXT_M>CATT autor.</SCRTEXT_M>
+     <SCRTEXT_L>Autorisation CATT</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Mandantvezérlés: CATT és eCATT indítási jogosultsága</DDTEXT>
+     <REPTEXT>CATT</REPTEXT>
+     <SCRTEXT_S>CATT</SCRTEXT_S>
+     <SCRTEXT_M>CATT engedély.</SCRTEXT_M>
+     <SCRTEXT_L>CATT-jogosultság</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Ctr. mandante: autorizzazione all&apos;avvio per CATT ed eCATT</DDTEXT>
+     <REPTEXT>CATT</REPTEXT>
+     <SCRTEXT_S>CATT</SCRTEXT_S>
+     <SCRTEXT_M>CATT ammesso</SCRTEXT_M>
+     <SCRTEXT_L>Autorizzazione CATT</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>クライアント制御: CATT および eCATT 開始権限</DDTEXT>
+     <REPTEXT>CATT</REPTEXT>
+     <SCRTEXT_S>CATT</SCRTEXT_S>
+     <SCRTEXT_M>CATT 許可</SCRTEXT_M>
+     <SCRTEXT_L>CATT 権限</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Sterowanie mandan.: Uprawnienie do uruchomienia CATT i eCATT</DDTEXT>
+     <REPTEXT>CATT</REPTEXT>
+     <SCRTEXT_S>CATT</SCRTEXT_S>
+     <SCRTEXT_M>CATT dozwolone</SCRTEXT_M>
+     <SCRTEXT_L>Uprawnienie CATT</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Mandantbesturing: startbevoegdheid voor CATT en eCATT</DDTEXT>
+     <REPTEXT>CATT</REPTEXT>
+     <SCRTEXT_S>CATT</SCRTEXT_S>
+     <SCRTEXT_M>CATT toegestaan</SCRTEXT_M>
+     <SCRTEXT_L>CATT-bevoegdheid</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Controle mandante: autorização execução p/CATT e eCATT</DDTEXT>
+     <REPTEXT>CATT</REPTEXT>
+     <SCRTEXT_S>CATT</SCRTEXT_S>
+     <SCRTEXT_M>CATT permitido</SCRTEXT_M>
+     <SCRTEXT_L>Autorização CATT</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Riadenie klientov: Oprávnenie na spustenie CATT a eCATT</DDTEXT>
+     <REPTEXT>CATT</REPTEXT>
+     <SCRTEXT_S>CATT</SCRTEXT_S>
+     <SCRTEXT_M>Povolené CATT</SCRTEXT_M>
+     <SCRTEXT_L>Oprávnenie CATT</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Управление мандантами: полномочия на запуск для CATT и еCATT</DDTEXT>
+     <REPTEXT>CATT</REPTEXT>
+     <SCRTEXT_S>CATT</SCRTEXT_S>
+     <SCRTEXT_M>CATT разрешен.</SCRTEXT_M>
+     <SCRTEXT_L>Полномочия на CATT</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Control de mandante: autorización inicio para CATT y eCATT</DDTEXT>
+     <REPTEXT>CATT</REPTEXT>
+     <SCRTEXT_S>CATT</SCRTEXT_S>
+     <SCRTEXT_M>CATT permitido</SCRTEXT_M>
+     <SCRTEXT_L>Autorización CATT</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

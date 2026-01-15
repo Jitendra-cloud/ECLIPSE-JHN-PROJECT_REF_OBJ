@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_SUID_GUID</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_SYSUUID</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>32</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>20</SCRLEN2>
+    <SCRLEN3>40</SCRLEN3>
+    <DDTEXT>GUID of the Identity</DDTEXT>
+    <REPTEXT>Identity GUID</REPTEXT>
+    <SCRTEXT_S>ID GUID</SCRTEXT_S>
+    <SCRTEXT_M>Identity GUID</SCRTEXT_M>
+    <SCRTEXT_L>Identity GUID</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>GUID 统一</DDTEXT>
+     <REPTEXT>身份 GUID</REPTEXT>
+     <SCRTEXT_S>标识 GUID</SCRTEXT_S>
+     <SCRTEXT_M>身份 GUID</SCRTEXT_M>
+     <SCRTEXT_L>身份 GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>GUID ของ Identity</DDTEXT>
+     <REPTEXT>GUID ข้อมูลประจำตัว</REPTEXT>
+     <SCRTEXT_S>ID GUID</SCRTEXT_S>
+     <SCRTEXT_M>GUID ข้อมูลประจำตัว</SCRTEXT_M>
+     <SCRTEXT_L>GUID ข้อมูลประจำตัว</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>ID의 GUID</DDTEXT>
+     <REPTEXT>ID GUID</REPTEXT>
+     <SCRTEXT_S>ID GUID</SCRTEXT_S>
+     <SCRTEXT_M>ID GUID</SCRTEXT_M>
+     <SCRTEXT_L>ID GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>GUID de identitate</DDTEXT>
+     <REPTEXT>GUID identitate</REPTEXT>
+     <SCRTEXT_S>GUID ID</SCRTEXT_S>
+     <SCRTEXT_M>GUID identitate</SCRTEXT_M>
+     <SCRTEXT_L>GUID identitate</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>GUID identitete</DDTEXT>
+     <REPTEXT>GUID identitete</REPTEXT>
+     <SCRTEXT_S>ID GUID-a</SCRTEXT_S>
+     <SCRTEXT_M>GUID identitete</SCRTEXT_M>
+     <SCRTEXT_L>GUID identitete</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>GUID identiteta</DDTEXT>
+     <REPTEXT>GUID identiteta</REPTEXT>
+     <SCRTEXT_S>GUID ID</SCRTEXT_S>
+     <SCRTEXT_M>GUID identiteta</SCRTEXT_M>
+     <SCRTEXT_L>GUID identiteta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>GUID Identiti</DDTEXT>
+     <REPTEXT>GUID Identiti</REPTEXT>
+     <SCRTEXT_S>GUID ID</SCRTEXT_S>
+     <SCRTEXT_M>GUID Identiti</SCRTEXT_M>
+     <SCRTEXT_L>GUID Identiti</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>GUID ідентичності</DDTEXT>
+     <REPTEXT>GUID ідентичності</REPTEXT>
+     <SCRTEXT_S>GUID ІД</SCRTEXT_S>
+     <SCRTEXT_M>GUID ідентичності</SCRTEXT_M>
+     <SCRTEXT_L>GUID ідентичності</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>المعرف الفريد الشامل للهوية</DDTEXT>
+     <REPTEXT>المعرف الفريد الشامل للهوية</REPTEXT>
+     <SCRTEXT_S>معرف هوية</SCRTEXT_S>
+     <SCRTEXT_M>معرف فريد شامل لهوية</SCRTEXT_M>
+     <SCRTEXT_L>المعرف الفريد الشامل للهوية</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>GUID של הזהות</DDTEXT>
+     <REPTEXT>GUID של זהות</REPTEXT>
+     <SCRTEXT_S>GUID זיהוי</SCRTEXT_S>
+     <SCRTEXT_M>GUID של זהות</SCRTEXT_M>
+     <SCRTEXT_L>GUID של זהות</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>GUID identity</DDTEXT>
+     <REPTEXT>GUID identity</REPTEXT>
+     <SCRTEXT_S>GUID Id</SCRTEXT_S>
+     <SCRTEXT_M>GUID identity</SCRTEXT_M>
+     <SCRTEXT_L>GUID identity</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>GUID der Identity</DDTEXT>
+     <REPTEXT>Identity-GUID</REPTEXT>
+     <SCRTEXT_S>Id-GUID</SCRTEXT_S>
+     <SCRTEXT_M>Identity-GUID</SCRTEXT_M>
+     <SCRTEXT_L>Identity-GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>GUID de l&apos;identité</DDTEXT>
+     <REPTEXT>GUID de l&apos;identité</REPTEXT>
+     <SCRTEXT_S>GUID ID</SCRTEXT_S>
+     <SCRTEXT_M>GUID de l&apos;identité</SCRTEXT_M>
+     <SCRTEXT_L>GUID de l&apos;identité</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>GUID Αναγνώρισης</DDTEXT>
+     <REPTEXT>GUID Αναγνώρισης</REPTEXT>
+     <SCRTEXT_S>ID GUID</SCRTEXT_S>
+     <SCRTEXT_M>GUID Αναγνώρισης</SCRTEXT_M>
+     <SCRTEXT_L>GUID Αναγνώρισης</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Identity GUID-ja</DDTEXT>
+     <REPTEXT>Identitás-GUID</REPTEXT>
+     <SCRTEXT_S>Id.-GUID</SCRTEXT_S>
+     <SCRTEXT_M>Identitás-GUID</SCRTEXT_M>
+     <SCRTEXT_L>Identitás-GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>GUID di identity</DDTEXT>
+     <REPTEXT>GUID Identity</REPTEXT>
+     <SCRTEXT_S>GUID Id.</SCRTEXT_S>
+     <SCRTEXT_M>GUID Identity</SCRTEXT_M>
+     <SCRTEXT_L>GUID Identity</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>ID の GUID</DDTEXT>
+     <REPTEXT>アイデンティティ GUID</REPTEXT>
+     <SCRTEXT_S>ID GUID</SCRTEXT_S>
+     <SCRTEXT_M>Identity GUID</SCRTEXT_M>
+     <SCRTEXT_L>アイデンティティ GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>GUID for ID</DDTEXT>
+     <REPTEXT>Identitets-GUID</REPTEXT>
+     <SCRTEXT_S>ID-GUID</SCRTEXT_S>
+     <SCRTEXT_M>Identitets-GUID</SCRTEXT_M>
+     <SCRTEXT_L>Identitets-GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>GUID identyfikacji</DDTEXT>
+     <REPTEXT>GUID identyfikacji</REPTEXT>
+     <SCRTEXT_S>GUID ID</SCRTEXT_S>
+     <SCRTEXT_M>GUID identyfikacji</SCRTEXT_M>
+     <SCRTEXT_L>GUID identyfikacji</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>識別的 GUID</DDTEXT>
+     <REPTEXT>識別 GUID</REPTEXT>
+     <SCRTEXT_S>ID GUID</SCRTEXT_S>
+     <SCRTEXT_M>識別 GUID</SCRTEXT_M>
+     <SCRTEXT_L>識別 GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>GUID van identiteit</DDTEXT>
+     <REPTEXT>Identiteit-GUID</REPTEXT>
+     <SCRTEXT_S>ID-GUID</SCRTEXT_S>
+     <SCRTEXT_M>Identiteit-GUID</SCRTEXT_M>
+     <SCRTEXT_L>Identiteit-GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>GUID for ID</DDTEXT>
+     <REPTEXT>Identitets-GUID</REPTEXT>
+     <SCRTEXT_S>ID-GUID</SCRTEXT_S>
+     <SCRTEXT_M>Identitets-GUID</SCRTEXT_M>
+     <SCRTEXT_L>Identitets-GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>GUID da identidade</DDTEXT>
+     <REPTEXT>GUID de identidade</REPTEXT>
+     <SCRTEXT_S>GUID id.</SCRTEXT_S>
+     <SCRTEXT_M>GUID de identidade</SCRTEXT_M>
+     <SCRTEXT_L>GUID de identidade</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>GUID identity</DDTEXT>
+     <REPTEXT>GUID identity</REPTEXT>
+     <SCRTEXT_S>GUID id.</SCRTEXT_S>
+     <SCRTEXT_M>GUID identity</SCRTEXT_M>
+     <SCRTEXT_L>GUID identity</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>GUID идентичности</DDTEXT>
+     <REPTEXT>GUID идентичности</REPTEXT>
+     <SCRTEXT_S>GUID ид.</SCRTEXT_S>
+     <SCRTEXT_M>GUID идентичности</SCRTEXT_M>
+     <SCRTEXT_L>GUID идентичности</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>GUID de la identidad</DDTEXT>
+     <REPTEXT>GUID de identidad</REPTEXT>
+     <SCRTEXT_S>GUID iden.</SCRTEXT_S>
+     <SCRTEXT_M>GUID de identidad</SCRTEXT_M>
+     <SCRTEXT_L>GUID de identidad</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Kimlik GUID&apos;i</DDTEXT>
+     <REPTEXT>Kimlik GUID&apos;i</REPTEXT>
+     <SCRTEXT_S>Kmlk.GUID</SCRTEXT_S>
+     <SCRTEXT_M>Kimlik GUID&apos;i</SCRTEXT_M>
+     <SCRTEXT_L>Kimlik GUID&apos;i</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Identiteetin GUID</DDTEXT>
+     <REPTEXT>Identiteetin GUID</REPTEXT>
+     <SCRTEXT_S>Id.-GUID</SCRTEXT_S>
+     <SCRTEXT_M>Identiteetin GUID</SCRTEXT_M>
+     <SCRTEXT_L>Identiteetin GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>GUID för ID</DDTEXT>
+     <REPTEXT>Identitets-GUID</REPTEXT>
+     <SCRTEXT_S>ID-GUID</SCRTEXT_S>
+     <SCRTEXT_M>Identitets-GUID</SCRTEXT_M>
+     <SCRTEXT_L>Identitets-GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>GUID на идентичност</DDTEXT>
+     <REPTEXT>GUID на идентичност</REPTEXT>
+     <SCRTEXT_S>GUID ИД</SCRTEXT_S>
+     <SCRTEXT_M>GUID на идентичност</SCRTEXT_M>
+     <SCRTEXT_L>GUID на идентичност</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>GUID identiteta</DDTEXT>
+     <REPTEXT>GUID identiteta</REPTEXT>
+     <SCRTEXT_S>ID GUID</SCRTEXT_S>
+     <SCRTEXT_M>GUID identiteta</SCRTEXT_M>
+     <SCRTEXT_L>GUID identiteta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Ұқсастықтың GUID</DDTEXT>
+     <REPTEXT>Ұқсастықтың GUID</REPTEXT>
+     <SCRTEXT_S>Ид GUID</SCRTEXT_S>
+     <SCRTEXT_M>Ұқсастықтың GUID</SCRTEXT_M>
+     <SCRTEXT_L>Ұқсастықтың GUID</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,318 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_BU_PARTNER_GUID</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_SYSUUID</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>32</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>25</SCRLEN3>
+    <DDTEXT>Business Partner GUID</DDTEXT>
+    <REPTEXT>Business Partner GUID</REPTEXT>
+    <SCRTEXT_S>BP GUID</SCRTEXT_S>
+    <SCRTEXT_M>BP GUID</SCRTEXT_M>
+    <SCRTEXT_L>Business Partner GUID</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <DEFFDNAME>PARTNER_GUID</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>业务伙伴全局唯一标识符</DDTEXT>
+     <REPTEXT>业务伙伴全局唯一标识符</REPTEXT>
+     <SCRTEXT_S>BP GUID</SCRTEXT_S>
+     <SCRTEXT_M>业务伙伴 GUID</SCRTEXT_M>
+     <SCRTEXT_L>业务伙伴全局唯一标识符</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>GUID ของคู่ค้าทางธุรกิจ</DDTEXT>
+     <REPTEXT>GUID ของคู่ค้าทางธุรกิจ</REPTEXT>
+     <SCRTEXT_S>BP GUID</SCRTEXT_S>
+     <SCRTEXT_M>BP GUID</SCRTEXT_M>
+     <SCRTEXT_L>GUID ของคู่ค้าทางธุรกิจ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>비즈니스 파트너 GUID</DDTEXT>
+     <REPTEXT>비즈니스 파트너 GUID</REPTEXT>
+     <SCRTEXT_S>BP GUID</SCRTEXT_S>
+     <SCRTEXT_M>BP GUID</SCRTEXT_M>
+     <SCRTEXT_L>비즈니스 파트너 GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>GUID parteneri afaceri</DDTEXT>
+     <REPTEXT>GUID parteneri afaceri</REPTEXT>
+     <SCRTEXT_S>GUID PA</SCRTEXT_S>
+     <SCRTEXT_M>GUID PA</SCRTEXT_M>
+     <SCRTEXT_L>GUID parteneri afaceri</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>GUID poslovnega partnerja</DDTEXT>
+     <REPTEXT>GUID poslovnega partnerja</REPTEXT>
+     <SCRTEXT_S>GUID PPja</SCRTEXT_S>
+     <SCRTEXT_M>GUID PPja</SCRTEXT_M>
+     <SCRTEXT_L>GUID poslovnega partnerja</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>GUID poslovnog partnera</DDTEXT>
+     <REPTEXT>GUID poslovnog partnera</REPTEXT>
+     <SCRTEXT_S>GUIDPosPar</SCRTEXT_S>
+     <SCRTEXT_M>GUID posl.part.</SCRTEXT_M>
+     <SCRTEXT_L>GUID poslovnog partnera</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>GUID Pekongsi Perniagaan</DDTEXT>
+     <REPTEXT>GUID Pekongsi Perniagaan</REPTEXT>
+     <SCRTEXT_S>GUID PP</SCRTEXT_S>
+     <SCRTEXT_M>GUID PP</SCRTEXT_M>
+     <SCRTEXT_L>GUID Pekongsi Perniagaan</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>GUID ділового партнера</DDTEXT>
+     <REPTEXT>GUID ділового партнера</REPTEXT>
+     <SCRTEXT_S>GUID ДП</SCRTEXT_S>
+     <SCRTEXT_M>GUID ДП</SCRTEXT_M>
+     <SCRTEXT_L>GUID ділового партнера</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>المعرف الفريد الشامل لشريك الأعمال</DDTEXT>
+     <REPTEXT>معرف فريد شامل لشريك الأعمال</REPTEXT>
+     <SCRTEXT_S>معرف شريك</SCRTEXT_S>
+     <SCRTEXT_M>معرف شريك أعمال</SCRTEXT_M>
+     <SCRTEXT_L>معرف فريدشامل لشريك أعمال</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>GUID של שותף עסקי</DDTEXT>
+     <REPTEXT>GUID של שותף עסקי</REPTEXT>
+     <SCRTEXT_S>GUID ש.עס.</SCRTEXT_S>
+     <SCRTEXT_M>GUID של שות.עס.</SCRTEXT_M>
+     <SCRTEXT_L>GUID של שותף עסקי</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>GUID obchodního partnera</DDTEXT>
+     <REPTEXT>GUID obchodního partnera</REPTEXT>
+     <SCRTEXT_S>GUID OP</SCRTEXT_S>
+     <SCRTEXT_M>GUID OP</SCRTEXT_M>
+     <SCRTEXT_L>GUID obchodního partnera</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>GUID eines Geschäftspartners</DDTEXT>
+     <REPTEXT>Geschäftspartner-GUID</REPTEXT>
+     <SCRTEXT_S>GP-GUID</SCRTEXT_S>
+     <SCRTEXT_M>GP-GUID</SCRTEXT_M>
+     <SCRTEXT_L>Geschäftspartner-GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>GUID d&apos;un partenaire</DDTEXT>
+     <REPTEXT>GUID d&apos;un partenaire</REPTEXT>
+     <SCRTEXT_S>GUID part.</SCRTEXT_S>
+     <SCRTEXT_M>GUID partenaire</SCRTEXT_M>
+     <SCRTEXT_L>GUID d&apos;un partenaire</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>GUID Εταίρου</DDTEXT>
+     <REPTEXT>GUID Εταίρου</REPTEXT>
+     <SCRTEXT_S>BP GUID</SCRTEXT_S>
+     <SCRTEXT_M>BP GUID</SCRTEXT_M>
+     <SCRTEXT_L>GUID Εταίρου</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Üzleti partner GUID-ja</DDTEXT>
+     <REPTEXT>Üzletipartner-GUID</REPTEXT>
+     <SCRTEXT_S>ÜP-GUID</SCRTEXT_S>
+     <SCRTEXT_M>ÜP-GUID</SCRTEXT_M>
+     <SCRTEXT_L>Üzletipartner-GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>GUID di un business partner</DDTEXT>
+     <REPTEXT>GUID business partner</REPTEXT>
+     <SCRTEXT_S>GUID BP</SCRTEXT_S>
+     <SCRTEXT_M>GUID BP</SCRTEXT_M>
+     <SCRTEXT_L>GUID business partner</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>ビジネスパートナ GUID</DDTEXT>
+     <REPTEXT>ビジネスパートナ GUID</REPTEXT>
+     <SCRTEXT_S>BP GUID</SCRTEXT_S>
+     <SCRTEXT_M>BP GUID</SCRTEXT_M>
+     <SCRTEXT_L>ビジネスパートナ GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>GUID for forretningspartner</DDTEXT>
+     <REPTEXT>Forretningspartner-GUID</REPTEXT>
+     <SCRTEXT_S>FP-GUID</SCRTEXT_S>
+     <SCRTEXT_M>FP-GUID</SCRTEXT_M>
+     <SCRTEXT_L>Forretningspartner-GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>GUID partnera biznesowego</DDTEXT>
+     <REPTEXT>GUID partnera biznesowego</REPTEXT>
+     <SCRTEXT_S>GUID PBizn</SCRTEXT_S>
+     <SCRTEXT_M>GUID PBizn</SCRTEXT_M>
+     <SCRTEXT_L>GUID partnera biznesowego</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>業務夥伴 GUID</DDTEXT>
+     <REPTEXT>業務夥伴 GUID</REPTEXT>
+     <SCRTEXT_S>BP GUID</SCRTEXT_S>
+     <SCRTEXT_M>業務夥伴 GUID</SCRTEXT_M>
+     <SCRTEXT_L>業務夥伴 GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>GUID van zakenpartner</DDTEXT>
+     <REPTEXT>GUID zakenpartner</REPTEXT>
+     <SCRTEXT_S>ZP-GUID</SCRTEXT_S>
+     <SCRTEXT_M>ZP-GUID</SCRTEXT_M>
+     <SCRTEXT_L>GUID zakenpartner</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>GUID for forretningspartner</DDTEXT>
+     <REPTEXT>Forretningspartner-GUID</REPTEXT>
+     <SCRTEXT_S>FP-GUID</SCRTEXT_S>
+     <SCRTEXT_M>FP-GUID</SCRTEXT_M>
+     <SCRTEXT_L>Forretningspartner-GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>GUID de um parceiro de negócios</DDTEXT>
+     <REPTEXT>GUID parceiro de negócios</REPTEXT>
+     <SCRTEXT_S>GUID PN</SCRTEXT_S>
+     <SCRTEXT_M>GUID PN</SCRTEXT_M>
+     <SCRTEXT_L>GUID parceiro de negócios</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>GUID obchodného partnera</DDTEXT>
+     <REPTEXT>GUI obchodného partnera</REPTEXT>
+     <SCRTEXT_S>GUID OP</SCRTEXT_S>
+     <SCRTEXT_M>GUID OP</SCRTEXT_M>
+     <SCRTEXT_L>GUI obchodného partnera</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>GUID делового партнера</DDTEXT>
+     <REPTEXT>GUID делового партнера</REPTEXT>
+     <SCRTEXT_S>GUID ДП</SCRTEXT_S>
+     <SCRTEXT_M>GUID ДП</SCRTEXT_M>
+     <SCRTEXT_L>GUID делового партнера</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>UID de interlocutor comercial</DDTEXT>
+     <REPTEXT>UID de interlocutor comercial</REPTEXT>
+     <SCRTEXT_S>UID IC</SCRTEXT_S>
+     <SCRTEXT_M>ID único IC</SCRTEXT_M>
+     <SCRTEXT_L>UID interlocutor cial.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Muhatap GUID&apos;i</DDTEXT>
+     <REPTEXT>Muhatap GUID&apos;i</REPTEXT>
+     <SCRTEXT_S>MhtpGUID&apos;i</SCRTEXT_S>
+     <SCRTEXT_M>Muhatap GUID&apos;i</SCRTEXT_M>
+     <SCRTEXT_L>Muhatap GUID&apos;i</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Liikekumppanin GUID</DDTEXT>
+     <REPTEXT>Liikekumppanin GUID</REPTEXT>
+     <SCRTEXT_S>LK-GUID</SCRTEXT_S>
+     <SCRTEXT_M>LK-GUID</SCRTEXT_M>
+     <SCRTEXT_L>Liikekumppanin GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>GUID för affärspartner</DDTEXT>
+     <REPTEXT>Affärspartner-GUID</REPTEXT>
+     <SCRTEXT_S>AP-GUID</SCRTEXT_S>
+     <SCRTEXT_M>AP-GUID</SCRTEXT_M>
+     <SCRTEXT_L>Affärspartner-GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Бизнес партньор GUID</DDTEXT>
+     <REPTEXT>Бизнес партньор GUID</REPTEXT>
+     <SCRTEXT_S>БП GUID</SCRTEXT_S>
+     <SCRTEXT_M>БП GUID</SCRTEXT_M>
+     <SCRTEXT_L>Бизнес партньор GUID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>GUID poslovnog partnera</DDTEXT>
+     <REPTEXT>GUID poslovnog partnera</REPTEXT>
+     <SCRTEXT_S>GUID PP</SCRTEXT_S>
+     <SCRTEXT_M>GUID PP</SCRTEXT_M>
+     <SCRTEXT_L>GUID poslovnog partnera</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Бизнес серіктес GUID</DDTEXT>
+     <REPTEXT>Бизнес серіктес GUID</REPTEXT>
+     <SCRTEXT_S>BP GUID</SCRTEXT_S>
+     <SCRTEXT_M>BP GUID</SCRTEXT_M>
+     <SCRTEXT_L>Бизнес серіктес GUID</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

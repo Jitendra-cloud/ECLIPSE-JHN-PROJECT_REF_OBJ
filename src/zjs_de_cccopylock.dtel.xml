@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CCCOPYLOCK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_COPYLOCK</DOMNAME>
+    <HEADLEN>08</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>40</SCRLEN3>
+    <DDTEXT>Protection reg. client copy program and comparison tools</DDTEXT>
+    <REPTEXT>CopyLock</REPTEXT>
+    <SCRTEXT_S>Copy lock</SCRTEXT_S>
+    <SCRTEXT_M>Copy protection</SCRTEXT_M>
+    <SCRTEXT_L>Protection reg. client copy/comparison</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>保护注册客户复制程序和比较工具</DDTEXT>
+     <REPTEXT>复制锁定</REPTEXT>
+     <SCRTEXT_S>复制锁定</SCRTEXT_S>
+     <SCRTEXT_M>复制保护</SCRTEXT_M>
+     <SCRTEXT_L>保护注册客户 复制/比较</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>클라이언트복사 프로그램 및 비교툴 보호요청</DDTEXT>
+     <REPTEXT>복사보호</REPTEXT>
+     <SCRTEXT_S>복사보호</SCRTEXT_S>
+     <SCRTEXT_M>복사 방지</SCRTEXT_M>
+     <SCRTEXT_L>클라이언트복사/비교 보호요청</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Ochrana ohledně prog.pro kopír.klienta a srovnávacích nástr.</DDTEXT>
+     <REPTEXT>CopyLock</REPTEXT>
+     <SCRTEXT_S>CopyLock</SCRTEXT_S>
+     <SCRTEXT_M>Ochrana kopie</SCRTEXT_M>
+     <SCRTEXT_L>Ochrana ohl.prog.kopír.klienta/srovnání</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Schutz bzgl. Mandantenkopierer und Vergleichstools</DDTEXT>
+     <REPTEXT>CopyLock</REPTEXT>
+     <SCRTEXT_S>CopyLock</SCRTEXT_S>
+     <SCRTEXT_M>Kopierschutz</SCRTEXT_M>
+     <SCRTEXT_L>Schutz bzgl. Mandantenkopie/Vergleich</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Protection contre copie de mandant et outils de comparaison</DDTEXT>
+     <REPTEXT>CopyLock</REPTEXT>
+     <SCRTEXT_S>CopyLock</SCRTEXT_S>
+     <SCRTEXT_M>Protect. copie</SCRTEXT_M>
+     <SCRTEXT_L>Protège contre copie mandant/comparaison</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Védelem: ügyfélmás. programra és összehas.eszközökre vonatk.</DDTEXT>
+     <REPTEXT>CopyLock</REPTEXT>
+     <SCRTEXT_S>CopyLock</SCRTEXT_S>
+     <SCRTEXT_M>Másolási védel.</SCRTEXT_M>
+     <SCRTEXT_L>Ügyfélmás./összehas.-ra vonatk. védelem</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Prot. contro copia mandante e tool di confronto</DDTEXT>
+     <REPTEXT>CopyLock</REPTEXT>
+     <SCRTEXT_S>CopyLock</SCRTEXT_S>
+     <SCRTEXT_M>Prot. copia</SCRTEXT_M>
+     <SCRTEXT_L>Prot. contro copia mand./confronto</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>保護領域クライアントコピープログラムおよび比較ツール</DDTEXT>
+     <REPTEXT>CopyLock</REPTEXT>
+     <SCRTEXT_S>Copy lock</SCRTEXT_S>
+     <SCRTEXT_M>コピー保護</SCRTEXT_M>
+     <SCRTEXT_L>保護領域クライアントコピー/比較</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Reguła ochrony kopii mandanta i narzędzi porównania</DDTEXT>
+     <REPTEXT>BlokKop</REPTEXT>
+     <SCRTEXT_S>BlokKop</SCRTEXT_S>
+     <SCRTEXT_M>Ochrona kopii</SCRTEXT_M>
+     <SCRTEXT_L>Reguła ochrony kopii mandanta/porównanie</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Beveiliging mandantkopieerprogramma en vergelijkingstools</DDTEXT>
+     <REPTEXT>CopyLock</REPTEXT>
+     <SCRTEXT_S>CopyLock</SCRTEXT_S>
+     <SCRTEXT_M>Kopieerbeveil.</SCRTEXT_M>
+     <SCRTEXT_L>Beveil. tegen kopie/vergel. mandanten</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Proteção copiador de mandante e ferramentas de comparação</DDTEXT>
+     <REPTEXT>Copylock</REPTEXT>
+     <SCRTEXT_S>CopyLock</SCRTEXT_S>
+     <SCRTEXT_M>Proteção cópia</SCRTEXT_M>
+     <SCRTEXT_L>Proteção copia mandante/comparação</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Ochrana ohľadom programu na kopír.klienta a porovn.nástrojov</DDTEXT>
+     <REPTEXT>CopyLock</REPTEXT>
+     <SCRTEXT_S>CopyLock</SCRTEXT_S>
+     <SCRTEXT_M>Ochrana kópie</SCRTEXT_M>
+     <SCRTEXT_L>Ochrana ohľadom kópie klienta/porovnania</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Защита от программы копирования мандантов и инстр-тов сравн.</DDTEXT>
+     <REPTEXT>БлокКоп</REPTEXT>
+     <SCRTEXT_S>БлокирКоп</SCRTEXT_S>
+     <SCRTEXT_M>Защита копиров.</SCRTEXT_M>
+     <SCRTEXT_L>Защита от копирования манданта/сравнения</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Protecc.de programa p.copiar mandantes y herram.comparación</DDTEXT>
+     <REPTEXT>CopyLock</REPTEXT>
+     <SCRTEXT_S>CopyLock</SCRTEXT_S>
+     <SCRTEXT_M>Protecc.copia</SCRTEXT_M>
+     <SCRTEXT_L>Protecc.copia de mandante/comparación</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

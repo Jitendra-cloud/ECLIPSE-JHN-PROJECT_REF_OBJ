@@ -1,0 +1,138 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CCSOFTLOCK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_X</DOMNAME>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Client control: Soft Lock Required (Planned for 4.0)</DDTEXT>
+    <SCRTEXT_S>Lock Meth.</SCRTEXT_S>
+    <SCRTEXT_M>Lock Method</SCRTEXT_M>
+    <SCRTEXT_L>Lock Method</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>客户端控制：需要软锁定（计划用于 4.0）</DDTEXT>
+     <SCRTEXT_S>锁定方法</SCRTEXT_S>
+     <SCRTEXT_M>锁定方法</SCRTEXT_M>
+     <SCRTEXT_L>锁定方法</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>클라이언트 제어: 소프트 잠금 필요(4.0용으로 예정)</DDTEXT>
+     <SCRTEXT_S>잠금방법</SCRTEXT_S>
+     <SCRTEXT_M>잠금 방법</SCRTEXT_M>
+     <SCRTEXT_L>잠금 방법</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Řízení klientů: Požadováno měkké blokování (plánov. pro 4.0)</DDTEXT>
+     <SCRTEXT_S>Met.blok.</SCRTEXT_S>
+     <SCRTEXT_M>Metoda blokov.</SCRTEXT_M>
+     <SCRTEXT_L>Metoda blokov.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>MandantSteuerung: Weiche Sperre erforderl. (geplant für 4.0)</DDTEXT>
+     <SCRTEXT_S>Sperrmeth.</SCRTEXT_S>
+     <SCRTEXT_M>Sperrmethode</SCRTEXT_M>
+     <SCRTEXT_L>Sperrmethode</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Pilotage mandant : blocage souple requis (planifié pour 4.0)</DDTEXT>
+     <SCRTEXT_S>Méth.bloc.</SCRTEXT_S>
+     <SCRTEXT_M>Méthode blocage</SCRTEXT_M>
+     <SCRTEXT_L>Méthode blocage</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Mandantvezérlés: gyenge zárlat szükséges (4.0-hoz tervezett)</DDTEXT>
+     <SCRTEXT_S>Zárol.met.</SCRTEXT_S>
+     <SCRTEXT_M>Zárolási módsz.</SCRTEXT_M>
+     <SCRTEXT_L>Zárolási módsz.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Ctr. mandante: blocco flessibile obbl. (pianificato per 4.0)</DDTEXT>
+     <SCRTEXT_S>Met.blocco</SCRTEXT_S>
+     <SCRTEXT_M>Metodo blocco</SCRTEXT_M>
+     <SCRTEXT_L>Metodo blocco</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>クライアント制御: ソフトロック必須 (4.0 用に予定)</DDTEXT>
+     <SCRTEXT_S>ロック方法</SCRTEXT_S>
+     <SCRTEXT_M>ロック方法</SCRTEXT_M>
+     <SCRTEXT_L>ロック方法</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Sterowanie mandan.: Wymagana słaba blokada (zaplan. dla 4.0)</DDTEXT>
+     <SCRTEXT_S>Met. blok.</SCRTEXT_S>
+     <SCRTEXT_M>Metoda blokow.</SCRTEXT_M>
+     <SCRTEXT_L>Metoda blokowania</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Mandantbesturing: zacht blokkeren vereist (gepland voor 4.0)</DDTEXT>
+     <SCRTEXT_S>Blok.meth.</SCRTEXT_S>
+     <SCRTEXT_M>Blokkeermethode</SCRTEXT_M>
+     <SCRTEXT_L>Blokkeermethode</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Controle mandante: bloqueio suave obrigat.(planejado p/4.0)</DDTEXT>
+     <SCRTEXT_S>Mét.bloq.</SCRTEXT_S>
+     <SCRTEXT_M>Método bloqueio</SCRTEXT_M>
+     <SCRTEXT_L>Método bloqueio</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Riad.klientov: Požadované mäkké blokovanie (plán.pre 4.0)</DDTEXT>
+     <SCRTEXT_S>Met.blok.</SCRTEXT_S>
+     <SCRTEXT_M>Metóda blokov.</SCRTEXT_M>
+     <SCRTEXT_L>Metóda blokov.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Упр. мандантами: необх. мягкая блокировка (заплан. для 4.0)</DDTEXT>
+     <SCRTEXT_S>МетодБлок</SCRTEXT_S>
+     <SCRTEXT_M>МетодБлокиров</SCRTEXT_M>
+     <SCRTEXT_L>МетодБлокиров</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Control mand.: bloqueo blando necesar.(planificado para 4.0)</DDTEXT>
+     <SCRTEXT_S>Mét.bloq.</SCRTEXT_S>
+     <SCRTEXT_M>Método bloqueo</SCRTEXT_M>
+     <SCRTEXT_L>Método bloqueo</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

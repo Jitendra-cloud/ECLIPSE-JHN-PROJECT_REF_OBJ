@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CC_UESTR</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_CC_XFELD</DOMNAME>
+    <HEADLEN>16</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Indicator: Overriding possible</DDTEXT>
+    <REPTEXT>Overrid. indic.</REPTEXT>
+    <SCRTEXT_S>Overridble</SCRTEXT_S>
+    <SCRTEXT_M>Overridable</SCRTEXT_M>
+    <SCRTEXT_L>Overridable</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>标记: 可被忽略</DDTEXT>
+     <REPTEXT>可被忽略</REPTEXT>
+     <SCRTEXT_S>可忽略的</SCRTEXT_S>
+     <SCRTEXT_M>可忽略的</SCRTEXT_M>
+     <SCRTEXT_L>可忽略的</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>ตัวบ่งชี้ : สามารถทำการยกเลิกได้</DDTEXT>
+     <REPTEXT>ตัวชี้การยกเลิก</REPTEXT>
+     <SCRTEXT_S>ยกเลิกได้</SCRTEXT_S>
+     <SCRTEXT_M>สามารถยกเลิกได้</SCRTEXT_M>
+     <SCRTEXT_L>สามารถยกเลิกได้</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>지시자: 겹쳐쓰기가능</DDTEXT>
+     <REPTEXT>겹쳐쓰기가능</REPTEXT>
+     <SCRTEXT_S>Overridble</SCRTEXT_S>
+     <SCRTEXT_M>겹쳐쓰기가능</SCRTEXT_M>
+     <SCRTEXT_L>겹쳐쓰기가능</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Indicator: Substituire posibilă</DDTEXT>
+     <REPTEXT>Indic.subst.</REPTEXT>
+     <SCRTEXT_S>Substit.</SCRTEXT_S>
+     <SCRTEXT_M>Substit.</SCRTEXT_M>
+     <SCRTEXT_L>Substit.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Indikator: razveljavljenje možno</DDTEXT>
+     <REPTEXT>Indik. razvelj.</REPTEXT>
+     <SCRTEXT_S>Razveljav.</SCRTEXT_S>
+     <SCRTEXT_M>Razveljavljivo</SCRTEXT_M>
+     <SCRTEXT_L>Razveljavljivo</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Pokazatelj: Prekoračenje moguće</DDTEXT>
+     <REPTEXT>Pok.prekoračenja</REPTEXT>
+     <SCRTEXT_S>Prekorač.</SCRTEXT_S>
+     <SCRTEXT_M>Prekoračivo</SCRTEXT_M>
+     <SCRTEXT_L>Prekoračivo</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Penunjuk: Mungkin mengatasi</DDTEXT>
+     <REPTEXT>Penunjk mengtasi</REPTEXT>
+     <SCRTEXT_S>Blh diatsi</SCRTEXT_S>
+     <SCRTEXT_M>Boleh diatasi</SCRTEXT_M>
+     <SCRTEXT_L>Boleh diatasi</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Індикатор: перевизначення можливе</DDTEXT>
+     <REPTEXT>Інд.перевизнач.</REPTEXT>
+     <SCRTEXT_S>Перев.мож.</SCRTEXT_S>
+     <SCRTEXT_M>Перевизн.можл.</SCRTEXT_M>
+     <SCRTEXT_L>Перевизнач.можливе</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>مؤشر: التجاوز ممكن</DDTEXT>
+     <REPTEXT>مؤشر التجاوز</REPTEXT>
+     <SCRTEXT_S>تجاوز ممكن</SCRTEXT_S>
+     <SCRTEXT_M>قابل للتجاوز</SCRTEXT_M>
+     <SCRTEXT_L>قابل للتجاوز</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>סמן: ביטול אפשרי</DDTEXT>
+     <REPTEXT>סמן ביטול</REPTEXT>
+     <SCRTEXT_S>נית.לביטול</SCRTEXT_S>
+     <SCRTEXT_M>ניתן לביטול</SCRTEXT_M>
+     <SCRTEXT_L>ניתן לביטול</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Znak: Přepsání možné</DDTEXT>
+     <REPTEXT>Znak: Přepsání</REPTEXT>
+     <SCRTEXT_S>LzePřepsat</SCRTEXT_S>
+     <SCRTEXT_M>lze nahradit</SCRTEXT_M>
+     <SCRTEXT_L>lze nahradit</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Kennzeichen: Übersteuerung möglich</DDTEXT>
+     <REPTEXT>ÜbersteuerungsKz</REPTEXT>
+     <SCRTEXT_S>überstbar</SCRTEXT_S>
+     <SCRTEXT_M>übersteuerbar</SCRTEXT_M>
+     <SCRTEXT_L>übersteuerbar</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Code : substitution possible</DDTEXT>
+     <REPTEXT>Cde substitution</REPTEXT>
+     <SCRTEXT_S>Substit.</SCRTEXT_S>
+     <SCRTEXT_M>Substituable</SCRTEXT_M>
+     <SCRTEXT_L>Substituable</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Δείκτης:Πιθανός παραμερισμός</DDTEXT>
+     <REPTEXT>Δεικ.παραμεριρσ.</REPTEXT>
+     <SCRTEXT_S>Παραμερίσ.</SCRTEXT_S>
+     <SCRTEXT_M>Παραμερισμός</SCRTEXT_M>
+     <SCRTEXT_L>Παραμερισμός</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Kód: felülvezérlés lehetséges</DDTEXT>
+     <REPTEXT>Felülvezérl. kód</REPTEXT>
+     <SCRTEXT_S>felülvez.</SCRTEXT_S>
+     <SCRTEXT_M>felülvezérelh.</SCRTEXT_M>
+     <SCRTEXT_L>felülvezérelhető</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Codice: sostituzione ammessa</DDTEXT>
+     <REPTEXT>Cd. sostituzione</REPTEXT>
+     <SCRTEXT_S>Sost.</SCRTEXT_S>
+     <SCRTEXT_M>Sostituibile</SCRTEXT_M>
+     <SCRTEXT_L>Sostituibile</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>区分: 修正入力可能</DDTEXT>
+     <REPTEXT>修正入力区分</REPTEXT>
+     <SCRTEXT_S>修正入力</SCRTEXT_S>
+     <SCRTEXT_M>無効化可能</SCRTEXT_M>
+     <SCRTEXT_L>無効化可能</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>IN: Overskrivning mulig</DDTEXT>
+     <REPTEXT>Kan overskrives</REPTEXT>
+     <SCRTEXT_S>Overskriv.</SCRTEXT_S>
+     <SCRTEXT_M>Kan overskrives</SCRTEXT_M>
+     <SCRTEXT_L>Kan overskrives</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Przesterowanie jest możliwe</DDTEXT>
+     <REPTEXT>Wsk. przesterow.</REPTEXT>
+     <SCRTEXT_S>Moż.przes.</SCRTEXT_S>
+     <SCRTEXT_M>Możl. przester.</SCRTEXT_M>
+     <SCRTEXT_L>Możl. do przesterow.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>指示碼: 可能廢棄</DDTEXT>
+     <REPTEXT>廢棄指示碼</REPTEXT>
+     <SCRTEXT_S>可廢棄的</SCRTEXT_S>
+     <SCRTEXT_M>可置換的</SCRTEXT_M>
+     <SCRTEXT_L>可置換的</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Teken: vervanging mogelijk</DDTEXT>
+     <REPTEXT>Vervangingsteken</REPTEXT>
+     <SCRTEXT_S>Vervangbr</SCRTEXT_S>
+     <SCRTEXT_M>Vervangbaar</SCRTEXT_M>
+     <SCRTEXT_L>Vervangbaar</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Indikator: Overstyring mulig</DDTEXT>
+     <REPTEXT>Overstyringsind.</REPTEXT>
+     <SCRTEXT_S>Kan overst</SCRTEXT_S>
+     <SCRTEXT_M>Kan overstyres</SCRTEXT_M>
+     <SCRTEXT_L>Kan overstyres</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Código: sobregravar é possível</DDTEXT>
+     <REPTEXT>Cód.sobregravar</REPTEXT>
+     <SCRTEXT_S>Sobregrav.</SCRTEXT_S>
+     <SCRTEXT_M>Sobregrav.poss.</SCRTEXT_M>
+     <SCRTEXT_L>Sobregravar possível</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Znak: Nahradenie je možné</DDTEXT>
+     <REPTEXT>Znak nahradenia</REPTEXT>
+     <SCRTEXT_S>nahraditeľ</SCRTEXT_S>
+     <SCRTEXT_M>nahraditeľný</SCRTEXT_M>
+     <SCRTEXT_L>nahraditeľný</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Индикатор: замещение возможно</DDTEXT>
+     <REPTEXT>ИндЗамещения</REPTEXT>
+     <SCRTEXT_S>Замещаем</SCRTEXT_S>
+     <SCRTEXT_M>Замещаем</SCRTEXT_M>
+     <SCRTEXT_L>Замещаем</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Indicador: sustitución posible</DDTEXT>
+     <REPTEXT>Ind.sustitución</REPTEXT>
+     <SCRTEXT_S>sustituib.</SCRTEXT_S>
+     <SCRTEXT_M>sustituible</SCRTEXT_M>
+     <SCRTEXT_L>sustituible</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Gösterge: Üzerine yazılarak değiştirilebilir</DDTEXT>
+     <REPTEXT>Değiştirilebilir</REPTEXT>
+     <SCRTEXT_S>Dğştrlb.</SCRTEXT_S>
+     <SCRTEXT_M>Dğştrlb.</SCRTEXT_M>
+     <SCRTEXT_L>Değiştirilebilir</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Tunnus: syrjäyttäminen mahdollinen</DDTEXT>
+     <REPTEXT>Syrjäytystunnus</REPTEXT>
+     <SCRTEXT_S>Syrjäytet.</SCRTEXT_S>
+     <SCRTEXT_M>Syrjäytettävä</SCRTEXT_M>
+     <SCRTEXT_L>Syrjäytettävä</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Ind.: Överskrivning möjlig</DDTEXT>
+     <REPTEXT>Överskrivning</REPTEXT>
+     <SCRTEXT_S>Översk.bar</SCRTEXT_S>
+     <SCRTEXT_M>Överskrivn.bar</SCRTEXT_M>
+     <SCRTEXT_L>Överskrivningsbar</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Индикатор: Възможно припокриване</DDTEXT>
+     <REPTEXT>Индик. Припокр.</REPTEXT>
+     <SCRTEXT_S>Припокрив.</SCRTEXT_S>
+     <SCRTEXT_M>Припокриваем</SCRTEXT_M>
+     <SCRTEXT_L>Припокриваем</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Pokazatelj: Preskakanje moguć</DDTEXT>
+     <REPTEXT>Pok.preskakanja</REPTEXT>
+     <SCRTEXT_S>MožeSePres</SCRTEXT_S>
+     <SCRTEXT_M>Može se presk.</SCRTEXT_M>
+     <SCRTEXT_L>Može se preskočiti</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Индикатор: қайта анықтауға болады</DDTEXT>
+     <REPTEXT>Қт.анқт.инд.</REPTEXT>
+     <SCRTEXT_S>Қт.анқ.бл.</SCRTEXT_S>
+     <SCRTEXT_M>Қт.анқ.бол.</SCRTEXT_M>
+     <SCRTEXT_L>Қт.анқ.бол.</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

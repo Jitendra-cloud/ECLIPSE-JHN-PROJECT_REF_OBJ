@@ -1,0 +1,318 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_SUIDADTYPE</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_SUIDADTYPE</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>19</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>19</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Address Type of the Identity</DDTEXT>
+    <REPTEXT>Identity Add. Type</REPTEXT>
+    <SCRTEXT_S>ID Type</SCRTEXT_S>
+    <SCRTEXT_M>Identity Add. Type</SCRTEXT_M>
+    <SCRTEXT_L>Identity Add. Type</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <DEFFDNAME>IDADTYPE</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>一致的地址类型</DDTEXT>
+     <REPTEXT>一致的地址类型</REPTEXT>
+     <SCRTEXT_S>标识类型</SCRTEXT_S>
+     <SCRTEXT_M>一致的地址类型</SCRTEXT_M>
+     <SCRTEXT_L>一致的地址类型</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>ประเภทที่อยู่ของข้อมูลประจำตัว</DDTEXT>
+     <REPTEXT>Identity Add. Type</REPTEXT>
+     <SCRTEXT_S>ประเภท ID</SCRTEXT_S>
+     <SCRTEXT_M>Identity Add. Type</SCRTEXT_M>
+     <SCRTEXT_L>Identity Add. Type</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>ID의 주소 유형</DDTEXT>
+     <REPTEXT>ID 주소 유형</REPTEXT>
+     <SCRTEXT_S>ID 유형</SCRTEXT_S>
+     <SCRTEXT_M>ID 주소 유형</SCRTEXT_M>
+     <SCRTEXT_L>ID 주소 유형</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Tip adresă de identitate</DDTEXT>
+     <REPTEXT>Tip adr.identitate</REPTEXT>
+     <SCRTEXT_S>Tip ID</SCRTEXT_S>
+     <SCRTEXT_M>Tip adr.identitate</SCRTEXT_M>
+     <SCRTEXT_L>Tip adr.identitate</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Tip naslova identitete</DDTEXT>
+     <REPTEXT>Tip naslova ident.</REPTEXT>
+     <SCRTEXT_S>ID tip</SCRTEXT_S>
+     <SCRTEXT_M>Tip naslova ident.</SCRTEXT_M>
+     <SCRTEXT_L>Tip naslova ident.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Tip adrese identiteta</DDTEXT>
+     <REPTEXT>Tip adrese ident.</REPTEXT>
+     <SCRTEXT_S>Tip ID-a</SCRTEXT_S>
+     <SCRTEXT_M>Tip adrese ident.</SCRTEXT_M>
+     <SCRTEXT_L>Tip adrese ident.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Jenis Alamat Identiti</DDTEXT>
+     <REPTEXT>Jenis Almt Identiti</REPTEXT>
+     <SCRTEXT_S>Jenis ID</SCRTEXT_S>
+     <SCRTEXT_M>Jenis Almt Identiti</SCRTEXT_M>
+     <SCRTEXT_L>Jenis Almt Identiti</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Тип адреси для ідентичності</DDTEXT>
+     <REPTEXT>Тип адреси ідентич.</REPTEXT>
+     <SCRTEXT_S>Тип ІД</SCRTEXT_S>
+     <SCRTEXT_M>Тип адреси ідентич.</SCRTEXT_M>
+     <SCRTEXT_L>Тип адреси ідентич.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>نوع عنوان الهوية</DDTEXT>
+     <REPTEXT>نوع عنوان الهوية</REPTEXT>
+     <SCRTEXT_S>نوع المعرف</SCRTEXT_S>
+     <SCRTEXT_M>نوع عنوان الهوية</SCRTEXT_M>
+     <SCRTEXT_L>نوع عنوان الهوية</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>סוג כתובת של הזהות</DDTEXT>
+     <REPTEXT>סוג כתובת זהות</REPTEXT>
+     <SCRTEXT_S>סוג זיהוי</SCRTEXT_S>
+     <SCRTEXT_M>סוג כתובת זהות</SCRTEXT_M>
+     <SCRTEXT_L>סוג כתובת זהות</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Typ adresy identity</DDTEXT>
+     <REPTEXT>Typ adresy identity</REPTEXT>
+     <SCRTEXT_S>Typ ID</SCRTEXT_S>
+     <SCRTEXT_M>Typ adresy identity</SCRTEXT_M>
+     <SCRTEXT_L>Typ adresy identity</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Adress Typ der Identity</DDTEXT>
+     <REPTEXT>Identity Adress Typ</REPTEXT>
+     <SCRTEXT_S>Id Type</SCRTEXT_S>
+     <SCRTEXT_M>Identity Adress Typ</SCRTEXT_M>
+     <SCRTEXT_L>Identity Adress Typ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Type adresse de l&apos;identité</DDTEXT>
+     <REPTEXT>Type adresse ident.</REPTEXT>
+     <SCRTEXT_S>Type id.</SCRTEXT_S>
+     <SCRTEXT_M>Type adresse ident.</SCRTEXT_M>
+     <SCRTEXT_L>Type adresse ident.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Τύπος Δ/νσης Αναγνώρισης</DDTEXT>
+     <REPTEXT>Τύπ.Δ/νσης Αναγνώρ.</REPTEXT>
+     <SCRTEXT_S>Τύπος ID</SCRTEXT_S>
+     <SCRTEXT_M>Τύπ.Δ/νσης Αναγνώρ.</SCRTEXT_M>
+     <SCRTEXT_L>Τύπ.Δ/νσης Αναγνώρ.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Identitás címtípusa</DDTEXT>
+     <REPTEXT>Identitás címtípusa</REPTEXT>
+     <SCRTEXT_S>Id típus</SCRTEXT_S>
+     <SCRTEXT_M>Identitás címtípusa</SCRTEXT_M>
+     <SCRTEXT_L>Identitás címtípusa</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Tipo di indirizzo dell&apos;Identity</DDTEXT>
+     <REPTEXT>Tipo ind. Identity</REPTEXT>
+     <SCRTEXT_S>Tipo ID</SCRTEXT_S>
+     <SCRTEXT_M>Tipo ind. Identity</SCRTEXT_M>
+     <SCRTEXT_L>Tipo ind. Identity</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>ID のアドレスタイプ</DDTEXT>
+     <REPTEXT>ID アドレスタイプ</REPTEXT>
+     <SCRTEXT_S>ID タイプ</SCRTEXT_S>
+     <SCRTEXT_M>ID アドレスタイプ</SCRTEXT_M>
+     <SCRTEXT_L>ID アドレスタイプ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Adressetype for ID</DDTEXT>
+     <REPTEXT>ID-adressetype</REPTEXT>
+     <SCRTEXT_S>ID-type</SCRTEXT_S>
+     <SCRTEXT_M>ID-adressetype</SCRTEXT_M>
+     <SCRTEXT_L>ID-adressetype</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Typ adresu identyfikacji</DDTEXT>
+     <REPTEXT>Typ adresu identyf.</REPTEXT>
+     <SCRTEXT_S>Typ ID</SCRTEXT_S>
+     <SCRTEXT_M>Typ adresu identyf.</SCRTEXT_M>
+     <SCRTEXT_L>Typ adresu identyf.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>識別地址類型</DDTEXT>
+     <REPTEXT>識別地址類型</REPTEXT>
+     <SCRTEXT_S>ID 類型</SCRTEXT_S>
+     <SCRTEXT_M>識別地址類型</SCRTEXT_M>
+     <SCRTEXT_L>識別地址類型</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Adrestype van identiteit</DDTEXT>
+     <REPTEXT>Identiteit adrestp.</REPTEXT>
+     <SCRTEXT_S>ID-type</SCRTEXT_S>
+     <SCRTEXT_M>Identiteit adrestp.</SCRTEXT_M>
+     <SCRTEXT_L>Identiteit adrestype</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Adressekategori for ID</DDTEXT>
+     <REPTEXT>ID adressekategori</REPTEXT>
+     <SCRTEXT_S>ID-ktg.</SCRTEXT_S>
+     <SCRTEXT_M>ID adressekategori</SCRTEXT_M>
+     <SCRTEXT_L>ID adressekategori</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Categoria do endereço da identidade</DDTEXT>
+     <REPTEXT>Ctg.ender.identid.</REPTEXT>
+     <SCRTEXT_S>Tipo ID</SCRTEXT_S>
+     <SCRTEXT_M>Ctg.ender.identid.</SCRTEXT_M>
+     <SCRTEXT_L>Ctg.ender.identid.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Typ adresy identity</DDTEXT>
+     <REPTEXT>Typ adresy identity</REPTEXT>
+     <SCRTEXT_S>Typ ID</SCRTEXT_S>
+     <SCRTEXT_M>Typ adresy identity</SCRTEXT_M>
+     <SCRTEXT_L>Typ adresy identity</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Тип адреса идентичности</DDTEXT>
+     <REPTEXT>Тип адреса идентич.</REPTEXT>
+     <SCRTEXT_S>Тип ид.</SCRTEXT_S>
+     <SCRTEXT_M>Тип адреса идентич.</SCRTEXT_M>
+     <SCRTEXT_L>Тип адреса идентич.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Tipo de dirección de la identidad</DDTEXT>
+     <REPTEXT>Tipo dir.identidad</REPTEXT>
+     <SCRTEXT_S>Tipo ID</SCRTEXT_S>
+     <SCRTEXT_M>Tipo dir.identidad</SCRTEXT_M>
+     <SCRTEXT_L>Tipo dir.identidad</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Kimlik adres tipi</DDTEXT>
+     <REPTEXT>Kimlik adres tipi</REPTEXT>
+     <SCRTEXT_S>Kmlk.tipi</SCRTEXT_S>
+     <SCRTEXT_M>Kimlik adres tipi</SCRTEXT_M>
+     <SCRTEXT_L>Kimlik adres tipi</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Identiteetin osoitetyyppi</DDTEXT>
+     <REPTEXT>Ident. osoitetyyppi</REPTEXT>
+     <SCRTEXT_S>Id. tyyppi</SCRTEXT_S>
+     <SCRTEXT_M>Ident. osoitetyyppi</SCRTEXT_M>
+     <SCRTEXT_L>Ident. osoitetyyppi</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Adresskategori för ID</DDTEXT>
+     <REPTEXT>Adresskateg. för ID</REPTEXT>
+     <SCRTEXT_S>AdrKtg ID</SCRTEXT_S>
+     <SCRTEXT_M>Adresskateg. för ID</SCRTEXT_M>
+     <SCRTEXT_L>Adresskateg. för ID</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Вид адрес на идентичност</DDTEXT>
+     <REPTEXT>Вид адр.идентичност</REPTEXT>
+     <SCRTEXT_S>Вид ИД</SCRTEXT_S>
+     <SCRTEXT_M>Вид адр.идентичност</SCRTEXT_M>
+     <SCRTEXT_L>Вид адр.идентичност</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Tip adrese identiteta</DDTEXT>
+     <REPTEXT>Tip adrese identit.</REPTEXT>
+     <SCRTEXT_S>Tip ID-a</SCRTEXT_S>
+     <SCRTEXT_M>Tip adrese identit.</SCRTEXT_M>
+     <SCRTEXT_L>Tip adrese identit.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Ұқсастықтың мекенжай типі</DDTEXT>
+     <REPTEXT>Ұқсстқң мекнжй типі</REPTEXT>
+     <SCRTEXT_S>ИК түрі</SCRTEXT_S>
+     <SCRTEXT_M>Ұқсстқң мекнжй типі</SCRTEXT_M>
+     <SCRTEXT_L>Ұқсстқң мекнжй типі</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,284 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_AS4DATE</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_AS4DATE</DOMNAME>
+    <HEADLEN>10</HEADLEN>
+    <SCRLEN2>18</SCRLEN2>
+    <SCRLEN3>18</SCRLEN3>
+    <DDTEXT>Last Changed On</DDTEXT>
+    <REPTEXT>Date</REPTEXT>
+    <SCRTEXT_M>Date</SCRTEXT_M>
+    <SCRTEXT_L>Date</SCRTEXT_L>
+    <AUTHCLASS>01</AUTHCLASS>
+    <DTELMASTER>E</DTELMASTER>
+    <DEFFDNAME>ÄNDERUNGSDATUM</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>上次更改日期</DDTEXT>
+     <REPTEXT>日期</REPTEXT>
+     <SCRTEXT_M>日期</SCRTEXT_M>
+     <SCRTEXT_L>日期</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>เปลี่ยนแปลงครั้งล่าสุดเมื่อ</DDTEXT>
+     <REPTEXT>วันที่</REPTEXT>
+     <SCRTEXT_M>วันที่</SCRTEXT_M>
+     <SCRTEXT_L>วันที่</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>최종변경일</DDTEXT>
+     <REPTEXT>일자</REPTEXT>
+     <SCRTEXT_M>일자</SCRTEXT_M>
+     <SCRTEXT_L>일자</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Ultima modificare pe</DDTEXT>
+     <REPTEXT>Dată</REPTEXT>
+     <SCRTEXT_M>Dată</SCRTEXT_M>
+     <SCRTEXT_L>Dată</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Datum zadnje spremembe</DDTEXT>
+     <REPTEXT>Datum</REPTEXT>
+     <SCRTEXT_M>Datum</SCRTEXT_M>
+     <SCRTEXT_L>Datum</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Datum zadnje promjene</DDTEXT>
+     <REPTEXT>Datum</REPTEXT>
+     <SCRTEXT_M>Datum</SCRTEXT_M>
+     <SCRTEXT_L>Datum</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Terakhir Diubah pada</DDTEXT>
+     <REPTEXT>Tarikh</REPTEXT>
+     <SCRTEXT_M>Tarikh</SCRTEXT_M>
+     <SCRTEXT_L>Tarikh</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Дата останньої зміни</DDTEXT>
+     <REPTEXT>Дата</REPTEXT>
+     <SCRTEXT_M>Дата</SCRTEXT_M>
+     <SCRTEXT_L>Дата</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>تاريخ آخر تغيير</DDTEXT>
+     <REPTEXT>تاريخ</REPTEXT>
+     <SCRTEXT_M>تاريخ</SCRTEXT_M>
+     <SCRTEXT_L>تاريخ</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>שונה לאחרונה בתאריך</DDTEXT>
+     <REPTEXT>תאריך</REPTEXT>
+     <SCRTEXT_M>תאריך</SCRTEXT_M>
+     <SCRTEXT_L>תאריך</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Datum poslední změny</DDTEXT>
+     <REPTEXT>Datum</REPTEXT>
+     <SCRTEXT_M>Datum</SCRTEXT_M>
+     <SCRTEXT_L>Datum</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Datum der letzten Änderung</DDTEXT>
+     <REPTEXT>Datum</REPTEXT>
+     <SCRTEXT_M>Datum</SCRTEXT_M>
+     <SCRTEXT_L>Datum</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Date de la dernière modification</DDTEXT>
+     <REPTEXT>Date</REPTEXT>
+     <SCRTEXT_M>Date</SCRTEXT_M>
+     <SCRTEXT_L>Date</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Ημερομηνία Τελευταίας Αλλαγής</DDTEXT>
+     <REPTEXT>Ημερομηνία</REPTEXT>
+     <SCRTEXT_M>Ημερομηνία</SCRTEXT_M>
+     <SCRTEXT_L>Ημερομηνία</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Utolsó módosítás dátuma</DDTEXT>
+     <REPTEXT>Dátum</REPTEXT>
+     <SCRTEXT_M>Dátum</SCRTEXT_M>
+     <SCRTEXT_L>Dátum</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Data dell&apos;ultima modifica</DDTEXT>
+     <REPTEXT>Data</REPTEXT>
+     <SCRTEXT_M>Data</SCRTEXT_M>
+     <SCRTEXT_L>Data</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>最終変更日付</DDTEXT>
+     <REPTEXT>日付</REPTEXT>
+     <SCRTEXT_M>日付</SCRTEXT_M>
+     <SCRTEXT_L>日付</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Dato for seneste ændring</DDTEXT>
+     <REPTEXT>Dato</REPTEXT>
+     <SCRTEXT_M>Dato</SCRTEXT_M>
+     <SCRTEXT_L>Dato</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Data ostatniej zmiany</DDTEXT>
+     <REPTEXT>Data</REPTEXT>
+     <SCRTEXT_M>Data</SCRTEXT_M>
+     <SCRTEXT_L>Data</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>最後更改日期</DDTEXT>
+     <REPTEXT>日期</REPTEXT>
+     <SCRTEXT_M>日期</SCRTEXT_M>
+     <SCRTEXT_L>日期</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Datum van laatste wijziging</DDTEXT>
+     <REPTEXT>Datum</REPTEXT>
+     <SCRTEXT_M>Datum</SCRTEXT_M>
+     <SCRTEXT_L>Datum</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Siste endringsdato</DDTEXT>
+     <REPTEXT>Dato</REPTEXT>
+     <SCRTEXT_M>Dato</SCRTEXT_M>
+     <SCRTEXT_L>Dato</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Data da última modificação</DDTEXT>
+     <REPTEXT>Data</REPTEXT>
+     <SCRTEXT_M>Data</SCRTEXT_M>
+     <SCRTEXT_L>Data</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Dátum poslednej zmeny</DDTEXT>
+     <REPTEXT>Dátum</REPTEXT>
+     <SCRTEXT_M>Dátum</SCRTEXT_M>
+     <SCRTEXT_L>Dátum</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Дата последнего изменения</DDTEXT>
+     <REPTEXT>Дата</REPTEXT>
+     <SCRTEXT_M>Дата</SCRTEXT_M>
+     <SCRTEXT_L>Дата</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Fecha de la última modificación</DDTEXT>
+     <REPTEXT>Fecha</REPTEXT>
+     <SCRTEXT_M>Fecha</SCRTEXT_M>
+     <SCRTEXT_L>Fecha</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Son değişiklik tarihi</DDTEXT>
+     <REPTEXT>Tarih</REPTEXT>
+     <SCRTEXT_M>Tarih</SCRTEXT_M>
+     <SCRTEXT_L>Tarih</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Viimeisen muutoksen päivämäärä</DDTEXT>
+     <REPTEXT>Päivämäärä</REPTEXT>
+     <SCRTEXT_M>Päivämäärä</SCRTEXT_M>
+     <SCRTEXT_L>Päivämäärä</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Datum för senaste ändring</DDTEXT>
+     <REPTEXT>Datum</REPTEXT>
+     <SCRTEXT_M>Datum</SCRTEXT_M>
+     <SCRTEXT_L>Datum</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Дата на последна промяна</DDTEXT>
+     <REPTEXT>Дата</REPTEXT>
+     <SCRTEXT_M>Дата</SCRTEXT_M>
+     <SCRTEXT_L>Дата</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Poslednji put promenjeno</DDTEXT>
+     <REPTEXT>Datum</REPTEXT>
+     <SCRTEXT_M>Datum</SCRTEXT_M>
+     <SCRTEXT_L>Datum</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Соңғы өзгертілген күні</DDTEXT>
+     <REPTEXT>Күні</REPTEXT>
+     <SCRTEXT_M>Күні</SCRTEXT_M>
+     <SCRTEXT_L>Күні</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

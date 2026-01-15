@@ -1,0 +1,318 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_SUIDTECHDESC</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_SUIDTECHDESC</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>43</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Description of the Technical User Account</DDTEXT>
+    <REPTEXT>Description of the Technical User Account</REPTEXT>
+    <SCRTEXT_S>Text</SCRTEXT_S>
+    <SCRTEXT_M>Description</SCRTEXT_M>
+    <SCRTEXT_L>Description</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <DEFFDNAME>TECHDESC</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>业务用户描述</DDTEXT>
+     <REPTEXT>业务用户描述</REPTEXT>
+     <SCRTEXT_S>文本</SCRTEXT_S>
+     <SCRTEXT_M>描述</SCRTEXT_M>
+     <SCRTEXT_L>描述</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>คำอธิบายบัญชีผู้ใช้ทางเทคนิค</DDTEXT>
+     <REPTEXT>คำอธิบายบัญชีผู้ใช้ทางเทคนิค</REPTEXT>
+     <SCRTEXT_S>ข้อความ</SCRTEXT_S>
+     <SCRTEXT_M>คำอธิบาย</SCRTEXT_M>
+     <SCRTEXT_L>คำอธิบาย</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>고급 사용자 계정 내역</DDTEXT>
+     <REPTEXT>고급 사용자 계정 내역</REPTEXT>
+     <SCRTEXT_S>텍스트</SCRTEXT_S>
+     <SCRTEXT_M>내역</SCRTEXT_M>
+     <SCRTEXT_L>내역</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Descriere cont utilizator tehnic</DDTEXT>
+     <REPTEXT>Descriere cont utilizator tehnic</REPTEXT>
+     <SCRTEXT_S>Text</SCRTEXT_S>
+     <SCRTEXT_M>Descriere</SCRTEXT_M>
+     <SCRTEXT_L>Descriere</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Opis tehničnega konta uporabnika</DDTEXT>
+     <REPTEXT>Opis tehničnega konta uporabnika</REPTEXT>
+     <SCRTEXT_S>Tekst</SCRTEXT_S>
+     <SCRTEXT_M>Opis</SCRTEXT_M>
+     <SCRTEXT_L>Opis</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Opis računa tehničkog korisnika</DDTEXT>
+     <REPTEXT>Opis računa tehničkog korisnika</REPTEXT>
+     <SCRTEXT_S>Tekst</SCRTEXT_S>
+     <SCRTEXT_M>Opis</SCRTEXT_M>
+     <SCRTEXT_L>Opis</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Perihalan Akaun Pengguna Teknikal</DDTEXT>
+     <REPTEXT>Perihalan Akaun Pengguna Teknikal</REPTEXT>
+     <SCRTEXT_S>Teks</SCRTEXT_S>
+     <SCRTEXT_M>Perihalan</SCRTEXT_M>
+     <SCRTEXT_L>Perihalan</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Опис технічного користувацького рахунку</DDTEXT>
+     <REPTEXT>Опис технічного користувацького рахунку</REPTEXT>
+     <SCRTEXT_S>Текст</SCRTEXT_S>
+     <SCRTEXT_M>Опис</SCRTEXT_M>
+     <SCRTEXT_L>Опис</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>وصف لحساب المستخدم التقني</DDTEXT>
+     <REPTEXT>وصف لحساب المستخدم التقني</REPTEXT>
+     <SCRTEXT_S>نص</SCRTEXT_S>
+     <SCRTEXT_M>الوصف</SCRTEXT_M>
+     <SCRTEXT_L>الوصف</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>תיאור של חשבון המשתמש הטכני</DDTEXT>
+     <REPTEXT>תיאור של חשבון המשתמש הטכני</REPTEXT>
+     <SCRTEXT_S>טקסט</SCRTEXT_S>
+     <SCRTEXT_M>תיאור</SCRTEXT_M>
+     <SCRTEXT_L>תיאור</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Popis technického účtu uživatele</DDTEXT>
+     <REPTEXT>Popis technického účtu uživatele</REPTEXT>
+     <SCRTEXT_S>Text</SCRTEXT_S>
+     <SCRTEXT_M>Popis</SCRTEXT_M>
+     <SCRTEXT_L>Popis</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Beschreibung des technischen Benutzerkontos</DDTEXT>
+     <REPTEXT>Beschreibung des technischen Benutzerkontos</REPTEXT>
+     <SCRTEXT_S>Text</SCRTEXT_S>
+     <SCRTEXT_M>Beschreibung</SCRTEXT_M>
+     <SCRTEXT_L>Beschreibung</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Description du compte utilisateur technique</DDTEXT>
+     <REPTEXT>Description du compte utilisateur technique</REPTEXT>
+     <SCRTEXT_S>Texte</SCRTEXT_S>
+     <SCRTEXT_M>Description</SCRTEXT_M>
+     <SCRTEXT_L>Description</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Περιγραφή Τεχνικού Λογαριασμού Χρήστη</DDTEXT>
+     <REPTEXT>Περιγραφή Τεχνικού Λογαριασμού Χρήστη</REPTEXT>
+     <SCRTEXT_S>Κείμ.</SCRTEXT_S>
+     <SCRTEXT_M>Περιγραφή</SCRTEXT_M>
+     <SCRTEXT_L>Περιγραφή</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Műszaki felhasználói fiók leírása</DDTEXT>
+     <REPTEXT>Műszaki felhasználói fiók leírása</REPTEXT>
+     <SCRTEXT_S>Szöveg</SCRTEXT_S>
+     <SCRTEXT_M>Leírás</SCRTEXT_M>
+     <SCRTEXT_L>Leírás</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Descrizione del conto utente tecnico</DDTEXT>
+     <REPTEXT>Descrizione del conto utente tecnico</REPTEXT>
+     <SCRTEXT_S>Testo</SCRTEXT_S>
+     <SCRTEXT_M>Descrizione</SCRTEXT_M>
+     <SCRTEXT_L>Descrizione</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>テクニカルユーザアカウントの内容説明</DDTEXT>
+     <REPTEXT>テクニカルユーザアカウントの内容説明</REPTEXT>
+     <SCRTEXT_S>内容説明</SCRTEXT_S>
+     <SCRTEXT_M>内容説明</SCRTEXT_M>
+     <SCRTEXT_L>内容説明</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Beskrivelse af tekniske brugerkonti</DDTEXT>
+     <REPTEXT>Beskrivelse af tekniske brugerkonti</REPTEXT>
+     <SCRTEXT_S>Tekst</SCRTEXT_S>
+     <SCRTEXT_M>Beskrivelse</SCRTEXT_M>
+     <SCRTEXT_L>Beskrivelse</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Opis technicznego konta użytkownika</DDTEXT>
+     <REPTEXT>Opis technicznego konta użytkownika</REPTEXT>
+     <SCRTEXT_S>Tekst</SCRTEXT_S>
+     <SCRTEXT_M>Opis</SCRTEXT_M>
+     <SCRTEXT_L>Opis</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>技術使用者帳戶的說明</DDTEXT>
+     <REPTEXT>技術使用者帳戶的說明</REPTEXT>
+     <SCRTEXT_S>內文</SCRTEXT_S>
+     <SCRTEXT_M>說明</SCRTEXT_M>
+     <SCRTEXT_L>說明</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Omschrijving technische gebruikersaccount</DDTEXT>
+     <REPTEXT>Omschrijving technische gebruikersaccount</REPTEXT>
+     <SCRTEXT_S>Tekst</SCRTEXT_S>
+     <SCRTEXT_M>Omschrijving</SCRTEXT_M>
+     <SCRTEXT_L>Omschrijving</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Beskrivelse av teknisk brukerkonto</DDTEXT>
+     <REPTEXT>Beskrivelse av teknisk brukerkonto</REPTEXT>
+     <SCRTEXT_S>Tekst</SCRTEXT_S>
+     <SCRTEXT_M>Beskrivelse</SCRTEXT_M>
+     <SCRTEXT_L>Beskrivelse</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Descrição da conta de usuário técnica</DDTEXT>
+     <REPTEXT>Descrição da conta de usuário técnica</REPTEXT>
+     <SCRTEXT_S>Texto</SCRTEXT_S>
+     <SCRTEXT_M>Descrição</SCRTEXT_M>
+     <SCRTEXT_L>Descrição</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Popis technického konta užívateľa</DDTEXT>
+     <REPTEXT>Popis technického konta užívateľa</REPTEXT>
+     <SCRTEXT_S>Text</SCRTEXT_S>
+     <SCRTEXT_M>Popis</SCRTEXT_M>
+     <SCRTEXT_L>Popis</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Описание технической учетной записи пользователя</DDTEXT>
+     <REPTEXT>Описание техн. учетной записи пользователя</REPTEXT>
+     <SCRTEXT_S>Текст</SCRTEXT_S>
+     <SCRTEXT_M>Описание</SCRTEXT_M>
+     <SCRTEXT_L>Описание</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Descripción de la cuenta técnica de usuario</DDTEXT>
+     <REPTEXT>Descripción de la cuenta técnica de usuario</REPTEXT>
+     <SCRTEXT_S>Texto</SCRTEXT_S>
+     <SCRTEXT_M>Descripción</SCRTEXT_M>
+     <SCRTEXT_L>Descripción</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Teknik kullanıcı hesabı tanımı</DDTEXT>
+     <REPTEXT>Teknik kullanıcı hesabı tanımı</REPTEXT>
+     <SCRTEXT_S>Metin</SCRTEXT_S>
+     <SCRTEXT_M>Tanım</SCRTEXT_M>
+     <SCRTEXT_L>Tanım</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Teknisen käyttäjätilin kuvaus</DDTEXT>
+     <REPTEXT>Teknisen käyttäjätilin kuvaus</REPTEXT>
+     <SCRTEXT_S>Teksti</SCRTEXT_S>
+     <SCRTEXT_M>Kuvaus</SCRTEXT_M>
+     <SCRTEXT_L>Kuvaus</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Beskrivning av det tekniska användarkontot</DDTEXT>
+     <REPTEXT>Beskrivning av det tekniska användarkontot</REPTEXT>
+     <SCRTEXT_S>Text</SCRTEXT_S>
+     <SCRTEXT_M>Beskrivning</SCRTEXT_M>
+     <SCRTEXT_L>Beskrivning</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Описание на техническа сметка на потребител</DDTEXT>
+     <REPTEXT>Описание на техническа сметка на потребител</REPTEXT>
+     <SCRTEXT_S>Текст</SCRTEXT_S>
+     <SCRTEXT_M>Описание</SCRTEXT_M>
+     <SCRTEXT_L>Описание</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Opis tehničkog računa korisnika</DDTEXT>
+     <REPTEXT>Opis tehničkog računa korisnika</REPTEXT>
+     <SCRTEXT_S>Tekst</SCRTEXT_S>
+     <SCRTEXT_M>Opis</SCRTEXT_M>
+     <SCRTEXT_L>Opis</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Техникалық пайдаланушы тіркелгісінің сипаттамасы</DDTEXT>
+     <REPTEXT>Техн. пайдаланушы тіркелгісінің сипаттамасы</REPTEXT>
+     <SCRTEXT_S>Мәтін</SCRTEXT_S>
+     <SCRTEXT_M>Сипаттама</SCRTEXT_M>
+     <SCRTEXT_L>Сипаттама</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

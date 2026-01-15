@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_NRSOBJNAM</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_DDOBJNAME</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>30</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>20</SCRLEN2>
+    <SCRLEN3>30</SCRLEN3>
+    <DDTEXT>Subobject data element</DDTEXT>
+    <REPTEXT>Subobject data element</REPTEXT>
+    <SCRTEXT_S>Sobj.datel</SCRTEXT_S>
+    <SCRTEXT_M>Subobj. data element</SCRTEXT_M>
+    <SCRTEXT_L>Subobject data element</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>子对象数据元素</DDTEXT>
+     <REPTEXT>子对象数据元素</REPTEXT>
+     <SCRTEXT_S>子数据元素</SCRTEXT_S>
+     <SCRTEXT_M>子对象数据元素</SCRTEXT_M>
+     <SCRTEXT_L>子对象数据元素</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>องค์ประกอบข้อมูลของออบเจคย่อย</DDTEXT>
+     <REPTEXT>องค์ประกอบข้อมูลของออบเจคย่อย</REPTEXT>
+     <SCRTEXT_S>อปก.ขม.</SCRTEXT_S>
+     <SCRTEXT_M>องค์ประกอบข้อมูล</SCRTEXT_M>
+     <SCRTEXT_L>องค์ประกอบข้อมูลของออบเจคย่อย</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>하위 오브젝트 데이터 요소</DDTEXT>
+     <REPTEXT>하위 오브젝트 데이터 요소</REPTEXT>
+     <SCRTEXT_S>Sobj.datel</SCRTEXT_S>
+     <SCRTEXT_M>Subobj. data element</SCRTEXT_M>
+     <SCRTEXT_L>하위 오브젝트 데이터 요소</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Element de date pt. subobiect</DDTEXT>
+     <REPTEXT>Element de date pt. subobiect</REPTEXT>
+     <SCRTEXT_S>ElDateSubO</SCRTEXT_S>
+     <SCRTEXT_M>Elem.date subobiect</SCRTEXT_M>
+     <SCRTEXT_L>Element de date pt. subobiect</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Podatkovni element podobjekta</DDTEXT>
+     <REPTEXT>Podatkovni element podobjekta</REPTEXT>
+     <SCRTEXT_S>PodElemPod</SCRTEXT_S>
+     <SCRTEXT_M>Pod.elem.podobjekta</SCRTEXT_M>
+     <SCRTEXT_L>Podatkovni element podobjekta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Element podataka podobjekta</DDTEXT>
+     <REPTEXT>Element podataka podobjekta</REPTEXT>
+     <SCRTEXT_S>Elem. pod.</SCRTEXT_S>
+     <SCRTEXT_M>El. podataka podobj.</SCRTEXT_M>
+     <SCRTEXT_L>Element podataka podobjekta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Elemen data subobjek</DDTEXT>
+     <REPTEXT>Elemen data subobjek</REPTEXT>
+     <SCRTEXT_S>Un.tr.sbob</SCRTEXT_S>
+     <SCRTEXT_M>Elemen data subobjek</SCRTEXT_M>
+     <SCRTEXT_L>Elemen data subobjek</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Елемент даних підоб&apos;єкта</DDTEXT>
+     <REPTEXT>Елемент даних підоб&apos;єкта</REPTEXT>
+     <SCRTEXT_S>ЕлДанПідоб</SCRTEXT_S>
+     <SCRTEXT_M>Елем.дан.підоб&apos;єкта</SCRTEXT_M>
+     <SCRTEXT_L>Елемент даних підоб&apos;єкта</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>عنصر بيانات الكائن الفرعي</DDTEXT>
+     <REPTEXT>عنصر بيانات الكائن الفرعي</REPTEXT>
+     <SCRTEXT_S>Sobj.datel</SCRTEXT_S>
+     <SCRTEXT_M>عنصربيانات كائن فرعي</SCRTEXT_M>
+     <SCRTEXT_L>عنصر بيانات الكائن الفرعي</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>אלמנט נתונים של תת אובייקט</DDTEXT>
+     <REPTEXT>אלמנט נתונים של תת אובייקט</REPTEXT>
+     <SCRTEXT_S>אל.נת.ל.מ.</SCRTEXT_S>
+     <SCRTEXT_M>אלמ.נתונ. לתת-אוביי.</SCRTEXT_M>
+     <SCRTEXT_L>אלמנט נתונים של תת אובייקט</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Datový prvek podobjektu</DDTEXT>
+     <REPTEXT>Datový prvek podobjektu</REPTEXT>
+     <SCRTEXT_S>DatPrvPobj</SCRTEXT_S>
+     <SCRTEXT_M>Datový prvek podobj.</SCRTEXT_M>
+     <SCRTEXT_L>Datový prvek podobjektu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Datenelement des Unterobjekts</DDTEXT>
+     <REPTEXT>Datenelement Unterobjekt</REPTEXT>
+     <SCRTEXT_S>Dtel. Uobj</SCRTEXT_S>
+     <SCRTEXT_M>Dtel. Unterobjekt</SCRTEXT_M>
+     <SCRTEXT_L>Datenelement Unterobjekt</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Elément de données du sous-élément</DDTEXT>
+     <REPTEXT>Elt données sous-objet</REPTEXT>
+     <SCRTEXT_S>ED ss-obj.</SCRTEXT_S>
+     <SCRTEXT_M>Elt D. sous-objet</SCRTEXT_M>
+     <SCRTEXT_L>Elt données sous-objet</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Στοιχείο δεδομ.υποαντικειμένου</DDTEXT>
+     <REPTEXT>Στοιχείο δεδομ.υποαντικειμένου</REPTEXT>
+     <SCRTEXT_S>Sobj.datel</SCRTEXT_S>
+     <SCRTEXT_M>Στοιχ.δεδ.υποαντικ.</SCRTEXT_M>
+     <SCRTEXT_L>Στοιχείο δεδομ.υποαντικειμένου</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Alobjektum adateleme</DDTEXT>
+     <REPTEXT>Alobjektum adateleme</REPTEXT>
+     <SCRTEXT_S>Alobj.a.el</SCRTEXT_S>
+     <SCRTEXT_M>Alobj. adateleme</SCRTEXT_M>
+     <SCRTEXT_L>Alobjektum adateleme</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Elemento dati del sottooggetto</DDTEXT>
+     <REPTEXT>Elemento dati sottooggetto</REPTEXT>
+     <SCRTEXT_S>El.d.sotog</SCRTEXT_S>
+     <SCRTEXT_M>El.dati sottooggetto</SCRTEXT_M>
+     <SCRTEXT_L>Elemento dati sottooggetto</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>サブオブジェクトデータエレメント</DDTEXT>
+     <REPTEXT>Subobject データエレメント</REPTEXT>
+     <SCRTEXT_S>Sobj.Datel</SCRTEXT_S>
+     <SCRTEXT_M>Subobj. Data Element</SCRTEXT_M>
+     <SCRTEXT_L>Subobject データエレメント</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Dataelement for underobjekt</DDTEXT>
+     <REPTEXT>Dataelement underobjekt</REPTEXT>
+     <SCRTEXT_S>DE UObjekt</SCRTEXT_S>
+     <SCRTEXT_M>DE underobjekt</SCRTEXT_M>
+     <SCRTEXT_L>Dataelement underobjekt</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Element danych podobiektu</DDTEXT>
+     <REPTEXT>Element danych podobiektu</REPTEXT>
+     <SCRTEXT_S>ElDan. POb</SCRTEXT_S>
+     <SCRTEXT_M>El.danych podobiektu</SCRTEXT_M>
+     <SCRTEXT_L>Element danych podobiektu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>子物件資料元件</DDTEXT>
+     <REPTEXT>子物件資料元件</REPTEXT>
+     <SCRTEXT_S>Sobj.datel</SCRTEXT_S>
+     <SCRTEXT_M>子物件資料元件</SCRTEXT_M>
+     <SCRTEXT_L>子物件資料元件</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Gegevenselement van subobject</DDTEXT>
+     <REPTEXT>Gegevenselement subobject</REPTEXT>
+     <SCRTEXT_S>GE-subobj.</SCRTEXT_S>
+     <SCRTEXT_M>Geg.elem.subobject</SCRTEXT_M>
+     <SCRTEXT_L>Gegevenselement subobject</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Dataelement for underobjektet</DDTEXT>
+     <REPTEXT>Dataelement for underobjekt</REPTEXT>
+     <SCRTEXT_S>DE for UO</SCRTEXT_S>
+     <SCRTEXT_M>Dataelem. underobj.</SCRTEXT_M>
+     <SCRTEXT_L>Dataelement for underobjekt</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Elemento de dados do subobjeto</DDTEXT>
+     <REPTEXT>Elemento dados subobjeto</REPTEXT>
+     <SCRTEXT_S>ElDad SObj</SCRTEXT_S>
+     <SCRTEXT_M>Elem.dados subobjeto</SCRTEXT_M>
+     <SCRTEXT_L>Elemento dados subobjeto</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Dátový prvok podobjektu</DDTEXT>
+     <REPTEXT>Dátový prvok podobjektu</REPTEXT>
+     <SCRTEXT_S>DátPrvPobj</SCRTEXT_S>
+     <SCRTEXT_M>Dátový prvok podobj.</SCRTEXT_M>
+     <SCRTEXT_L>Dátový prvok podobjektu</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Элемент данных подобъекта</DDTEXT>
+     <REPTEXT>Элемент данных подобъекта</REPTEXT>
+     <SCRTEXT_S>ЭДПодобъек</SCRTEXT_S>
+     <SCRTEXT_M>ЭД подобъекта</SCRTEXT_M>
+     <SCRTEXT_L>Элемент данных подобъекта</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Elemento de datos de un objeto inferior</DDTEXT>
+     <REPTEXT>Elemento datos objeto inferior</REPTEXT>
+     <SCRTEXT_S>EDat ObjIn</SCRTEXT_S>
+     <SCRTEXT_M>Elem.datos obj.inf.</SCRTEXT_M>
+     <SCRTEXT_L>Elemento datos objeto inferior</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Alt nesnenin veri öğesi</DDTEXT>
+     <REPTEXT>Alt nesnenin veri öğesi</REPTEXT>
+     <SCRTEXT_S>AlNsnVrÖğe</SCRTEXT_S>
+     <SCRTEXT_M>Alt nsn. veri öğesi</SCRTEXT_M>
+     <SCRTEXT_L>Alt nesnenin veri öğesi</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Aliobjektin tietoalkio</DDTEXT>
+     <REPTEXT>Aliobjektin tietoalkio</REPTEXT>
+     <SCRTEXT_S>AliobjTAlk</SCRTEXT_S>
+     <SCRTEXT_M>Aliobj. tietoalkio</SCRTEXT_M>
+     <SCRTEXT_L>Aliobjektin tietoalkio</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Dataelement till underordnat objekt</DDTEXT>
+     <REPTEXT>Dataelement underordnat objekt</REPTEXT>
+     <SCRTEXT_S>DaEl. UObj</SCRTEXT_S>
+     <SCRTEXT_M>DaEl. underobjekt</SCRTEXT_M>
+     <SCRTEXT_L>Dataelement underordnat objekt</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Елемент на данни на подобект</DDTEXT>
+     <REPTEXT>Елемент на данни на подобект</REPTEXT>
+     <SCRTEXT_S>ЕлДанПодоб</SCRTEXT_S>
+     <SCRTEXT_M>Елем.данни подобект</SCRTEXT_M>
+     <SCRTEXT_L>Елемент на данни на подобект</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Podatkovni element podobjekta</DDTEXT>
+     <REPTEXT>Podatkovni element podobjekta</REPTEXT>
+     <SCRTEXT_S>PodElPodob</SCRTEXT_S>
+     <SCRTEXT_M>PodElPodob</SCRTEXT_M>
+     <SCRTEXT_L>Podatkovni element podobjekta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Ішкі нысанның дерек элементі</DDTEXT>
+     <REPTEXT>Ішкі нысанның дерек элементі</REPTEXT>
+     <SCRTEXT_S>ІшНысДерЭл</SCRTEXT_S>
+     <SCRTEXT_M>Ішкі нысан. дер. эл.</SCRTEXT_M>
+     <SCRTEXT_L>Ішкі нысанның дерек элементі</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

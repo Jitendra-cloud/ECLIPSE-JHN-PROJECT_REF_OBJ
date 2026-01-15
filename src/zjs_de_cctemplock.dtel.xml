@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_CCTEMPLOCK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_X</DOMNAME>
+    <HEADLEN>08</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>18</SCRLEN2>
+    <SCRLEN3>40</SCRLEN3>
+    <DDTEXT>Client control: Indicator that client is temporarily locked</DDTEXT>
+    <REPTEXT>TempLock</REPTEXT>
+    <SCRTEXT_S>Temp. lock</SCRTEXT_S>
+    <SCRTEXT_M>Temporarily locked</SCRTEXT_M>
+    <SCRTEXT_L>Locked due to client copy</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>客户控制：客户暂时锁定的指示器</DDTEXT>
+     <REPTEXT>临时目录</REPTEXT>
+     <SCRTEXT_S>临时目录</SCRTEXT_S>
+     <SCRTEXT_M>临时锁定</SCRTEXT_M>
+     <SCRTEXT_L>由于客户端复制而锁定</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>클라이언트제어: 클라이언트 임시잠금 지시자</DDTEXT>
+     <REPTEXT>임시잠금</REPTEXT>
+     <SCRTEXT_S>임시잠금</SCRTEXT_S>
+     <SCRTEXT_M>임시 잠금</SCRTEXT_M>
+     <SCRTEXT_L>클라이언트 복사로 인해 잠겼습니다.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Client control: Znak, že je klient v současnoti blokován</DDTEXT>
+     <REPTEXT>TempLock</REPTEXT>
+     <SCRTEXT_S>TempLock</SCRTEXT_S>
+     <SCRTEXT_M>dočasně blokován</SCRTEXT_M>
+     <SCRTEXT_L>Zablokováno vlivem kopírování klienta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Client Control: Kennzeichen, daß Mandant derzeit gesperrt</DDTEXT>
+     <REPTEXT>TempLock</REPTEXT>
+     <SCRTEXT_S>TempLock</SCRTEXT_S>
+     <SCRTEXT_M>temporär gesperrt</SCRTEXT_M>
+     <SCRTEXT_L>Wegen Mandantenkopie gesperrt</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Client Control : code mandant bloqué actuellement</DDTEXT>
+     <REPTEXT>Bloc.tmp</REPTEXT>
+     <SCRTEXT_S>BlocTemp.</SCRTEXT_S>
+     <SCRTEXT_M>Blocage temporaire</SCRTEXT_M>
+     <SCRTEXT_L>Bloqué en raison de copie mandant</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Client Control: kód: mandant jelenleg zárolva</DDTEXT>
+     <REPTEXT>TempLock</REPTEXT>
+     <SCRTEXT_S>TempLock</SCRTEXT_S>
+     <SCRTEXT_M>Ideigl. zárolva</SCRTEXT_M>
+     <SCRTEXT_L>Mandantmásolás miatt zárolva</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Client Control: codice &apos;Mandante attualmente bloccato&apos;</DDTEXT>
+     <REPTEXT>TempLock</REPTEXT>
+     <SCRTEXT_S>TempLock</SCRTEXT_S>
+     <SCRTEXT_M>Provvis. bloccato</SCRTEXT_M>
+     <SCRTEXT_L>Attualm. bloccato per copia mandante</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>クライアント制御: クライアントの一時ロックを示す区分</DDTEXT>
+     <REPTEXT>TempLock</REPTEXT>
+     <SCRTEXT_S>一時ロック</SCRTEXT_S>
+     <SCRTEXT_M>一時ロック</SCRTEXT_M>
+     <SCRTEXT_L>クライアントコピーのためロック済</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Sterowanie mandantem: wskaźnik zablokowania mandanta</DDTEXT>
+     <REPTEXT>BlTymcz</REPTEXT>
+     <SCRTEXT_S>BlTymcz</SCRTEXT_S>
+     <SCRTEXT_M>Zablok. tymczasowo</SCRTEXT_M>
+     <SCRTEXT_L>Zablokowany z powodu kopiowania mandanta</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Client Control: teken dat mandant moment. is geblokkeerd</DDTEXT>
+     <REPTEXT>TempLock</REPTEXT>
+     <SCRTEXT_S>TempLock</SCRTEXT_S>
+     <SCRTEXT_M>Tijdelijk geblokk.</SCRTEXT_M>
+     <SCRTEXT_L>Vanwege mandantkopie geblokkeerd</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Client control: código, que mandante atualmente bloqueado</DDTEXT>
+     <REPTEXT>TempLock</REPTEXT>
+     <SCRTEXT_S>TempLock</SCRTEXT_S>
+     <SCRTEXT_M>Bloqueado tempor.</SCRTEXT_M>
+     <SCRTEXT_L>Bloqueado devido a cópia de mandantes</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Client control: Znak momentálneho blokovania klienta</DDTEXT>
+     <REPTEXT>TempLock</REPTEXT>
+     <SCRTEXT_S>TempLock</SCRTEXT_S>
+     <SCRTEXT_M>dočasne blokovaný</SCRTEXT_M>
+     <SCRTEXT_L>Kvôli kópii klienta blokované</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>ПроверкМандант: индикатор блокировки манданта в данный ммнт.</DDTEXT>
+     <REPTEXT>ВремБлок</REPTEXT>
+     <SCRTEXT_S>ВремБлок</SCRTEXT_S>
+     <SCRTEXT_M>временно блокир.</SCRTEXT_M>
+     <SCRTEXT_L>Блокировано из-за копир. манданта</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Control mand.: indica, que mandante está bloqueado actualm.</DDTEXT>
+     <REPTEXT>BloqTemp</REPTEXT>
+     <SCRTEXT_S>Bloq.temp.</SCRTEXT_S>
+     <SCRTEXT_M>bloqueado temporal</SCRTEXT_M>
+     <SCRTEXT_L>Bloqueado debido a copia de mandante</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

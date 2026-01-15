@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_DTFLG</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_XFELD</DOMNAME>
+    <HEADLEN>08</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>26</SCRLEN3>
+    <DDTEXT>Valid-from date can be changed</DDTEXT>
+    <REPTEXT>Date chg</REPTEXT>
+    <SCRTEXT_S>Date chg</SCRTEXT_S>
+    <SCRTEXT_M>Valid-from chg</SCRTEXT_M>
+    <SCRTEXT_L>Valid-from date modifiable</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>2</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>4</LANGU>
+    <LANGU>5</LANGU>
+    <LANGU>6</LANGU>
+    <LANGU>7</LANGU>
+    <LANGU>8</LANGU>
+    <LANGU>A</LANGU>
+    <LANGU>B</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>G</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>K</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>O</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+    <LANGU>T</LANGU>
+    <LANGU>U</LANGU>
+    <LANGU>V</LANGU>
+    <LANGU>W</LANGU>
+    <LANGU>d</LANGU>
+    <LANGU>뱋</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>开始生效日期可以更改</DDTEXT>
+     <REPTEXT>日期更改</REPTEXT>
+     <SCRTEXT_S>日期更改</SCRTEXT_S>
+     <SCRTEXT_M>生效日更改</SCRTEXT_M>
+     <SCRTEXT_L>有效起始日期可修改</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>2</DDLANGUAGE>
+     <DDTEXT>วันที่เริ่มมีผลใช้สามารถที่จะเปลี่ยนแปลงได้</DDTEXT>
+     <REPTEXT>Date chg</REPTEXT>
+     <SCRTEXT_S>Date chg</SCRTEXT_S>
+     <SCRTEXT_M>เปลี่ยนวันมีผล</SCRTEXT_M>
+     <SCRTEXT_L>Valid-from date modifiable</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>효력 시작일 변경 가능</DDTEXT>
+     <REPTEXT>일자변경</REPTEXT>
+     <SCRTEXT_S>일자 변경</SCRTEXT_S>
+     <SCRTEXT_M>효력시작일 변경</SCRTEXT_M>
+     <SCRTEXT_L>효력 시작일 수정 가능</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>4</DDLANGUAGE>
+     <DDTEXT>Dată început valabilitate poate fi modificată</DDTEXT>
+     <REPTEXT>ModDată</REPTEXT>
+     <SCRTEXT_S>ModDată</SCRTEXT_S>
+     <SCRTEXT_M>Modif.înc.valab</SCRTEXT_M>
+     <SCRTEXT_L>Dată ÎncepVal.modificabilă</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>5</DDLANGUAGE>
+     <DDTEXT>Veljavno od datuma se lahko spremeni</DDTEXT>
+     <REPTEXT>SpremDat</REPTEXT>
+     <SCRTEXT_S>SpremDatum</SCRTEXT_S>
+     <SCRTEXT_M>Spr.veljavno od</SCRTEXT_M>
+     <SCRTEXT_L>Sprem. veljavno od datuma</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>6</DDLANGUAGE>
+     <DDTEXT>Valjano-od datum može se promijeniti</DDTEXT>
+     <REPTEXT>Dat.pr.</REPTEXT>
+     <SCRTEXT_S>Dat. prom.</SCRTEXT_S>
+     <SCRTEXT_M>Valj.-od promj.</SCRTEXT_M>
+     <SCRTEXT_L>Dtm početka valj.preinačiv</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>7</DDLANGUAGE>
+     <DDTEXT>Tarikh mula sah boleh diubah</DDTEXT>
+     <REPTEXT>Tr bl ub</REPTEXT>
+     <SCRTEXT_S>Tr bl ub</SCRTEXT_S>
+     <SCRTEXT_M>Tr ml sh blh ub</SCRTEXT_M>
+     <SCRTEXT_L>Tarikh mula sah blh diubah</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>8</DDLANGUAGE>
+     <DDTEXT>Дату завершення дії можно змінити</DDTEXT>
+     <REPTEXT>Дата зм.</REPTEXT>
+     <SCRTEXT_S>Дата зм.</SCRTEXT_S>
+     <SCRTEXT_M>Зав.дії змінюв.</SCRTEXT_M>
+     <SCRTEXT_L>Дата початку дії змінювана</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>A</DDLANGUAGE>
+     <DDTEXT>يمكن تغيير تاريخ بداية الصلاحية</DDTEXT>
+     <REPTEXT>تغيير</REPTEXT>
+     <SCRTEXT_S>تغيير</SCRTEXT_S>
+     <SCRTEXT_M>تغيير التاريخ</SCRTEXT_M>
+     <SCRTEXT_L>تاريخ بدءصلاحيةقابل لتعديل</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>B</DDLANGUAGE>
+     <DDTEXT>תאריך תחילת תוקף ניתן לשינוי</DDTEXT>
+     <REPTEXT>תאר.שונה</REPTEXT>
+     <SCRTEXT_S>תאריך שונה</SCRTEXT_S>
+     <SCRTEXT_M>תחילת תוקף שנוי</SCRTEXT_M>
+     <SCRTEXT_L>תאריך תחי.תוקף ניתן לשינוי</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Datum platnosti od smí být změněn</DDTEXT>
+     <REPTEXT>DatLzZm</REPTEXT>
+     <SCRTEXT_S>DatLzeZmě</SCRTEXT_S>
+     <SCRTEXT_M>PlatíOd lze zm.</SCRTEXT_M>
+     <SCRTEXT_L>Datum platn.od lze změnit</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Gültig-ab-Datum darf geändert werden</DDTEXT>
+     <REPTEXT>Dat.änd.</REPTEXT>
+     <SCRTEXT_S>Dat. änd.</SCRTEXT_S>
+     <SCRTEXT_M>Gült.-ab änd.</SCRTEXT_M>
+     <SCRTEXT_L>Gültig-ab-Datum änderbar</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Date de début de validité pouvant être modifiée</DDTEXT>
+     <REPTEXT>D.modifb</REPTEXT>
+     <SCRTEXT_S>D.modifiab</SCRTEXT_S>
+     <SCRTEXT_M>Date modifiable</SCRTEXT_M>
+     <SCRTEXT_L>Date Déb.Val. modifiable</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>G</DDLANGUAGE>
+     <DDTEXT>Ημερομηνία εγκρίσεως μπορεί να αλλάξει</DDTEXT>
+     <REPTEXT>ΑλλαγΗμ.</REPTEXT>
+     <SCRTEXT_S>Αλλαγή Ημ.</SCRTEXT_S>
+     <SCRTEXT_M>Εγκυρη αλλαγή</SCRTEXT_M>
+     <SCRTEXT_L>Δυνατότ.αλλαγ.ημ/ν έναρξης</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Az érvényesség kezdő dátuma módosítható</DDTEXT>
+     <REPTEXT>Dát.mód.</REPTEXT>
+     <SCRTEXT_S>Dát.mód.</SCRTEXT_S>
+     <SCRTEXT_M>Érv.kezd.módos.</SCRTEXT_M>
+     <SCRTEXT_L>Érv.kezd.dátum módosítható</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Data di inizio validità modificabile</DDTEXT>
+     <REPTEXT>Mod.data</REPTEXT>
+     <SCRTEXT_S>Mod. data</SCRTEXT_S>
+     <SCRTEXT_M>In.val.modif.</SCRTEXT_M>
+     <SCRTEXT_L>Data in. val. modificabile</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>有効開始日変更可能</DDTEXT>
+     <REPTEXT>変更日</REPTEXT>
+     <SCRTEXT_S>変更日</SCRTEXT_S>
+     <SCRTEXT_M>有効開始日変更</SCRTEXT_M>
+     <SCRTEXT_L>有効開始日修正可能</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>K</DDLANGUAGE>
+     <DDTEXT>Gyldig-fra-dato kan ændres</DDTEXT>
+     <REPTEXT>Dat.ænd.</REPTEXT>
+     <SCRTEXT_S>Dat. ændr.</SCRTEXT_S>
+     <SCRTEXT_M>Gyldig-fra ænd.</SCRTEXT_M>
+     <SCRTEXT_L>Gyldig-fra-dato kan ændres</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Data początkowa ważności może zostać zmieniona</DDTEXT>
+     <REPTEXT>Zm. daty</REPTEXT>
+     <SCRTEXT_S>Zm. daty</SCRTEXT_S>
+     <SCRTEXT_M>Zm. &quot;Ważne od&quot;</SCRTEXT_M>
+     <SCRTEXT_L>Zmienna data &quot;Ważne od&quot;</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>可更改生效日期</DDTEXT>
+     <REPTEXT>日期更改</REPTEXT>
+     <SCRTEXT_S>日期更改</SCRTEXT_S>
+     <SCRTEXT_M>開始生效日更改</SCRTEXT_M>
+     <SCRTEXT_L>生效日期可修改</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Geldig-van-datum mag worden gewijzigd</DDTEXT>
+     <REPTEXT>Dat.wijz</REPTEXT>
+     <SCRTEXT_S>Dat.wijz.</SCRTEXT_S>
+     <SCRTEXT_M>Geld-van wijz.</SCRTEXT_M>
+     <SCRTEXT_L>Geldig-van-datum wijz.baar</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>O</DDLANGUAGE>
+     <DDTEXT>Gyldig-fra-dato kan endres</DDTEXT>
+     <REPTEXT>DtoEndr.</REPTEXT>
+     <SCRTEXT_S>Dato endr.</SCRTEXT_S>
+     <SCRTEXT_M>Gyld.-fra endr.</SCRTEXT_M>
+     <SCRTEXT_L>Gyldig-fra-dato kan endres</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Pode ser modificada data início validade</DDTEXT>
+     <REPTEXT>Mod.data</REPTEXT>
+     <SCRTEXT_S>Modif.data</SCRTEXT_S>
+     <SCRTEXT_M>Modif.válid.dsd</SCRTEXT_M>
+     <SCRTEXT_L>Data válid.dsd.modificável</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Dátum platnosti &apos;od&apos; môže byť zmenený</DDTEXT>
+     <REPTEXT>DátMožZm</REPTEXT>
+     <SCRTEXT_S>DátMožnZme</SCRTEXT_S>
+     <SCRTEXT_M>Plat.&apos;od&apos; zmen.</SCRTEXT_M>
+     <SCRTEXT_L>Dátum platn.&apos;od&apos;mož.zmeniť</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Возможно изменение даты начала действия</DDTEXT>
+     <REPTEXT>ИзмДаты</REPTEXT>
+     <SCRTEXT_S>ИзменДаты</SCRTEXT_S>
+     <SCRTEXT_M>ИзмДатыНачДейст</SCRTEXT_M>
+     <SCRTEXT_L>ВозмжИзменДатыНачалаДейств</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Se permite modificar &quot;fecha válido desde&quot;</DDTEXT>
+     <REPTEXT>ModFecha</REPTEXT>
+     <SCRTEXT_S>Mod. fecha</SCRTEXT_S>
+     <SCRTEXT_M>Modif.fecha dsd</SCRTEXT_M>
+     <SCRTEXT_L>Fecha inic.valid.modific.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>T</DDLANGUAGE>
+     <DDTEXT>Geçerlik başlangıç tarihi değiştirilebilir</DDTEXT>
+     <REPTEXT>Trh.dğşk</REPTEXT>
+     <SCRTEXT_S>Trh.dğşk</SCRTEXT_S>
+     <SCRTEXT_M>Gçrl.bşl.dğşk.</SCRTEXT_M>
+     <SCRTEXT_L>Gçrl.bşl.değiştirilebilir</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>U</DDLANGUAGE>
+     <DDTEXT>Voimassaolon alkua saa muuttaa</DDTEXT>
+     <REPTEXT>Muut.pvm</REPTEXT>
+     <SCRTEXT_S>Muutospvm</SCRTEXT_S>
+     <SCRTEXT_M>Voim:olomuutos</SCRTEXT_M>
+     <SCRTEXT_L>Voimassaolopvm muutettav.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>V</DDLANGUAGE>
+     <DDTEXT>Gäller-från-datum kan ändras</DDTEXT>
+     <REPTEXT>Dat.ändr</REPTEXT>
+     <SCRTEXT_S>Dat.ändr.</SCRTEXT_S>
+     <SCRTEXT_M>Gäller-fr.ändr.</SCRTEXT_M>
+     <SCRTEXT_L>Gäller-fr.-dat. kan ändras</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>W</DDLANGUAGE>
+     <DDTEXT>Началната дата на валидност може да бъде променена</DDTEXT>
+     <REPTEXT>ДатаПром</REPTEXT>
+     <SCRTEXT_S>ДатаПром</SCRTEXT_S>
+     <SCRTEXT_M>ПромНачДатаВал</SCRTEXT_M>
+     <SCRTEXT_L>Нач.дата валид.с възм.пром</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>d</DDLANGUAGE>
+     <DDTEXT>Datum početka validnosti se može promeniti</DDTEXT>
+     <REPTEXT>DatProm.</REPTEXT>
+     <SCRTEXT_S>DatProm.</SCRTEXT_S>
+     <SCRTEXT_M>DatPočValProm.</SCRTEXT_M>
+     <SCRTEXT_L>Dat.poč.val.se može prom.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>뱋</DDLANGUAGE>
+     <DDTEXT>Жарамдылықтың басталу күнін өзгертуге болады</DDTEXT>
+     <REPTEXT>Күн.өзг.</REPTEXT>
+     <SCRTEXT_S>Өзг. күні</SCRTEXT_S>
+     <SCRTEXT_M>ЖрмБастӨзг</SCRTEXT_M>
+     <SCRTEXT_L>Жар.баст. күнін өзг.бол.</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

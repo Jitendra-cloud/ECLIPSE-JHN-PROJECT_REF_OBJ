@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZJS_DE_SEOCLSNAME</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZJS_DO_SEOCLSNAME</DOMNAME>
+    <HEADLEN>30</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Object Type Name</DDTEXT>
+    <REPTEXT>Object Type Name</REPTEXT>
+    <SCRTEXT_S>Obj. Type</SCRTEXT_S>
+    <SCRTEXT_M>Type Name</SCRTEXT_M>
+    <SCRTEXT_L>Class/Interface</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>C</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>H</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>L</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>P</LANGU>
+    <LANGU>Q</LANGU>
+    <LANGU>R</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>对象类型名称</DDTEXT>
+     <REPTEXT>对象类型名称</REPTEXT>
+     <SCRTEXT_S>对象类型</SCRTEXT_S>
+     <SCRTEXT_M>类型名称</SCRTEXT_M>
+     <SCRTEXT_L>类/接口</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>오브젝트 유형 이름</DDTEXT>
+     <REPTEXT>오브젝트 유형 이름</REPTEXT>
+     <SCRTEXT_S>개체 유형</SCRTEXT_S>
+     <SCRTEXT_M>유형 이름</SCRTEXT_M>
+     <SCRTEXT_L>클래스/인터페이스</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>C</DDLANGUAGE>
+     <DDTEXT>Název typu objektu</DDTEXT>
+     <REPTEXT>Název typu objektu</REPTEXT>
+     <SCRTEXT_S>Typ obj.</SCRTEXT_S>
+     <SCRTEXT_M>NázTypuObjektu</SCRTEXT_M>
+     <SCRTEXT_L>Třída/interface</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Objekttypname</DDTEXT>
+     <REPTEXT>Objekttypname</REPTEXT>
+     <SCRTEXT_S>Objekttyp</SCRTEXT_S>
+     <SCRTEXT_M>Objekttypname</SCRTEXT_M>
+     <SCRTEXT_L>Klasse/Interface</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Nom de type d&apos;objet</DDTEXT>
+     <REPTEXT>Nom de type d&apos;objet</REPTEXT>
+     <SCRTEXT_S>Type objet</SCRTEXT_S>
+     <SCRTEXT_M>Nom type objet</SCRTEXT_M>
+     <SCRTEXT_L>Classe/Interface</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>H</DDLANGUAGE>
+     <DDTEXT>Objektumtípus neve</DDTEXT>
+     <REPTEXT>Objektumtípus neve</REPTEXT>
+     <SCRTEXT_S>Obj.típus</SCRTEXT_S>
+     <SCRTEXT_M>Obj.típus neve</SCRTEXT_M>
+     <SCRTEXT_L>Osztály/interfész</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Nome tipo ogg.</DDTEXT>
+     <REPTEXT>Nome tipo ogg.</REPTEXT>
+     <SCRTEXT_S>Tipo ogg.</SCRTEXT_S>
+     <SCRTEXT_M>Nome tipo ogg.</SCRTEXT_M>
+     <SCRTEXT_L>Classe/interface</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>オブジェクトタイプ名</DDTEXT>
+     <REPTEXT>オブジェクトタイプ名</REPTEXT>
+     <SCRTEXT_S>Obj.タイプ</SCRTEXT_S>
+     <SCRTEXT_M>タイプ名</SCRTEXT_M>
+     <SCRTEXT_L>クラス/Interface</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>L</DDLANGUAGE>
+     <DDTEXT>Nazwa typu obiektu</DDTEXT>
+     <REPTEXT>Nazwa typu obiektu</REPTEXT>
+     <SCRTEXT_S>Typ ob.</SCRTEXT_S>
+     <SCRTEXT_M>Nazwa typu ob.</SCRTEXT_M>
+     <SCRTEXT_L>Klasa/Interfejs</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Naam objecttype</DDTEXT>
+     <REPTEXT>Naam objecttype</REPTEXT>
+     <SCRTEXT_S>Objecttype</SCRTEXT_S>
+     <SCRTEXT_M>Naam objecttype</SCRTEXT_M>
+     <SCRTEXT_L>Klasse/interface</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>Nome de tipo de objeto</DDTEXT>
+     <REPTEXT>Nome de tipo de objeto</REPTEXT>
+     <SCRTEXT_S>Tp.objeto</SCRTEXT_S>
+     <SCRTEXT_M>Nome tp.objeto</SCRTEXT_M>
+     <SCRTEXT_L>Classe/interface</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>Q</DDLANGUAGE>
+     <DDTEXT>Názov typu objektu</DDTEXT>
+     <REPTEXT>Názov typu objektu</REPTEXT>
+     <SCRTEXT_S>Typ obj.</SCRTEXT_S>
+     <SCRTEXT_M>NázTypuObj.</SCRTEXT_M>
+     <SCRTEXT_L>Trieda/interfejs</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>R</DDLANGUAGE>
+     <DDTEXT>Имя типа объекта</DDTEXT>
+     <REPTEXT>Имя типа объекта</REPTEXT>
+     <SCRTEXT_S>Т/объекта</SCRTEXT_S>
+     <SCRTEXT_M>ИмяТипаОбъекта</SCRTEXT_M>
+     <SCRTEXT_L>Класс/интерфейс</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Nombre de tipo de objeto</DDTEXT>
+     <REPTEXT>Nombre de tipo de objeto</REPTEXT>
+     <SCRTEXT_S>Tp.objeto</SCRTEXT_S>
+     <SCRTEXT_M>Nom.tipo objeto</SCRTEXT_M>
+     <SCRTEXT_L>Clase/Interface</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>
